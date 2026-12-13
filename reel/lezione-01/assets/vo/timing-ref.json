@@ -1,0 +1,595 @@
+{
+ "note": "Timing of the first voice take, the one the 3D animation, cuts and sound effects were authored against. tools/inject_data.py maps every new take onto it (DATA.warp), so keep this file as it is.",
+ "total": 32.17,
+ "lines": [
+  {
+   "id": "L01",
+   "who": "cornelio",
+   "start": 0.3,
+   "end": 1.305
+  },
+  {
+   "id": "L02",
+   "who": "ugo",
+   "start": 1.705,
+   "end": 4.491
+  },
+  {
+   "id": "L03",
+   "who": "ugo",
+   "start": 4.991,
+   "end": 10.45
+  },
+  {
+   "id": "L04",
+   "who": "ugo",
+   "start": 10.9,
+   "end": 15.807
+  },
+  {
+   "id": "L05",
+   "who": "ugo",
+   "start": 16.257,
+   "end": 21.698
+  },
+  {
+   "id": "L06",
+   "who": "cornelio",
+   "start": 22.248,
+   "end": 23.456
+  },
+  {
+   "id": "L07",
+   "who": "ugo",
+   "start": 24.006,
+   "end": 25.78
+  },
+  {
+   "id": "L08",
+   "who": "ugo",
+   "start": 26.48,
+   "end": 30.57
+  }
+ ],
+ "words": [
+  {
+   "line": "L01",
+   "who": "cornelio",
+   "text": "Ugooo…",
+   "start": 0.32,
+   "end": 0.811
+  },
+  {
+   "line": "L01",
+   "who": "cornelio",
+   "text": "aiuto!",
+   "start": 0.841,
+   "end": 1.225
+  },
+  {
+   "line": "L02",
+   "who": "ugo",
+   "text": "Fermo!",
+   "start": 1.725,
+   "end": 2.32
+  },
+  {
+   "line": "L02",
+   "who": "ugo",
+   "text": "Il",
+   "start": 2.35,
+   "end": 2.353
+  },
+  {
+   "line": "L02",
+   "who": "ugo",
+   "text": "latte",
+   "start": 2.383,
+   "end": 2.72
+  },
+  {
+   "line": "L02",
+   "who": "ugo",
+   "text": "si",
+   "start": 2.75,
+   "end": 2.974
+  },
+  {
+   "line": "L02",
+   "who": "ugo",
+   "text": "monta,",
+   "start": 3.004,
+   "end": 3.425
+  },
+  {
+   "line": "L02",
+   "who": "ugo",
+   "text": "non",
+   "start": 3.455,
+   "end": 3.406
+  },
+  {
+   "line": "L02",
+   "who": "ugo",
+   "text": "si",
+   "start": 3.436,
+   "end": 3.583
+  },
+  {
+   "line": "L02",
+   "who": "ugo",
+   "text": "fa",
+   "start": 3.613,
+   "end": 3.727
+  },
+  {
+   "line": "L02",
+   "who": "ugo",
+   "text": "esplodere.",
+   "start": 3.757,
+   "end": 4.411
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "Uno:",
+   "start": 5.011,
+   "end": 5.474
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "latte",
+   "start": 5.504,
+   "end": 5.75
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "e",
+   "start": 5.78,
+   "end": 5.951
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "lattiera",
+   "start": 5.981,
+   "end": 6.298
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "freddi,",
+   "start": 6.328,
+   "end": 6.729
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "fino",
+   "start": 6.759,
+   "end": 6.841
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "all'attacco",
+   "start": 6.871,
+   "end": 7.47
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "del",
+   "start": 7.5,
+   "end": 7.523
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "beccuccio.",
+   "start": 7.553,
+   "end": 8.304
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "Prima,",
+   "start": 8.334,
+   "end": 8.772
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "un",
+   "start": 8.802,
+   "end": 8.885
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "soffio",
+   "start": 8.915,
+   "end": 9.272
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "di",
+   "start": 9.302,
+   "end": 9.418
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "vapore",
+   "start": 9.448,
+   "end": 9.793
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "a",
+   "start": 9.823,
+   "end": 9.968
+  },
+  {
+   "line": "L03",
+   "who": "ugo",
+   "text": "vuoto.",
+   "start": 9.998,
+   "end": 10.37
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "Due:",
+   "start": 10.92,
+   "end": 11.403
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "lancia",
+   "start": 11.433,
+   "end": 11.695
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "appena",
+   "start": 11.725,
+   "end": 12.095
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "sotto",
+   "start": 12.125,
+   "end": 12.36
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "la",
+   "start": 12.39,
+   "end": 12.52
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "superficie.",
+   "start": 12.55,
+   "end": 13.177
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "Senti",
+   "start": 13.207,
+   "end": 13.646
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "il",
+   "start": 13.676,
+   "end": 13.8
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "sibilo?",
+   "start": 13.83,
+   "end": 14.192
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "È",
+   "start": 14.222,
+   "end": 14.15
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "l'aria.",
+   "start": 14.18,
+   "end": 14.664
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "Pochi",
+   "start": 14.694,
+   "end": 14.941
+  },
+  {
+   "line": "L04",
+   "who": "ugo",
+   "text": "secondi.",
+   "start": 14.971,
+   "end": 15.727
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "Tre:",
+   "start": 16.277,
+   "end": 16.638
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "fallo",
+   "start": 16.668,
+   "end": 16.951
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "girare.",
+   "start": 16.981,
+   "end": 17.604
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "Quando",
+   "start": 17.634,
+   "end": 17.73
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "la",
+   "start": 17.76,
+   "end": 17.861
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "lattiera",
+   "start": 17.891,
+   "end": 18.202
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "scotta,",
+   "start": 18.232,
+   "end": 18.733
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "basta.",
+   "start": 18.763,
+   "end": 19.155
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "Un",
+   "start": 19.185,
+   "end": 19.432
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "colpetto",
+   "start": 19.462,
+   "end": 19.702
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "sul",
+   "start": 19.732,
+   "end": 20.054
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "bancone,",
+   "start": 20.084,
+   "end": 20.656
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "e",
+   "start": 20.686,
+   "end": 20.589
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "via",
+   "start": 20.619,
+   "end": 20.966
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "le",
+   "start": 20.996,
+   "end": 21.151
+  },
+  {
+   "line": "L05",
+   "who": "ugo",
+   "text": "bolle.",
+   "start": 21.181,
+   "end": 21.618
+  },
+  {
+   "line": "L06",
+   "who": "cornelio",
+   "text": "L'ho",
+   "start": 22.268,
+   "end": 22.642
+  },
+  {
+   "line": "L06",
+   "who": "cornelio",
+   "text": "fatto",
+   "start": 22.672,
+   "end": 22.894
+  },
+  {
+   "line": "L06",
+   "who": "cornelio",
+   "text": "uguale!",
+   "start": 22.924,
+   "end": 23.376
+  },
+  {
+   "line": "L07",
+   "who": "ugo",
+   "text": "…è",
+   "start": 24.026,
+   "end": 24.35
+  },
+  {
+   "line": "L07",
+   "who": "ugo",
+   "text": "un",
+   "start": 24.38,
+   "end": 24.431
+  },
+  {
+   "line": "L07",
+   "who": "ugo",
+   "text": "cornetto,",
+   "start": 24.461,
+   "end": 25.025
+  },
+  {
+   "line": "L07",
+   "who": "ugo",
+   "text": "Cornelio.",
+   "start": 25.055,
+   "end": 25.7
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "Non",
+   "start": 26.5,
+   "end": 26.882
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "ti",
+   "start": 26.912,
+   "end": 26.986
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "riesce?",
+   "start": 27.016,
+   "end": 27.435
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "Il",
+   "start": 27.465,
+   "end": 27.526
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "cappuccino",
+   "start": 27.556,
+   "end": 28.152
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "te",
+   "start": 28.182,
+   "end": 28.327
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "lo",
+   "start": 28.357,
+   "end": 28.441
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "facciamo",
+   "start": 28.471,
+   "end": 28.783
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "noi.",
+   "start": 28.813,
+   "end": 29.127
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "Anche",
+   "start": 29.157,
+   "end": 29.344
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "alle",
+   "start": 29.374,
+   "end": 29.604
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "tre",
+   "start": 29.634,
+   "end": 29.804
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "di",
+   "start": 29.834,
+   "end": 30.003
+  },
+  {
+   "line": "L08",
+   "who": "ugo",
+   "text": "notte.",
+   "start": 30.033,
+   "end": 30.49
+  }
+ ]
+}
