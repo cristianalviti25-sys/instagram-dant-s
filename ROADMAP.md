@@ -523,6 +523,8 @@ Un tema per ogni giorno della settimana rende più facile scrivere e crea appunt
 
 ## Allegato 1 · Copione completo della Lezione #1: «Come si monta il latte»
 
+Il reel è già fatto: è [`reel/lezione-01-latte.mp4`](reel/lezione-01-latte.mp4), con la copertina `reel/lezione-01-copertina.jpg` e la didascalia pronta in `reel/lezione-01/DIDASCALIA.txt`.
+
 **Durata:** 30 secondi · **Personaggi:** Ugo (il gufo barista) e Cornelio (il cornetto) · **Ambientazione:** il bancone di Dantès di notte, le luci neon rosa e ciano, un orologio sulle 3:00.
 
 Le battute sono 77 parole in 30 secondi, circa 2,5 al secondo: si capiscono al primo ascolto e si fanno in tempo a leggere nei sottotitoli.
@@ -544,7 +546,7 @@ Le battute sono 77 parole in 30 secondi, circa 2,5 al secondo: si capiscono al p
 
 **11–16 s · Passaggio 2**
 - **Scena:** la punta della lancia appena sotto la superficie: si sente «ssss» e il latte cresce un po'. Cornelio ascolta incantato.
-- **Voce:** UGO: «Due: lancia appena sotto la superficie. Senti il ssss? È l'aria. Pochi secondi.»
+- **Voce:** UGO: «Due: lancia appena sotto la superficie. Senti il sibilo? È l'aria. Pochi secondi.»
 - **A schermo:** **2 · Ssss = aria**
 
 **16–21,5 s · Passaggio 3**
@@ -653,3 +655,7 @@ Taggaci @dantescafe: le ricondividiamo!
 - `immagine-profilo/dantes-cafe-profilo.svg`: la stessa immagine in vettoriale, che si ingrandisce senza perdere qualità (utile per stampe e grafiche).
 - `immagine-profilo/anteprima-cerchio.png`: come appare nel cerchio di Instagram, alle misure reali.
 - `immagine-profilo/sorgente/`: lo script che genera l'immagine con il font del sito (Chewy), per rifarla o adattarla a copertine e cartelli.
+- `reel/lezione-01-latte.mp4`: **il primo reel IA**, la Lezione #1 «Come si monta il latte», pronto da pubblicare.
+- `reel/lezione-01-copertina.jpg`: la copertina del reel.
+- `reel/lezione-01/DIDASCALIA.txt`: la didascalia del reel, da incollare quando lo pubblichi.
+- `reel/`: il progetto del reel e gli script per la voce, la musica e gli effetti, per rifarlo o farne di nuovi (istruzioni in `reel/README.md`).

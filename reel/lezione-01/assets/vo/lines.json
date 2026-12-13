@@ -1,0 +1,10 @@
+[
+ {"id": "L01", "who": "cornelio", "text": "Ugooo… aiuto!", "say": "Ugo… aiuto!", "fx": "muffled", "gap": 0.4},
+ {"id": "L02", "who": "ugo", "text": "Fermo! Il latte si monta, non si fa esplodere.", "gap": 0.5},
+ {"id": "L03", "who": "ugo", "text": "Uno: latte e lattiera freddi, fino all'attacco del beccuccio. Prima, un soffio di vapore a vuoto.", "gap": 0.45},
+ {"id": "L04", "who": "ugo", "text": "Due: lancia appena sotto la superficie. Senti il sibilo? È l'aria. Pochi secondi.", "gap": 0.45},
+ {"id": "L05", "who": "ugo", "text": "Tre: fallo girare. Quando la lattiera scotta, basta. Un colpetto sul bancone, e via le bolle.", "gap": 0.55},
+ {"id": "L06", "who": "cornelio", "text": "L'ho fatto uguale!", "gap": 0.55},
+ {"id": "L07", "who": "ugo", "text": "…è un cornetto, Cornelio.", "say": "È un cornetto, Cornelio.", "gap": 0.7},
+ {"id": "L08", "who": "ugo", "text": "Non ti riesce? Il cappuccino te lo facciamo noi. Anche alle tre di notte.", "gap": 0}
+]
