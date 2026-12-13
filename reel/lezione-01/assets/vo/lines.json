@@ -1,10 +1,10 @@
 [
- {"id": "L01", "who": "cornelio", "text": "Ugooo… aiuto!", "say": "Ugo! Aiuto!", "fx": "muffled", "at": 0.3},
- {"id": "L02", "who": "ugo", "text": "Fermo! Il latte si monta, non si fa esplodere.", "at": 1.705},
- {"id": "L03", "who": "ugo", "text": "Uno: latte e lattiera freddi, fino all'attacco del beccuccio. Prima, un soffio di vapore a vuoto.", "at": 4.991},
- {"id": "L04", "who": "ugo", "text": "Due: lancia appena sotto la superficie. Senti il sibilo? È l'aria. Pochi secondi.", "fix": [["e lˈaria", "ˈɛ lˈaria"]], "at": 10.9},
- {"id": "L05", "who": "ugo", "text": "Tre: fallo girare. Quando la lattiera scotta, basta. Un colpetto sul bancone, e via le bolle.", "at": 16.257},
- {"id": "L06", "who": "cornelio", "text": "L'ho fatto uguale!", "at": 22.248},
- {"id": "L07", "who": "ugo", "text": "…è un cornetto, Cornelio.", "say": "È un cornetto, | Cornelio.", "fix": [["e ʊn", "ˈɛ ʊn"]], "pauses": [0.2], "at": 23.9},
- {"id": "L08", "who": "ugo", "text": "Non ti riesce? Il cappuccino te lo facciamo noi. Anche alle tre di notte.", "at": 26.62}
+ {"id": "L01", "who": "cornelio", "text": "Ugooo… aiuto!", "say": "Ugo! Aiuto!", "seed": [7, 8], "fx": "muffled", "at": 0.3},
+ {"id": "L02", "who": "ugo", "text": "Fermo! Il latte si monta, non si fa esplodere.", "seed": [10, 5], "at": 1.948},
+ {"id": "L03", "who": "ugo", "text": "Uno: latte e lattiera freddi, fino all'attacco del beccuccio. Prima, un soffio di vapore a vuoto.", "seed": [8, 6], "at": 4.991},
+ {"id": "L04", "who": "ugo", "text": "Due: lancia appena sotto la superficie. Senti il sibilo? È l'aria. Pochi secondi.", "fix": [["e lˈariʲa", "ˈɛ lˈariʲa"]], "seed": [1, 4, 7, 10], "at": 10.528},
+ {"id": "L05", "who": "ugo", "text": "Tre: fallo girare. Quando la lattiera scotta, basta. Un colpetto sul bancone, e via le bolle.", "seed": [5, 5, 9], "at": 16.639},
+ {"id": "L06", "who": "cornelio", "text": "L'ho fatto uguale!", "seed": [1], "at": 22.932},
+ {"id": "L07", "who": "ugo", "text": "…è un cornetto, Cornelio.", "say": "È un cornetto, | Cornelio.", "fix": [["e ʊn", "ˈɛ ʊn"]], "pauses": [0.2], "seed": [10, 2], "at": 24.301},
+ {"id": "L08", "who": "ugo", "text": "Non ti riesce? Il cappuccino te lo facciamo noi. Anche alle tre di notte.", "fix": [["ɾiʲˈeʃe", "ɾiʲˈɛʃe"]], "seed": [9, 3, 10], "at": 26.571}
 ]

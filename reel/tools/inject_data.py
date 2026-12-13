@@ -4,8 +4,11 @@
 Usage: python3 inject_data.py <project_dir> [fps]
 
 The 3D animation, the cuts and the sound effects were authored against the first voice take,
-kept in assets/vo/timing-ref.json. DATA.warp maps real time onto that reference time through a few
-anchor words, so a new take keeps everything in sync without touching the animation:
+kept in assets/vo/timing-ref.json. DATA.warp maps real time onto that reference time, so a new take
+keeps everything in sync without touching the animation. The map is a smooth curve fitted through
+anchor words (the first and last word of each line, the words the animation reacts to) whose speed
+stays between MIN_SPEED and MAX_SPEED: where a take is much slower or faster than the reference,
+the difference is spread over the neighbourhood instead of making the animation crawl or rush.
   - the 3D layer renders at toRef(t) and reads DATA.ref and DATA.mouth (mouth is in reference time)
   - the 2D timeline places its fixed moments with toReal(...)
   - every <audio data-ref-start="..."> gets data-start = toReal(data-ref-start)
@@ -19,12 +22,16 @@ from pathlib import Path
 
 import numpy as np
 import soundfile as sf
+from scipy.optimize import lsq_linear
 
 END = 32.2  # length of the composition
-# words the animation follows; the first and last word of every line are anchors too
-# (not the word right after a one-word opener like "Due:": in the first take those starts came late)
-ANCHORS = {"esplodere.", "freddi,", "beccuccio.", "prima,", "soffio", "superficie.", "senti", "pochi",
-           "quando", "scotta,", "basta.", "colpetto", "bolle.", "cornetto,", "cornelio.", "cappuccino", "noi."}
+# the words the 3D animation reacts to (wordAt in index.html: a word whose text contains the key)
+EVENTS = ["fermo", "esplodere", "uno:", "freddi", "attacco", "soffio", "lancia", "senti", "pochi", "tre:",
+          "quando", "scotta", "basta", "colpetto", "bolle", "l'ho", "cornetto,", "riesce", "noi."]
+# more words the curve goes through; the first and last word of every line are anchors too
+ANCHORS = ["beccuccio.", "prima,", "superficie.", "cornelio.", "cappuccino"]
+STEP = 0.1  # the curve has a point every STEP seconds of reference time
+MIN_SPEED, MAX_SPEED = 0.72, 1.45  # reference seconds per real second
 
 proj = Path(sys.argv[1]).resolve()
 FPS = int(sys.argv[2]) if len(sys.argv) > 2 else 30
@@ -34,22 +41,54 @@ words = json.loads((proj / "transcript.json").read_text())
 ref = json.loads((vo / "timing-ref.json").read_text())
 total = timing["total"]
 
-# ---- the warp: (real, reference) pairs, strictly increasing on both clocks ----
-pairs = [(0.0, 0.0), (END, END)]
+# ---- the warp: real time of every reference grid point, fitted through the anchors ----
+pts = []  # (real time, reference time, weight, label)
 for L in timing["lines"]:
     nw = [w for w in words if w["line"] == L["id"]]
     rw = [w for w in ref["words"] if w["line"] == L["id"]]
     assert [w["text"] for w in nw] == [w["text"] for w in rw], L["id"]
-    pairs += [(nw[0]["start"], rw[0]["start"]), (nw[-1]["end"], rw[-1]["end"])]
-    pairs += [(a["start"], b["start"]) for a, b in zip(nw[1:-1], rw[1:-1]) if a["text"].lower() in ANCHORS]
-warp = []
-for p in sorted(pairs):
-    if not warp or (p[0] > warp[-1][0] + 0.06 and p[1] > warp[-1][1] + 0.06):
-        warp.append(p)
+    pts += [(nw[0]["start"], rw[0]["start"], 3.0, nw[0]["text"]), (nw[-1]["end"], rw[-1]["end"], 3.0, nw[-1]["text"] + " (end)")]
+    for a, b in list(zip(nw, rw))[1:-1]:
+        low = a["text"].lower()
+        if any(k in low for k in EVENTS):
+            pts.append((a["start"], b["start"], 3.0, a["text"]))
+        elif low in ANCHORS:
+            pts.append((a["start"], b["start"], 1.5, a["text"]))
+grid = np.arange(0, END + STEP / 2, STEP)
+grid[-1] = END
+n = len(grid) - 1
+# unknowns: d[i], the real time spent on reference step i; real(grid[k]) = d[0] + ... + d[k-1]
+rows, rhs = [], []
+for real, rt, w, _ in pts:
+    k = min(int(np.searchsorted(grid, rt, side="right")) - 1, n - 1)
+    r = np.zeros(n)
+    r[:k] = 1
+    r[k] = (rt - grid[k]) / (grid[k + 1] - grid[k])
+    rows.append(w * r)
+    rhs.append(w * real)
+rows.append(10.0 * np.ones(n))  # and the end stays the end
+rhs.append(10.0 * END)
+# no sudden changes of speed, except at a cut (the shot times C in index.html), where nobody sees them
+html = (proj / "index.html").read_text()
+cuts = [float(v) for k, v in re.findall(r"(\w+): ([0-9.]+),", re.search(r"const C = \{(.*?)\};", html, re.S).group(1)) if k != "END"]
+for i in range(n - 1):
+    if any(abs(grid[i + 1] - c) <= STEP / 2 for c in cuts):
+        continue
+    r = np.zeros(n)
+    r[i], r[i + 1] = -4.0, 4.0
+    rows.append(r)
+    rhs.append(0.0)
+steps = np.diff(grid)
+fit = lsq_linear(np.array(rows), np.array(rhs), bounds=(steps / MAX_SPEED, steps / MIN_SPEED))
+real_at = np.concatenate([[0], np.cumsum(fit.x)])
+warp = list(zip(real_at, grid))
 W = np.array(warp)
 to_real = lambda t: np.interp(t, W[:, 1], W[:, 0])  # noqa: E731
-stretch = np.diff(W[:, 1]) / np.diff(W[:, 0])
-print(f"warp: {len(warp)} anchors, reference/real speed {stretch.min():.2f}-{stretch.max():.2f}")
+speed = steps / fit.x
+miss = [(lab, real - float(to_real(rt))) for real, rt, _, lab in pts]
+worst = max(miss, key=lambda m: abs(m[1]))
+print(f"warp: {len(pts)} anchors, {len(cuts)} cuts, speed {speed.min():.2f}-{speed.max():.2f}, "
+      f"anchors off by up to {abs(worst[1]):.3f}s ({worst[0]})")
 
 # ---- mouth envelopes, measured in real time, stored in reference time ----
 nr = int(np.ceil(max(total, END) * FPS)) + 1
@@ -82,7 +121,6 @@ data = {
     "warp": [[round(a, 3), round(b, 3)] for a, b in warp],
     "mouth": mouth,
 }
-html = (proj / "index.html").read_text()
 block = "/*DATA-BEGIN*/ const DATA = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "; /*DATA-END*/"
 html, n = re.subn(r"/\*DATA-BEGIN\*/.*?/\*DATA-END\*/", lambda m: block, html, flags=re.S)
 assert n == 1, n
