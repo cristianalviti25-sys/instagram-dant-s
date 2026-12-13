@@ -648,7 +648,7 @@ Taggaci @dantescafe: le ricondividiamo!
 
 ## I file di questo repository
 - `ROADMAP.md`: questo documento.
-- `ROADMAP.txt`: lo stesso documento in testo semplice, da aprire con qualsiasi programma o da copiare.
+- `ROADMAP.txt`: la versione corta, solo i passaggi pratici (foto, video, reel, storie, clienti e pubblicità), in testo semplice.
 - `immagine-profilo/dantes-cafe-profilo-1080.png`: **da caricare su Instagram** come immagine profilo.
 - `immagine-profilo/dantes-cafe-profilo.svg`: la stessa immagine in vettoriale, che si ingrandisce senza perdere qualità (utile per stampe e grafiche).
 - `immagine-profilo/anteprima-cerchio.png`: come appare nel cerchio di Instagram, alle misure reali.
