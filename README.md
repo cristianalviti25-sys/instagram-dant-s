@@ -5,6 +5,7 @@ Materiale per il profilo Instagram di Dantès Cafè, i bar e cornetterie aperti 
 | File | Cosa contiene |
 |---|---|
 | [`ROADMAP.md`](ROADMAP.md) | La roadmap operativa dalla A alla Z: da dove iniziare, cosa pubblicare, quando e come |
+| [`ROADMAP.txt`](ROADMAP.txt) | La stessa roadmap in testo semplice, da aprire con qualsiasi programma |
 | [`immagine-profilo/dantes-cafe-profilo-1080.png`](immagine-profilo/dantes-cafe-profilo-1080.png) | L'immagine profilo da caricare su Instagram (1080 × 1080) |
 | [`immagine-profilo/dantes-cafe-profilo.svg`](immagine-profilo/dantes-cafe-profilo.svg) | La stessa immagine in vettoriale, con il testo già convertito in tracciati |
 | [`immagine-profilo/anteprima-cerchio.png`](immagine-profilo/anteprima-cerchio.png) | Come appare nel cerchio di Instagram, alle misure reali |

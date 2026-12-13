@@ -523,41 +523,43 @@ Un tema per ogni giorno della settimana rende più facile scrivere e crea appunt
 
 ## Allegato 1 · Copione completo della Lezione #1: «Come si monta il latte»
 
-**Durata:** circa 30 secondi · **Personaggi:** Ugo (il gufo barista) e Cornelio (il cornetto) · **Ambientazione:** il bancone di Dantès di notte, l'insegna rosa neon, un orologio sulle 3:00.
+**Durata:** 30 secondi · **Personaggi:** Ugo (il gufo barista) e Cornelio (il cornetto) · **Ambientazione:** il bancone di Dantès di notte, le luci neon rosa e ciano, un orologio sulle 3:00.
+
+Le battute sono 77 parole in 30 secondi, circa 2,5 al secondo: si capiscono al primo ascolto e si fanno in tempo a leggere nei sottotitoli.
 
 **0–2 s · Il gancio**
-- **Scena:** Cornelio sommerso da una montagna di schiuma che trabocca dalla lattiera: si vedono solo gli occhi.
+- **Scena:** Cornelio è sommerso da una montagna di schiuma che trabocca dalla lattiera: spuntano solo gli occhi e l'elmo.
 - **Voce:** CORNELIO (soffocato): «Ugooo… aiuto!»
 - **A schermo:** **STAI MONTANDO IL LATTE SBAGLIATO 😱**
 
-**2–6 s · Arriva Ugo**
-- **Scena:** Ugo arriva planando sul bancone e si sistema il papillon.
-- **Voce:** UGO: «Fermo, Cornelio. Lezione numero uno: il latte si monta, non si fa esplodere.»
+**2–5,5 s · Arriva Ugo**
+- **Scena:** Ugo plana sul bancone, atterra accanto alla lattiera e si sistema il papillon.
+- **Voce:** UGO: «Fermo! Il latte si monta, non si fa esplodere.»
 - **A schermo:** Lezione #1 · Il latte
 
-**6–12 s · Passaggio 1**
-- **Scena:** latte freddo versato nella lattiera fredda fino all'attacco del beccuccio, poi un colpo di vapore a vuoto dalla lancia.
-- **Voce:** UGO: «Uno: latte freddo e lattiera fredda, fino all'attacco del beccuccio. E prima, un colpo di vapore a vuoto.»
+**5,5–11 s · Passaggio 1**
+- **Scena:** Ugo versa il latte freddo nella lattiera d'acciaio fino all'attacco del beccuccio, poi apre la lancia a vuoto: un soffio di vapore.
+- **Voce:** UGO: «Uno: latte e lattiera freddi, fino all'attacco del beccuccio. Prima, un soffio di vapore a vuoto.»
 - **A schermo:** **1 · Tutto freddo**
 
-**12–18 s · Passaggio 2**
-- **Scena:** la punta della lancia appena sotto la superficie: si sente «ssss» e il latte cresce un po'.
-- **Voce:** UGO: «Due: la lancia appena sotto la superficie. Senti questo "ssss"? È l'aria che entra. Pochi secondi, non di più.»
+**11–16 s · Passaggio 2**
+- **Scena:** la punta della lancia appena sotto la superficie: si sente «ssss» e il latte cresce un po'. Cornelio ascolta incantato.
+- **Voce:** UGO: «Due: lancia appena sotto la superficie. Senti il ssss? È l'aria. Pochi secondi.»
 - **A schermo:** **2 · Ssss = aria**
 
-**18–23 s · Passaggio 3**
-- **Scena:** la lancia scende un po' e il latte gira a vortice, lucido. Ugo tocca la lattiera con l'ala e la ritira di scatto.
-- **Voce:** UGO: «Tre: fallo girare. Quando la lattiera scotta troppo per tenerla, basta. Un colpetto sul bancone e via le bolle.»
+**16–21,5 s · Passaggio 3**
+- **Scena:** la lancia scende un po' e il latte gira a vortice, lucido. Ugo tocca la lattiera con l'ala e la ritira di scatto, poi le dà un colpetto sul bancone.
+- **Voce:** UGO: «Tre: fallo girare. Quando la lattiera scotta, basta. Un colpetto sul bancone, e via le bolle.»
 - **A schermo:** **3 · Vortice e stop**
 
-**23–27 s · La battuta**
-- **Scena:** Ugo versa e nel cappuccino compare un cuore perfetto. Cornelio ci prova: gli esce un cornetto.
+**21,5–25 s · La battuta**
+- **Scena:** Ugo versa e nel cappuccino compare un cuore perfetto. Cornelio ci prova: nella sua tazza compare un cornetto.
 - **Voce:** CORNELIO: «L'ho fatto uguale!» UGO: «…è un cornetto, Cornelio.»
 
-**27–30 s · La firma**
-- **Scena:** il bancone, e il logo Dantès Cafè al neon che si accende.
-- **Voce:** UGO: «E se non ti riesce, il cappuccino te lo facciamo noi. Anche alle tre di notte.»
-- **A schermo:** **Aperti H24 · Frattocchie** e «Domani: l'espresso perfetto ☕»
+**25–30 s · La firma**
+- **Scena:** Ugo e Cornelio alzano le tazze sotto le luci neon del bancone; in alto si accende il logo Dantès Cafè.
+- **Voce:** UGO: «Non ti riesce? Il cappuccino te lo facciamo noi. Anche alle tre di notte.»
+- **A schermo:** il logo, **Aperti H24 · Frattocchie** e «Domani: l'espresso perfetto ☕»
 
 **Didascalia:**
 
@@ -646,6 +648,7 @@ Taggaci @dantescafe: le ricondividiamo!
 
 ## I file di questo repository
 - `ROADMAP.md`: questo documento.
+- `ROADMAP.txt`: lo stesso documento in testo semplice, da aprire con qualsiasi programma o da copiare.
 - `immagine-profilo/dantes-cafe-profilo-1080.png`: **da caricare su Instagram** come immagine profilo.
 - `immagine-profilo/dantes-cafe-profilo.svg`: la stessa immagine in vettoriale, che si ingrandisce senza perdere qualità (utile per stampe e grafiche).
 - `immagine-profilo/anteprima-cerchio.png`: come appare nel cerchio di Instagram, alle misure reali.
