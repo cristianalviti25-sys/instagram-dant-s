@@ -1,0 +1,33 @@
+# Instagram · Dantès Cafè
+
+Materiale per il profilo Instagram di Dantès Cafè, i bar e cornetterie aperti H24 a Frattocchie (Via Appia Nuova e Via Nettunense).
+
+| File | Cosa contiene |
+|---|---|
+| [`ROADMAP.md`](ROADMAP.md) | La roadmap operativa dalla A alla Z: da dove iniziare, cosa pubblicare, quando e come |
+| [`immagine-profilo/dantes-cafe-profilo-1080.png`](immagine-profilo/dantes-cafe-profilo-1080.png) | L'immagine profilo da caricare su Instagram (1080 × 1080) |
+| [`immagine-profilo/dantes-cafe-profilo.svg`](immagine-profilo/dantes-cafe-profilo.svg) | La stessa immagine in vettoriale, con il testo già convertito in tracciati |
+| [`immagine-profilo/anteprima-cerchio.png`](immagine-profilo/anteprima-cerchio.png) | Come appare nel cerchio di Instagram, alle misure reali |
+| [`immagine-profilo/sorgente/`](immagine-profilo/sorgente/) | Lo script che genera l'immagine con il font del logo del sito (Chewy) |
+
+## Rigenerare l'immagine profilo
+
+Servono Python 3 e Node.js con Playwright.
+
+```bash
+cd immagine-profilo/sorgente
+```
+
+```bash
+pip install fonttools brotli uharfbuzz
+```
+
+```bash
+python genera_profilo.py font/chewy-latin.woff2 ../dantes-cafe-profilo.svg
+```
+
+```bash
+node render-profilo.cjs ../dantes-cafe-profilo.svg ../dantes-cafe-profilo-1080.png ../anteprima-cerchio.png
+```
+
+Il font Chewy è distribuito con la licenza SIL Open Font License 1.1 (`immagine-profilo/sorgente/font/LICENZA.txt`), come sul sito.
