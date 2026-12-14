@@ -9,7 +9,7 @@ start({
     const { THREE, M, mesh, scene, sph } = k;
     cup = k.buildCup({ art: "dot", top: "crema", fill: 0.62 });
     glass = k.buildGlass("shot");
-    foamCup = k.buildCup({ art: false, top: "foam", fill: 0.85, ring: true });
+    foamCup = k.buildCup({ art: false, top: "foam", fill: 0.85, saucer: false });
     foamCup.scale.setScalar(0.85);
     pitcher = k.buildPitcher([0, -1, 0]);
     pitcher.scale.setScalar(0.8);
@@ -46,7 +46,7 @@ start({
     const corP = [-0.18, 0, 0.1];
     const P = [0.06, 0, -0.04]; // where the order is made
     const served = k.ramp(t, W.l5, W.l5 + 0.45, "io"); // pushed toward the customer
-    const SV = [-0.1, 0, 0.06];
+    const SV = [-0.01, 0, 0.03];
     const base = [lerp(P[0], SV[0], served), 0, lerp(P[2], SV[2], served)];
 
     // ---------------- Cornelio, the fussy customer ----------------
@@ -107,16 +107,16 @@ start({
     // B: the espresso gets a drop of hot milk
     const isCup = t < W.bicchierino - 0.05;
     cup.visible = t > W.l2 - 0.1 && t < W.tazza + 0.4;
-    glass.visible = t > W.bicchierino - 0.35;
+    glass.visible = t > W.bicchierino + 0.05;
     foamCup.visible = t > W.tazzina - 0.4;
     // the cup is refused: it shakes "no" and slides away
-    const away = k.ramp(t, W.bicchierino - 0.05, W.bicchierino + 0.3, "in");
+    const away = k.ramp(t, W.bicchierino - 0.15, W.bicchierino + 0.15, "in");
     cup.position.set(P[0] + 0.35 * away, 0, P[2] - 0.05 * away);
     cup.rotation.y = 0.5 + 0.35 * Math.sin((t - W.bicchierino + 0.5) * 30) * bump(t, W.bicchierino - 0.5, 0.45);
     const dot = k.ramp(t, W.goccio + 0.3, W.goccio + 0.6, "out");
     k.setCup(cup, { fill: 0.62, top: "crema", art: dot > 0.01, artOpacity: dot });
     // the shot glass slides in from the left
-    const gin = k.ramp(t, W.bicchierino - 0.35, W.bicchierino + 0.05, "out");
+    const gin = k.ramp(t, W.bicchierino + 0.05, W.bicchierino + 0.4, "out");
     const foamIn = k.ramp(t, W.l7 + 0.5, W.l7 + 0.8, "out");
     glass.position.set(base[0] - 0.3 * (1 - gin), 0, base[2]);
     k.setGlass(glass, [
@@ -129,13 +129,13 @@ start({
     const fx = base[0] + 0.12 - 0.3 * (1 - fin) * -1;
     // G: Ugo pours the foam in
     const lift = k.ramp(t, W.l7 + 0.05, W.l7 + 0.35, "io") * (1 - k.ramp(t, W.l7 + 0.85, W.l7 + 1.1, "io"));
-    foamCup.position.set(fx - 0.06 * lift, 0.12 * lift, base[2]);
-    foamCup.rotation.set(0, 0.3, 1.9 * lift);
+    foamCup.position.set(fx - 0.035 * lift, 0.1 * lift, base[2]);
+    foamCup.rotation.set(0, 0, 1.45 * lift);
     k.setCup(foamCup, { fill: 0.85 - 0.6 * k.ramp(t, W.l7 + 0.4, W.l7 + 0.7), top: "foam", dome: 1 - k.ramp(t, W.l7 + 0.35, W.l7 + 0.55) });
     blob.visible = t > W.l7 + 0.38 && t < W.l7 + 0.62;
     if (blob.visible) {
       const u = clamp01((t - (W.l7 + 0.38)) / 0.24);
-      blob.position.set(base[0] + 0.01, lerp(0.13, 0.05, E.in(u)), base[2]);
+      blob.position.set(lerp(base[0] + 0.04, base[0] + 0.005, u), lerp(0.12, 0.05, E.in(u)), base[2]);
     }
     // the pitcher's single drop
     pitcher.visible = t > W.goccio - 0.45 && t < W.latte + 0.5;
@@ -175,7 +175,7 @@ start({
       { at: W.l4 - 0.05, c: [P[0] + 0.07, 0.06, P[2]], d: 0.7, az: 0.05, el: 0.3, sy: 1000, to: { d: 0.64 } },
       { at: W.l5 - 0.1, c: [0.0, 0.18, -0.06], d: 1.75, az: 0.15, el: 0.18, sy: 1000, to: { d: 1.65 } },
       { at: W.l6 - 0.05, c: [corP[0] + 0.04, 0.12, corP[2]], d: 1.05, az: 0.3, el: 0.12, sy: 1080, to: { d: 0.95 } },
-      { at: W.l7 - 0.05, c: [SV[0] + 0.05, 0.08, SV[2]], d: 0.66, az: 0.1, el: 0.25, sy: 1000, to: { d: 0.6 } },
+      { at: W.l7 - 0.05, c: [SV[0] + 0.05, 0.07, SV[2]], d: 0.75, az: 0.12, el: 0.18, sy: 1000, to: { d: 0.7 } },
       { at: W.un - 0.25, c: [0.28, 0.42, -0.28], d: 1.6, az: 0.0, el: 0.06, sy: 980, to: { d: 1.5 } },
       { at: W.end - 0.15, c: [0.04, 0.26, -0.18], d: 3.0, az: 0.04, el: 0.15, sy: 1250, to: { d: 2.8 } },
     ]);
