@@ -20,6 +20,9 @@ from geometria import (Font, adatta, allarga, cerchio, d, ellisse, limiti, polig
 QUI = Percorso(__file__).resolve().parent
 USCITA = QUI.parent / "svg"
 LATO = 1024
+# Grandezza della S al centro: 1.0 era la prima versione, ora la S è più piccola.
+# Con la lettera si rimpicciolisce anche il suo tubo al neon, così resta uguale, solo più piccola.
+SCALA_S = 0.75
 
 # Colori del sito (index.html, :root) e del reel
 NOTTE, NOTTE_2, NOTTE_3 = "#0B0810", "#120D18", "#1E1726"
@@ -58,7 +61,7 @@ class Posa:
         """
         sx, sy, h = self.corona["S"]
         cx, cy = self.punto(sx, sy)
-        return adatta(font.forma(lettera), cx, cy, altezza=h * self.s * ingrandisci)
+        return adatta(font.forma(lettera), cx, cy, altezza=h * self.s * ingrandisci * SCALA_S)
 
 
 # ------------------------------------------------------------------ SVG
@@ -150,7 +153,7 @@ def logo_neon():
     S = P.S(TILT, 1.1)
     corpo = (luce(unisci(fascia, sagoma), ROSA, 0.2) + luce(S, CIANO, 0.12) +
              neon_tubo([fascia, sagoma], ROSA, ROSA_ANIMA, 12) +
-             neon_pieno(S, CIANO, CIANO_ANIMA, 5.2))
+             neon_pieno(S, CIANO, CIANO_ANIMA, 5.2 * SCALA_S))
     return documento("Dantès Cafè – logo 01 · Neon", corpo)
 
 
@@ -184,7 +187,7 @@ def logo_ambra():
              neon_tubo([fascia, corpo_c], AMBRA, AMBRA_ANIMA, 11) +
              neon_tubo([interno, fascia_int], ROSA, ROSA_ANIMA, 5, 0.8) +
              "".join(neon_pieno(p, ROSA, ROSA_ANIMA, 6) for p in pallini) +
-             neon_pieno(S, ROSA, ROSA_ANIMA, 5))
+             neon_pieno(S, ROSA, ROSA_ANIMA, 5 * SCALA_S))
     return documento("Dantès Cafè – logo 03 · Neon ambra", corpo)
 
 
@@ -295,7 +298,7 @@ def logo_oro():
              f'  <path d="{d(smalto)}" fill="url(#g-smalto)"/>\n'
              + "".join(f'  <path d="{d(p)}" fill="url(#g-perla)" stroke="#8C6B7E" stroke-width="2"/>\n' for p in perle)
              + "".join(gemme_svg)
-             + neon_pieno(S, ROSA, ROSA_ANIMA, 5, 0.9)
+             + neon_pieno(S, ROSA, ROSA_ANIMA, 5 * SCALA_S, 0.9)
              + f'  <path d="{" ".join(d(s) for s in stelle)}" fill="#FFFBEA" filter="url(#f-anima)"/>\n')
     return documento("Dantès Cafè – logo 05 · Oro", corpo, defs)
 
@@ -342,7 +345,7 @@ def logo_insegna():
              + viti_svg
              + neon_tubo([cornice], CIANO, CIANO_ANIMA, 9)
              + neon_tubo([fascia, sagoma], ROSA, ROSA_ANIMA, 11)
-             + neon_pieno(S, CIANO, CIANO_ANIMA, 4.6)
+             + neon_pieno(S, CIANO, CIANO_ANIMA, 4.6 * SCALA_S)
              + neon_pieno(scritta_tilt, AMBRA, AMBRA_ANIMA, 2.6))
     return documento("Dantès Cafè – logo 06 · Insegna H24", corpo, defs)
 
