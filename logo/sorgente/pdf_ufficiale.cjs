@@ -70,7 +70,7 @@ const testata = (occhiello, titolo, attacco) =>
 
 // ------------------------------------------------------------------ le pagine
 const copertina = `<section class="pagina copertina">
-  <p class="occhiello">Dantès Cafè · Frattocchie</p>
+  <p class="occhiello">Dantès Cafè</p>
   <img class="logo-copertina" src="${tmp('neon.png')}" alt="Il logo ufficiale di Dantès Cafè al neon">
   <div class="titolo-copertina">
     <h1>Logo ufficiale</h1>
@@ -176,11 +176,10 @@ const VERSIONI = [
 
 const COLORI = [
   ['Rosa neon', 'Gli anelli', '#FF4DB8', '255 77 184'],
-  ['Azzurro neon', 'La corona', '#45E6FF', '69 230 255'],
-  ['Ambra', 'Le stelle e le perle', '#FFB547', '255 181 71'],
+  ['Ambra', 'Le due stelle', '#FFB547', '255 181 71'],
   ['Crema', 'Le scritte', '#FFF6EC', '255 246 236'],
   ['Rosa tenue', 'Il bordo della S', '#F3A6D3', '243 166 211'],
-  ['Bianco', 'La S', '#FFFFFF', '255 255 255'],
+  ['Bianco', 'La corona, le perle e la S', '#FFFFFF', '255 255 255'],
   ['Notte', 'Lo sfondo: il primo al centro, il secondo ai bordi', '#1E1726<br>#0B0810', '30 23 38<br>11 8 16', 'linear-gradient(90deg, #1E1726, #0B0810)'],
 ];
 const colori = `<section class="pagina">
@@ -191,7 +190,7 @@ const colori = `<section class="pagina">
       <div class="campione" style="background:${sfondo || hex}"></div>
       <div><b>${nome}</b><span>${dove}</span></div><div class="codice">${hex}</div><div class="codice">${rgb}</div></div>`).join('')}
   </div>
-  <p class="riquadro">Sono colori RGB, quelli dello schermo. In tipografia vengono convertiti in CMYK, e in stampa il rosa e l’azzurro neon escono un po’ meno accesi: per magliette e insegne chiedi una prova di stampa.</p>
+  <p class="riquadro">Sono colori RGB, quelli dello schermo. In tipografia vengono convertiti in CMYK, e in stampa il rosa neon esce un po’ meno acceso: per magliette e insegne chiedi una prova di stampa.</p>
   ${piede(8)}
 </section>`;
 
@@ -223,7 +222,7 @@ const regole = `<section class="pagina">
   <div class="regole">
     <div><b>Niente modifiche</b><p>Non deformarlo, non ruotarlo e non aggiungere ombre, contorni o effetti. Se serve un altro colore, prendi la versione nera e ricolorala tutta.</p></div>
     <div><b>Lo sfondo giusto</b><p>Neon, colori piatti e bianco vanno su fondi scuri. Il nero va su fondi chiari.</p></div>
-    <div><b>Serigrafia</b><p>Ogni colore è un telaio da pagare: a un colore, nero o bianco, costa meno. Per i sei colori piatti conviene la stampa digitale (DTF o DTG).</p></div>
+    <div><b>Serigrafia</b><p>Ogni colore è un telaio da pagare: a un colore, nero o bianco, costa meno. Per i cinque colori piatti conviene la stampa digitale (DTF o DTG).</p></div>
     <div><b>I font</b><p>Le scritte sono in Outfit ExtraBold e la S è la «s» di Chewy, come nella scritta «Dantès» del sito. Nei file sono già forme: non serve installare niente.</p></div>
   </div>
   ${piede(9)}

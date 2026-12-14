@@ -1,4 +1,5 @@
-"""Logo ufficiale di Dantès Cafè: il badge (logo 07) con la S piccola al centro della corona.
+"""Logo ufficiale di Dantès Cafè: il badge nato dal logo 07, con la corona bianca, la S piccola al centro
+e «H24» in basso.
 
 Scrive gli SVG nella cartella logo-ufficiale/, in cima al repository, divisi per uso:
     instagram/              a colori con il fondo notte: l'immagine profilo e il master per il digitale
@@ -32,10 +33,17 @@ NERO = "#000000"
 # che con il bagliore intorno sembra più spesso di quanto è.
 TRATTO_ANELLI, TRATTO_CORONA = 12, 10.5
 CONTORNO_LETTERA = 0.052   # il bordo rosa intorno alla S, in frazione della sua altezza (come nel neon)
+# Rispetto al logo 07: in basso c'è solo «H24», centrata e grande quanto «DANTÈS CAFÈ»,
+# e la corona con le sue perle è tutta bianca (nel 07 erano azzurra e ambra), anche al neon.
+SCRITTA_SOTTO = "H24"
+CORONA, PERLE = G.BIANCO, G.BIANCO
+# Il bagliore della corona e delle perle è un po' più tenue degli altri neon (1 = uguale): il bianco
+# pieno illumina più del rosa, e a 1 la perla in basso si impasta col suo alone.
+FORZA_BIANCO = 0.75
 
 
 def badge(lettera=LETTERA):
-    """I pezzi del logo 07, misurati come in genera_logo.logo_badge(), uno per uno."""
+    """I pezzi del logo, misurati come in genera_logo.logo_badge() (logo 07), con solo «H24» in basso."""
     c = reale()
     r_est, r_int = 452, 350
     # la corona più grande che sta dentro l'anello interno, con 44 px di respiro dal tubo
@@ -54,12 +62,21 @@ def badge(lettera=LETTERA):
         return poligono([(cx, cy - r), (cx + k, cy - k), (cx + r, cy), (cx + k, cy + k),
                          (cx, cy + r), (cx - k, cy + k), (cx - r, cy), (cx - k, cy - k)])
 
+    # «H24» in basso, a metà della fascia come «DANTÈS CAFÈ» in alto. Va centrata sull'inchiostro delle
+    # lettere, non sui loro spazi: se pende da un lato, la si gira di quel poco lungo l'anello.
+    raggio_sotto = medio + cap / 2
+
+    def scritta_sotto(gradi):
+        return testo_su_arco(G.OUTFIT, SCRITTA_SOTTO, CX, CY, raggio_sotto, corpo_testo, gradi,
+                             sotto=True, spaziatura=0.16)
+    sx0, _, sx1, _ = limiti(scritta_sotto(90))
+    sotto = scritta_sotto(90 + math.degrees(((sx0 + sx1) / 2 - CX) / raggio_sotto))
+
     return {
         "anelli": [cerchio(CX, CY, r_est), cerchio(CX, CY, r_int)],
         "sopra": testo_su_arco(G.OUTFIT, "DANTÈS CAFÈ", CX, CY, medio - cap / 2, corpo_testo, -90,
                                spaziatura=0.16),
-        "sotto": testo_su_arco(G.OUTFIT, "FRATTOCCHIE · H24", CX, CY, medio + cap / 2, corpo_testo * 0.8, 90,
-                               sotto=True, spaziatura=0.14),
+        "sotto": sotto,
         "stelle": [stella(CX - medio, CY, 15), stella(CX + medio, CY, 15)],
         "corona": [P(c["fascia"]), P(c["corpo"])],
         "perle": [P(p) for p in c["perle"]],
@@ -86,7 +103,7 @@ def gruppo(nome, contenuto):
     return f'  <g id="{nome}">\n{contenuto}  </g>\n'
 
 
-# ------------------------------------------------------------------ neon (come il logo 07)
+# ------------------------------------------------------------------ neon
 def neon(b, titolo, con_fondo=True):
     """La versione al neon, con i bagliori. Senza fondo resta trasparente: per grafiche su sfondo scuro."""
     testo = f'{d(b["sopra"])} {d(b["sotto"])}'
@@ -95,8 +112,8 @@ def neon(b, titolo, con_fondo=True):
               + gruppo("scritte", f'  <path d="{testo}" fill="{G.CREMA}" opacity="0.5" filter="url(#f-bagliore)"/>\n'
                                   f'  <path d="{testo}" fill="{G.CREMA}"/>\n')
               + gruppo("stelle", "".join(G.neon_pieno(s, G.AMBRA, G.AMBRA_ANIMA, 2.5) for s in b["stelle"]))
-              + gruppo("corona", G.neon_tubo(b["corona"], G.CIANO, G.CIANO_ANIMA, 9))
-              + gruppo("perle", "".join(G.neon_pieno(p, G.AMBRA, G.AMBRA_ANIMA, 4) for p in b["perle"]))
+              + gruppo("corona", G.neon_tubo(b["corona"], CORONA, CORONA, 9, FORZA_BIANCO))
+              + gruppo("perle", "".join(G.neon_pieno(p, PERLE, PERLE, 4, FORZA_BIANCO) for p in b["perle"]))
               + gruppo("lettera", G.lettera_dantes(b["lettera"], 0.5)))
     return svg(titolo, corpo, filtri=True, fondo="notte" if con_fondo else None)
 
@@ -124,8 +141,8 @@ def colori_piatti(f, titolo):
     corpo = (gruppo("anelli", pieno(f["anelli"], G.ROSA))
              + gruppo("scritte", pieno(f["scritte"], G.CREMA))
              + gruppo("stelle", pieno(f["stelle"], G.AMBRA))
-             + gruppo("corona", pieno(f["corona"], G.CIANO))
-             + gruppo("perle", pieno(f["perle"], G.AMBRA))
+             + gruppo("corona", pieno(f["corona"], CORONA))
+             + gruppo("perle", pieno(f["perle"], PERLE))
              + gruppo("lettera", pieno(f["contorno_lettera"], G.ROSA_TENUE) + pieno(f["lettera"], G.BIANCO)))
     return svg(titolo, corpo)
 

@@ -1,6 +1,6 @@
 # Logo ufficiale · Dantès Cafè
 
-Il badge del logo 07, con la S piccola al centro della corona. Ha due anelli in neon rosa, con «DANTÈS CAFÈ» sopra e «FRATTOCCHIE · H24» sotto. Al centro c'è la corona reale capovolta, azzurra con le perle ambra. È pronto in tutte le versioni che servono: a colori per Instagram, in bianco e nero per la stampa, con lo sfondo trasparente per calendari, magliette e grafiche.
+Il badge nato dal logo 07, con la S piccola al centro della corona. Ha due anelli in neon rosa, con «DANTÈS CAFÈ» sopra e «H24» sotto, al centro. Dentro c'è la corona reale capovolta, tutta bianca come le sue perle: nella versione al neon è un neon bianco. È pronto in tutte le versioni che servono: a colori per Instagram, in bianco e nero per la stampa, con lo sfondo trasparente per calendari, magliette e grafiche.
 
 ![Le versioni del logo ufficiale](anteprima.png)
 
@@ -36,19 +36,18 @@ Il bagliore del neon è fatto con filtri che non tutti i programmi leggono allo 
 - **Misura minima.** Il cerchio del logo deve misurare almeno 4 cm in stampa e 200 pixel sullo schermo. Più piccolo, le scritte nell'anello non si leggono più. Nella foto profilo di Instagram si riconoscono comunque la corona e i colori.
 - **Spazio intorno.** Lascia intorno al cerchio uno spazio vuoto largo almeno quanto la fascia con le scritte.
 - **Niente modifiche.** Non deformarlo e non aggiungere ombre o contorni. Se serve un altro colore, prendi la versione nera o bianca e ricolorala tutta.
-- **Colori in stampa.** I file sono in RGB, i colori dello schermo. La tipografia li converte in CMYK, e in stampa il rosa e l'azzurro neon escono un po' meno accesi. Per magliette e insegne chiedi una prova.
-- **Serigrafia.** Ogni colore è un telaio da pagare, quindi a un colore (nero o bianco) costa meno. I colori piatti sono sei: per quelli conviene la stampa digitale (DTF o DTG).
+- **Colori in stampa.** I file sono in RGB, i colori dello schermo. La tipografia li converte in CMYK, e in stampa il rosa neon esce un po' meno acceso. Per magliette e insegne chiedi una prova.
+- **Serigrafia.** Ogni colore è un telaio da pagare, quindi a un colore (nero o bianco) costa meno. I colori piatti sono cinque: per quelli conviene la stampa digitale (DTF o DTG).
 
 ## I colori
 
 | Colore | HEX | RGB | Dove |
 |---|---|---|---|
 | Rosa neon | `#FF4DB8` | 255 77 184 | Anelli |
-| Azzurro neon | `#45E6FF` | 69 230 255 | Corona |
-| Ambra | `#FFB547` | 255 181 71 | Stelle e perle |
+| Ambra | `#FFB547` | 255 181 71 | Le due stelle |
 | Crema | `#FFF6EC` | 255 246 236 | Scritte |
 | Rosa tenue | `#F3A6D3` | 243 166 211 | Bordo della S |
-| Bianco | `#FFFFFF` | 255 255 255 | La S |
+| Bianco | `#FFFFFF` | 255 255 255 | Corona, perle e S |
 | Notte | `#1E1726` → `#0B0810` | 30 23 38 → 11 8 16 | Lo sfondo, dal centro ai bordi |
 
 ## Font

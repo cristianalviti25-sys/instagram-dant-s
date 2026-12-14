@@ -102,7 +102,7 @@ const scrivi = (nomeFile, html) => {
     figcaption{margin-top:14px;display:flex;flex-direction:column;gap:4px}
     figcaption b{font-size:23px;font-weight:800} figcaption span{font-size:18px;color:#C9BFD3}
   </style><h1>Dantès Cafè · logo ufficiale</h1>
-  <p class="sotto">Il badge con la S nella corona: le versioni per Instagram, per la stampa e per la grafica</p>
+  <p class="sotto">Il badge con la corona bianca e la S: le versioni per Instagram, per la stampa e per la grafica</p>
   <div class="griglia">${voci.map(tessera).join('')}</div>`;
   const p = await browser.newPage({ viewport: { width: 3 * 520 + 2 * 32 + 112, height: 600 }, deviceScaleFactor: 1 });
   await p.goto(scrivi('dantes-ufficiale-anteprima.html', foglio));
