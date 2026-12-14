@@ -1,0 +1,14 @@
+{
+"lead_in": 0.3,
+"hold": 3.2,
+"lines": [
+{"id": "T05-01", "who": "cornelio", "text": "Uno spritz!", "map_words": true, "gap": 0.25},
+{"id": "T05-02", "who": "cornelio", "text": "Per me analcolico!", "gap": 0.25},
+{"id": "T05-03", "who": "cornelio", "text": "Un succo, senza ghiaccio!", "gap": 0.25},
+{"id": "T05-04", "who": "cornelio", "text": "Una tonica, con tanto ghiaccio!", "gap": 0.3},
+{"id": "T05-05", "who": "cornelio", "text": "Un chinotto, un prosecco, una frizzante, una naturale, un bitter, una birra, un tè freddo, una spremuta!", "gap": 0.4},
+{"id": "T05-06", "who": "ugo", "text": "Fatto. Dodici ordini, dodici bicchieri.", "gap": 0.4},
+{"id": "T05-07", "who": "cornelio", "text": "Anzi… facciamo dodici spritz!", "gap": 0.4},
+{"id": "T05-08", "who": "ugo", "text": "Undici. Chi guida prende l'analcolico."}
+]
+}

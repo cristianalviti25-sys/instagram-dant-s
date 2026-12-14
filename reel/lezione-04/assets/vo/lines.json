@@ -1,0 +1,13 @@
+{
+"lead_in": 0.3,
+"hold": 3.2,
+"lines": [
+{"id": "L04-01", "who": "cornelio", "text": "Ugo, ho messo le tazzine in frigo. Così sono fresche!", "gap": 0.4},
+{"id": "L04-02", "who": "ugo", "text": "Così il caffè muore di freddo.", "gap": 0.4},
+{"id": "L04-03", "who": "ugo", "text": "La tazzina pesa più del caffè: se è fredda, gli ruba il calore.", "gap": 0.4},
+{"id": "L04-04", "who": "ugo", "text": "Per questo le teniamo sopra la macchina, al caldo.", "gap": 0.4},
+{"id": "L04-05", "who": "ugo", "text": "Così è caldo fino all'ultimo sorso.", "gap": 0.4},
+{"id": "L04-06", "who": "cornelio", "text": "Allora mi metto lassù anch'io!", "gap": 0.4},
+{"id": "L04-07", "who": "ugo", "text": "Due minuti, e sei un cornetto caldo."}
+]
+}

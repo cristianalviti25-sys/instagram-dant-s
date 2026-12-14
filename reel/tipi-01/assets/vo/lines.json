@@ -1,0 +1,13 @@
+{
+"lead_in": 0.3,
+"hold": 3.2,
+"lines": [
+{"id": "T01-01", "who": "cornelio", "text": "Un macchiato caldo, al vetro, con la schiuma a parte.", "gap": 0.4},
+{"id": "T01-02", "who": "ugo", "text": "Macchiato caldo: caffè con un goccio di latte caldo.", "gap": 0.4},
+{"id": "T01-03", "who": "ugo", "text": "Al vetro: nel bicchierino, non in tazza.", "gap": 0.4},
+{"id": "T01-04", "who": "ugo", "text": "Schiuma a parte: in una tazzina accanto.", "gap": 0.4},
+{"id": "T01-05", "who": "ugo", "text": "Ecco a lei.", "gap": 0.4},
+{"id": "T01-06", "who": "cornelio", "text": "Perfetto. Ora mi versa la schiuma dentro?", "gap": 0.4},
+{"id": "T01-07", "who": "ugo", "text": "Quindi… un macchiato."}
+]
+}

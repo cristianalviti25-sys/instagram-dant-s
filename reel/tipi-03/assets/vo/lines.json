@@ -1,0 +1,13 @@
+{
+"lead_in": 0.3,
+"hold": 3.2,
+"lines": [
+{"id": "T03-01", "who": "cornelio", "text": "Ugo… sono le tre. A quest'ora entrano solo i vampiri.", "gap": 0.4},
+{"id": "T03-02", "who": "ugo", "text": "A quest'ora entra chi ha appena finito di lavorare.", "gap": 0.4},
+{"id": "T03-03", "who": "notte", "text": "Un caffè, per favore. E grazie che siete aperti.", "gap": 0.4},
+{"id": "T03-04", "who": "cornelio", "text": "È la persona più gentile del mondo!", "gap": 0.4},
+{"id": "T03-05", "who": "cornelio", "text": "Tenga, le regalo un cornetto: me!", "gap": 0.4},
+{"id": "T03-06", "who": "ugo", "text": "Cornelio, tu non sei in vendita.", "gap": 0.4},
+{"id": "T03-07", "who": "cornelio", "text": "Infatti: in regalo!"}
+]
+}

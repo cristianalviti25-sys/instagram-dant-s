@@ -1,0 +1,13 @@
+{
+"lead_in": 0.3,
+"hold": 3.2,
+"lines": [
+{"id": "L03-01", "who": "cornelio", "text": "Ecco il tuo cappuccino, Ugo!", "gap": 0.4},
+{"id": "L03-02", "who": "ugo", "text": "Quello è un latte macchiato. Sembrano uguali, ma sono al contrario.", "gap": 0.4},
+{"id": "L03-03", "who": "ugo", "text": "Cappuccino: prima il caffè, in tazza. Poi il latte montato.", "gap": 0.4},
+{"id": "L03-04", "who": "ugo", "text": "Latte macchiato: prima il latte, nel bicchiere. Poi il caffè, che lo macchia.", "gap": 0.4},
+{"id": "L03-05", "who": "ugo", "text": "Per questo resta a strati.", "map_words": true, "gap": 0.4},
+{"id": "L03-06", "who": "cornelio", "text": "E se li prendo tutti e due?", "gap": 0.4},
+{"id": "L03-07", "who": "ugo", "text": "Si chiama fame, Cornelio."}
+]
+}

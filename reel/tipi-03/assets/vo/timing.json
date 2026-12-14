@@ -1,0 +1,48 @@
+{
+ "total": 23.1,
+ "end": 24.2,
+ "lines": [
+  {
+   "id": "T03-01",
+   "who": "cornelio",
+   "start": 0.3,
+   "end": 4.15
+  },
+  {
+   "id": "T03-02",
+   "who": "ugo",
+   "start": 4.55,
+   "end": 7.27
+  },
+  {
+   "id": "T03-03",
+   "who": "notte",
+   "start": 7.67,
+   "end": 10.62
+  },
+  {
+   "id": "T03-04",
+   "who": "cornelio",
+   "start": 11.02,
+   "end": 13.28
+  },
+  {
+   "id": "T03-05",
+   "who": "cornelio",
+   "start": 13.68,
+   "end": 16.15
+  },
+  {
+   "id": "T03-06",
+   "who": "ugo",
+   "start": 16.55,
+   "end": 18.72
+  },
+  {
+   "id": "T03-07",
+   "who": "cornelio",
+   "start": 19.12,
+   "end": 20.96
+  }
+ ]
+}

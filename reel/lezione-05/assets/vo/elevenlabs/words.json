@@ -1,0 +1,262 @@
+{
+ "L05-01-cornelio.mp3": {
+  "text": "Ugo, è nevicato!",
+  "words": [
+   {
+    "text": "Ugo,",
+    "start": 0.62,
+    "end": 1.5
+   },
+   {
+    "text": "è",
+    "start": 1.5,
+    "end": 1.82
+   },
+   {
+    "text": "nevicato!",
+    "start": 1.82,
+    "end": 2.86
+   }
+  ]
+ },
+ "L05-02-ugo.mp3": {
+  "text": "No, hai riso mentre mordevi un bombolone.",
+  "words": [
+   {
+    "text": "No,",
+    "start": -0.18,
+    "end": 0.54
+   },
+   {
+    "text": "hai",
+    "start": 0.54,
+    "end": 0.94
+   },
+   {
+    "text": "riso",
+    "start": 0.94,
+    "end": 1.26
+   },
+   {
+    "text": "mentre",
+    "start": 1.26,
+    "end": 1.5
+   },
+   {
+    "text": "mordevi",
+    "start": 1.5,
+    "end": 2.06
+   },
+   {
+    "text": "un",
+    "start": 2.06,
+    "end": 2.14
+   },
+   {
+    "text": "bombolone.",
+    "start": 2.14,
+    "end": 3.26
+   }
+  ]
+ },
+ "L05-03-ugo.mp3": {
+  "text": "1. Tovagliolo sotto. Sempre.",
+  "words": [
+   {
+    "text": "1.",
+    "start": -0.18,
+    "end": 0.54
+   },
+   {
+    "text": "Tovagliolo",
+    "start": 0.54,
+    "end": 1.42
+   },
+   {
+    "text": "sotto.",
+    "start": 1.42,
+    "end": 2.22
+   },
+   {
+    "text": "Sempre.",
+    "start": 2.22,
+    "end": 3.18
+   }
+  ]
+ },
+ "L05-04-ugo.mp3": {
+  "text": "2. Mordi di lato, dove c'è meno zucchero.",
+  "words": [
+   {
+    "text": "2.",
+    "start": -0.18,
+    "end": 0.62
+   },
+   {
+    "text": "Mordi",
+    "start": 0.62,
+    "end": 1.18
+   },
+   {
+    "text": "di",
+    "start": 1.18,
+    "end": 1.34
+   },
+   {
+    "text": "lato,",
+    "start": 1.34,
+    "end": 1.9
+   },
+   {
+    "text": "dove",
+    "start": 1.9,
+    "end": 2.14
+   },
+   {
+    "text": "c'è",
+    "start": 2.14,
+    "end": 2.38
+   },
+   {
+    "text": "meno",
+    "start": 2.38,
+    "end": 2.62
+   },
+   {
+    "text": "zucchero.",
+    "start": 2.62,
+    "end": 3.58
+   }
+  ]
+ },
+ "L05-05-ugo.mp3": {
+  "text": "3. Mentre mordi, non parlare e non ridere. Lo zucchero vola col fiato.",
+  "words": [
+   {
+    "text": "3.",
+    "start": -0.18,
+    "end": 0.62
+   },
+   {
+    "text": "Mentre",
+    "start": 0.62,
+    "end": 1.1
+   },
+   {
+    "text": "mordi,",
+    "start": 1.1,
+    "end": 1.82
+   },
+   {
+    "text": "non",
+    "start": 1.82,
+    "end": 2.06
+   },
+   {
+    "text": "parlare",
+    "start": 2.06,
+    "end": 2.62
+   },
+   {
+    "text": "e",
+    "start": 2.62,
+    "end": 2.86
+   },
+   {
+    "text": "non",
+    "start": 2.86,
+    "end": 3.1
+   },
+   {
+    "text": "ridere.",
+    "start": 3.1,
+    "end": 3.74
+   },
+   {
+    "text": "Lo",
+    "start": 3.74,
+    "end": 4.06
+   },
+   {
+    "text": "zucchero",
+    "start": 4.06,
+    "end": 4.62
+   },
+   {
+    "text": "vola",
+    "start": 4.62,
+    "end": 5.02
+   },
+   {
+    "text": "col",
+    "start": 5.02,
+    "end": 5.26
+   },
+   {
+    "text": "fiato.",
+    "start": 5.26,
+    "end": 6.14
+   }
+  ]
+ },
+ "L05-06-cornelio.mp3": {
+  "text": "Facile, guarda.",
+  "words": [
+   {
+    "text": "Facile,",
+    "start": -0.18,
+    "end": 0.94
+   },
+   {
+    "text": "guarda.",
+    "start": 0.94,
+    "end": 1.9
+   }
+  ]
+ },
+ "L05-07-ugo.mp3": {
+  "text": "4. Mai puntare la crema verso il barista.",
+  "words": [
+   {
+    "text": "4.",
+    "start": -0.18,
+    "end": 0.62
+   },
+   {
+    "text": "Mai",
+    "start": 0.86,
+    "end": 1.26
+   },
+   {
+    "text": "puntare",
+    "start": 1.26,
+    "end": 1.74
+   },
+   {
+    "text": "la",
+    "start": 1.74,
+    "end": 1.9
+   },
+   {
+    "text": "crema",
+    "start": 1.9,
+    "end": 2.3
+   },
+   {
+    "text": "verso",
+    "start": 2.3,
+    "end": 2.54
+   },
+   {
+    "text": "il",
+    "start": 2.54,
+    "end": 2.7
+   },
+   {
+    "text": "barista.",
+    "start": 2.7,
+    "end": 3.5
+   }
+  ]
+ }
+}

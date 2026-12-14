@@ -1,0 +1,15 @@
+{
+"lead_in": 0.3,
+"hold": 3.2,
+"lines": [
+{"id": "T04-01", "who": "cornelio", "text": "Offro io!", "gap": 0.3},
+{"id": "T04-02", "who": "zia", "text": "Ma quando mai! Pago io!", "gap": 0.3},
+{"id": "T04-03", "who": "cornelio", "text": "Zia, giù le mani dal portafoglio!", "gap": 0.3},
+{"id": "T04-04", "who": "zia", "text": "Sei mio nipote: pago io!", "map_words": true, "gap": 0.35},
+{"id": "T04-05", "who": "ugo", "text": "Fermi. È già pagato.", "gap": 0.35},
+{"id": "T04-06", "who": "cornelio", "text": "Da chi?!", "also": ["zia"], "map_words": true, "gap": 0.4},
+{"id": "T04-07", "who": "ugo", "text": "Da uno passato ieri. Si chiama caffè sospeso.", "gap": 0.4},
+{"id": "T04-08", "who": "zia", "text": "È un'usanza di Napoli: paghi un caffè per chi arriva dopo.", "gap": 0.4},
+{"id": "T04-09", "who": "cornelio", "text": "Allora offro io… a quello di domani!"}
+]
+}

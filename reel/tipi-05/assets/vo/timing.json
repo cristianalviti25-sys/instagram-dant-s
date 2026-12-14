@@ -1,0 +1,54 @@
+{
+ "total": 24.56,
+ "end": 25.7,
+ "lines": [
+  {
+   "id": "T05-01",
+   "who": "cornelio",
+   "start": 0.3,
+   "end": 1.28
+  },
+  {
+   "id": "T05-02",
+   "who": "cornelio",
+   "start": 1.53,
+   "end": 2.89
+  },
+  {
+   "id": "T05-03",
+   "who": "cornelio",
+   "start": 3.14,
+   "end": 4.89
+  },
+  {
+   "id": "T05-04",
+   "who": "cornelio",
+   "start": 5.14,
+   "end": 7.27
+  },
+  {
+   "id": "T05-05",
+   "who": "cornelio",
+   "start": 7.57,
+   "end": 12.72
+  },
+  {
+   "id": "T05-06",
+   "who": "ugo",
+   "start": 13.12,
+   "end": 16.19
+  },
+  {
+   "id": "T05-07",
+   "who": "cornelio",
+   "start": 16.59,
+   "end": 19.09
+  },
+  {
+   "id": "T05-08",
+   "who": "ugo",
+   "start": 19.49,
+   "end": 22.42
+  }
+ ]
+}

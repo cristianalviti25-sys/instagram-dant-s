@@ -1,0 +1,272 @@
+{
+ "T05-01-cornelio.mp3": {
+  "text": "У нас приться.",
+  "words": [
+   {
+    "text": "У",
+    "start": -0.18,
+    "end": 0.06
+   },
+   {
+    "text": "нас",
+    "start": 0.06,
+    "end": 0.22
+   },
+   {
+    "text": "приться.",
+    "start": 0.38,
+    "end": 1.1
+   }
+  ]
+ },
+ "T05-02-cornelio.mp3": {
+  "text": "Per me analcolico.",
+  "words": [
+   {
+    "text": "Per",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "me",
+    "start": 0.14,
+    "end": 0.38
+   },
+   {
+    "text": "analcolico.",
+    "start": 0.62,
+    "end": 1.9
+   }
+  ]
+ },
+ "T05-03-cornelio.mp3": {
+  "text": "Un succo senza ghiaccio.",
+  "words": [
+   {
+    "text": "Un",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "succo",
+    "start": 0.14,
+    "end": 0.78
+   },
+   {
+    "text": "senza",
+    "start": 0.86,
+    "end": 1.26
+   },
+   {
+    "text": "ghiaccio.",
+    "start": 1.26,
+    "end": 2.22
+   }
+  ]
+ },
+ "T05-04-cornelio.mp3": {
+  "text": "Una tonica con tanto ghiaccio.",
+  "words": [
+   {
+    "text": "Una",
+    "start": -0.18,
+    "end": 0.3
+   },
+   {
+    "text": "tonica",
+    "start": 0.3,
+    "end": 0.86
+   },
+   {
+    "text": "con",
+    "start": 1.02,
+    "end": 1.34
+   },
+   {
+    "text": "tanto",
+    "start": 1.34,
+    "end": 1.66
+   },
+   {
+    "text": "ghiaccio.",
+    "start": 1.66,
+    "end": 2.62
+   }
+  ]
+ },
+ "T05-05-cornelio.mp3": {
+  "text": "Un chinotto, un prosecco, una frizzante, una naturale, un bitter, una birra, un tè freddo, una spremuta!",
+  "words": [
+   {
+    "text": "Un",
+    "start": -0.26,
+    "end": 0.06
+   },
+   {
+    "text": "chinotto,",
+    "start": 0.06,
+    "end": 0.62
+   },
+   {
+    "text": "un",
+    "start": 0.62,
+    "end": 0.78
+   },
+   {
+    "text": "prosecco,",
+    "start": 0.78,
+    "end": 1.34
+   },
+   {
+    "text": "una",
+    "start": 1.34,
+    "end": 1.5
+   },
+   {
+    "text": "frizzante,",
+    "start": 1.5,
+    "end": 2.06
+   },
+   {
+    "text": "una",
+    "start": 2.06,
+    "end": 2.3
+   },
+   {
+    "text": "naturale,",
+    "start": 2.3,
+    "end": 2.62
+   },
+   {
+    "text": "un",
+    "start": 2.62,
+    "end": 2.78
+   },
+   {
+    "text": "bitter,",
+    "start": 2.78,
+    "end": 3.26
+   },
+   {
+    "text": "una",
+    "start": 3.26,
+    "end": 3.42
+   },
+   {
+    "text": "birra,",
+    "start": 3.42,
+    "end": 3.74
+   },
+   {
+    "text": "un",
+    "start": 3.74,
+    "end": 3.82
+   },
+   {
+    "text": "tè",
+    "start": 3.82,
+    "end": 3.98
+   },
+   {
+    "text": "freddo,",
+    "start": 4.06,
+    "end": 4.46
+   },
+   {
+    "text": "una",
+    "start": 4.46,
+    "end": 4.62
+   },
+   {
+    "text": "spremuta!",
+    "start": 4.62,
+    "end": 5.74
+   }
+  ]
+ },
+ "T05-06-ugo.mp3": {
+  "text": "Fatto. 12 ordini, 12 bicchieri.",
+  "words": [
+   {
+    "text": "Fatto.",
+    "start": -0.18,
+    "end": 0.78
+   },
+   {
+    "text": "12",
+    "start": 0.78,
+    "end": 1.42
+   },
+   {
+    "text": "ordini,",
+    "start": 1.42,
+    "end": 1.98
+   },
+   {
+    "text": "12",
+    "start": 1.98,
+    "end": 2.54
+   },
+   {
+    "text": "bicchieri.",
+    "start": 2.54,
+    "end": 3.58
+   }
+  ]
+ },
+ "T05-07-cornelio.mp3": {
+  "text": "Anzi, facciamo 12 spritz.",
+  "words": [
+   {
+    "text": "Anzi,",
+    "start": -0.18,
+    "end": 0.94
+   },
+   {
+    "text": "facciamo",
+    "start": 0.94,
+    "end": 1.42
+   },
+   {
+    "text": "12",
+    "start": 1.42,
+    "end": 1.98
+   },
+   {
+    "text": "spritz.",
+    "start": 1.98,
+    "end": 3.02
+   }
+  ]
+ },
+ "T05-08-ugo.mp3": {
+  "text": "11. Chi guida prende l'analcolico.",
+  "words": [
+   {
+    "text": "11.",
+    "start": -0.18,
+    "end": 0.86
+   },
+   {
+    "text": "Chi",
+    "start": 0.86,
+    "end": 1.18
+   },
+   {
+    "text": "guida",
+    "start": 1.18,
+    "end": 1.58
+   },
+   {
+    "text": "prende",
+    "start": 1.74,
+    "end": 2.06
+   },
+   {
+    "text": "l'analcolico.",
+    "start": 2.06,
+    "end": 3.34
+   }
+  ]
+ }
+}

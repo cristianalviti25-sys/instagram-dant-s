@@ -1,0 +1,300 @@
+/* Shared look of the Dantès reels: fonts, hook, labels, captions, end card (from lezione-01). */
+@font-face {
+  font-family: "Chewy";
+  src: url(../fonts/chewy-latin.woff2) format("woff2");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url(../fonts/outfit-latin.woff2) format("woff2");
+  font-weight: 400 900;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Outfit";
+  src: url(../fonts/outfit-latin-ext.woff2) format("woff2");
+  font-weight: 400 900;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Noto Color Emoji";
+  src: url(../fonts/noto-emoji-subset.ttf) format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Tilt Neon";
+  src: url(../fonts/tilt-neon-latin.woff2) format("woff2");
+  font-weight: 400;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #0b0810;
+}
+#root {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: #0b0810;
+}
+.full {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1080px;
+  height: 1920px;
+  pointer-events: none;
+}
+#gl {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1080px;
+  height: 1920px;
+  display: block;
+}
+#vignette {
+  background: radial-gradient(ellipse 78% 62% at 50% 42%, rgba(11, 8, 16, 0) 58%, rgba(11, 8, 16, 0.62) 100%);
+}
+#shade {
+  background: linear-gradient(180deg, rgba(11, 8, 16, 0) 62%, rgba(11, 8, 16, 0.42) 80%, rgba(11, 8, 16, 0.7) 100%);
+}
+#dim {
+  background: rgba(11, 8, 16, 0.55);
+  opacity: 0;
+}
+.emo {
+  font-family: "Noto Color Emoji", sans-serif;
+  -webkit-text-stroke: 0;
+}
+
+/* ---------- hook ---------- */
+#hook {
+  position: absolute;
+  left: 60px;
+  width: 960px;
+  top: 268px;
+  text-align: center;
+  font-family: "Chewy", cursive;
+  color: #fff;
+  line-height: 0.98;
+  opacity: 0;
+}
+#hook .r {
+  display: block;
+  font-size: 104px;
+  -webkit-text-stroke: 14px #0b0810;
+  paint-order: stroke fill;
+  text-shadow: 0 10px 0 #0b0810, 0 0 34px rgba(255, 77, 184, 0.55);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+#hook .r.big {
+  font-size: 140px;
+  color: #ff4db8;
+  text-shadow: 0 12px 0 #0b0810, 0 0 44px rgba(255, 77, 184, 0.9);
+}
+#hook .r.cy {
+  color: #45e6ff;
+  text-shadow: 0 12px 0 #0b0810, 0 0 44px rgba(69, 230, 255, 0.9);
+}
+#hook .emo {
+  font-size: 112px;
+  vertical-align: 0.06em;
+}
+
+/* ---------- top labels ---------- */
+.label {
+  position: absolute;
+  left: 64px;
+  top: 282px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  opacity: 0;
+}
+.label .num {
+  flex: none;
+  width: 118px;
+  height: 118px;
+  border-radius: 50%;
+  background: #ff4db8;
+  color: #fff;
+  font-family: "Chewy", cursive;
+  font-size: 92px;
+  line-height: 118px;
+  text-align: center;
+  box-shadow: 0 0 0 7px #0b0810, 0 0 34px rgba(255, 77, 184, 0.85);
+  -webkit-text-stroke: 8px #0b0810;
+  paint-order: stroke fill;
+}
+.label .num.emo {
+  background: #2a1d38;
+  font-size: 70px;
+  -webkit-text-stroke: 0;
+  box-shadow: 0 0 0 7px #0b0810, 0 0 0 12px #ff4db8, 0 0 34px rgba(255, 77, 184, 0.85);
+}
+.label .num.gold {
+  background: #ffb547;
+  box-shadow: 0 0 0 7px #0b0810, 0 0 34px rgba(255, 181, 71, 0.85);
+}
+.label .txt {
+  font-family: "Chewy", cursive;
+  font-size: 84px;
+  color: #fff;
+  -webkit-text-stroke: 13px #0b0810;
+  paint-order: stroke fill;
+  text-shadow: 0 8px 0 #0b0810, 0 0 26px rgba(69, 230, 255, 0.55);
+  white-space: nowrap;
+}
+.label .txt b {
+  color: #45e6ff;
+  font-weight: 400;
+}
+#tag {
+  position: absolute;
+  left: 64px;
+  top: 290px;
+  padding: 16px 34px 18px;
+  border-radius: 999px;
+  background: rgba(11, 8, 16, 0.78);
+  border: 5px solid #45e6ff;
+  box-shadow: 0 0 30px rgba(69, 230, 255, 0.6), inset 0 0 18px rgba(69, 230, 255, 0.25);
+  font-family: "Outfit", sans-serif;
+  font-weight: 800;
+  font-size: 50px;
+  color: #fff;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  opacity: 0;
+}
+#tag .c {
+  font-family: "Chewy", cursive;
+  font-weight: 400;
+  color: #ff4db8;
+  font-size: 58px;
+}
+
+/* a small neon pill anywhere on screen (explanations, clocks) */
+.pill {
+  position: absolute;
+  padding: 12px 30px 14px;
+  border-radius: 999px;
+  background: rgba(11, 8, 16, 0.8);
+  border: 5px solid #45e6ff;
+  box-shadow: 0 0 26px rgba(69, 230, 255, 0.55);
+  font-family: "Outfit", sans-serif;
+  font-weight: 800;
+  font-size: 46px;
+  color: #fff;
+  white-space: nowrap;
+  opacity: 0;
+}
+.pill.pk {
+  border-color: #ff4db8;
+  box-shadow: 0 0 26px rgba(255, 77, 184, 0.6);
+}
+.pill.gd {
+  border-color: #ffb547;
+  box-shadow: 0 0 26px rgba(255, 181, 71, 0.6);
+}
+.pill b {
+  color: #45e6ff;
+  font-weight: 800;
+}
+.pill.pk b {
+  color: #ff8fd0;
+}
+.pill.gd b {
+  color: #ffcf7f;
+}
+
+/* ---------- captions ---------- */
+#caps {
+  position: absolute;
+  left: 90px;
+  width: 900px;
+  top: 1288px;
+  height: 180px;
+}
+.cap {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 900px;
+  text-align: center;
+  font-family: "Outfit", sans-serif;
+  font-weight: 800;
+  font-size: 82px;
+  line-height: 1.04;
+  color: #fff;
+  opacity: 0;
+}
+.cap .w {
+  display: inline-block;
+  margin: 0 0.12em;
+  -webkit-text-stroke: 13px #0b0810;
+  paint-order: stroke fill;
+  text-shadow: 0 7px 0 #0b0810, 0 0 22px rgba(11, 8, 16, 0.85);
+}
+.cap.cornelio .w {
+  color: #ffd27a;
+}
+.cap.zia .w {
+  color: #d9b8ff;
+}
+.cap.notte .w {
+  color: #a6f5cf;
+}
+.cap .w.kp {
+  color: #ff4db8;
+}
+.cap .w.kc {
+  color: #45e6ff;
+}
+
+/* ---------- end card ---------- */
+#logo {
+  position: absolute;
+  left: 270px;
+  top: 232px;
+  width: 540px;
+  height: 446px;
+  opacity: 0;
+}
+#logo::before {
+  content: "";
+  position: absolute;
+  left: -150px;
+  top: -90px;
+  right: -150px;
+  bottom: -60px;
+  background: radial-gradient(ellipse at 50% 52%, rgba(11, 8, 16, 0.86) 0%, rgba(11, 8, 16, 0.62) 46%, rgba(11, 8, 16, 0) 74%);
+}
+#logo img {
+  position: relative;
+  width: 540px;
+  height: 446px;
+  display: block;
+}
+#h24 {
+  position: absolute;
+  left: 60px;
+  width: 960px;
+  top: 680px;
+  text-align: center;
+  font-family: "Chewy", cursive;
+  font-size: 74px;
+  color: #fff;
+  -webkit-text-stroke: 12px #0b0810;
+  paint-order: stroke fill;
+  text-shadow: 0 8px 0 #0b0810, 0 0 30px rgba(255, 77, 184, 0.9);
+  opacity: 0;
+  white-space: nowrap;
+}
+#h24 b {
+  color: #45e6ff;
+  font-weight: 400;
+}

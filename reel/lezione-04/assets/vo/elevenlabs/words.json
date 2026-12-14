@@ -1,0 +1,317 @@
+{
+ "L04-01-cornelio.mp3": {
+  "text": "Ugo, ho messo le tazzine in frigo, così sono fresche.",
+  "words": [
+   {
+    "text": "Ugo,",
+    "start": -0.18,
+    "end": 0.62
+   },
+   {
+    "text": "ho",
+    "start": 0.62,
+    "end": 0.78
+   },
+   {
+    "text": "messo",
+    "start": 0.78,
+    "end": 1.1
+   },
+   {
+    "text": "le",
+    "start": 1.1,
+    "end": 1.26
+   },
+   {
+    "text": "tazzine",
+    "start": 1.26,
+    "end": 1.82
+   },
+   {
+    "text": "in",
+    "start": 1.82,
+    "end": 1.9
+   },
+   {
+    "text": "frigo,",
+    "start": 1.9,
+    "end": 2.46
+   },
+   {
+    "text": "così",
+    "start": 2.46,
+    "end": 2.78
+   },
+   {
+    "text": "sono",
+    "start": 2.78,
+    "end": 3.02
+   },
+   {
+    "text": "fresche.",
+    "start": 3.02,
+    "end": 3.9
+   }
+  ]
+ },
+ "L04-02-ugo.mp3": {
+  "text": "Così il caffè muore di freddo.",
+  "words": [
+   {
+    "text": "Così",
+    "start": -0.26,
+    "end": 0.3
+   },
+   {
+    "text": "il",
+    "start": 0.38,
+    "end": 0.62
+   },
+   {
+    "text": "caffè",
+    "start": 0.62,
+    "end": 1.18
+   },
+   {
+    "text": "muore",
+    "start": 1.18,
+    "end": 1.58
+   },
+   {
+    "text": "di",
+    "start": 1.58,
+    "end": 1.74
+   },
+   {
+    "text": "freddo.",
+    "start": 1.74,
+    "end": 2.54
+   }
+  ]
+ },
+ "L04-03-ugo.mp3": {
+  "text": "La tazzina pesa più del caffè. Se è fredda, gli ruba il calore.",
+  "words": [
+   {
+    "text": "La",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "tazzina",
+    "start": 0.14,
+    "end": 0.78
+   },
+   {
+    "text": "pesa",
+    "start": 0.78,
+    "end": 1.18
+   },
+   {
+    "text": "più",
+    "start": 1.18,
+    "end": 1.42
+   },
+   {
+    "text": "del",
+    "start": 1.42,
+    "end": 1.58
+   },
+   {
+    "text": "caffè.",
+    "start": 1.58,
+    "end": 2.22
+   },
+   {
+    "text": "Se",
+    "start": 2.22,
+    "end": 2.38
+   },
+   {
+    "text": "è",
+    "start": 2.38,
+    "end": 2.54
+   },
+   {
+    "text": "fredda,",
+    "start": 2.54,
+    "end": 3.18
+   },
+   {
+    "text": "gli",
+    "start": 3.18,
+    "end": 3.34
+   },
+   {
+    "text": "ruba",
+    "start": 3.34,
+    "end": 3.74
+   },
+   {
+    "text": "il",
+    "start": 3.74,
+    "end": 3.82
+   },
+   {
+    "text": "calore.",
+    "start": 3.82,
+    "end": 4.54
+   }
+  ]
+ },
+ "L04-04-ugo.mp3": {
+  "text": "Per questo le teniamo sopra la macchina, al caldo.",
+  "words": [
+   {
+    "text": "Per",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "questo",
+    "start": 0.14,
+    "end": 0.46
+   },
+   {
+    "text": "le",
+    "start": 0.46,
+    "end": 0.7
+   },
+   {
+    "text": "teniamo",
+    "start": 0.7,
+    "end": 1.18
+   },
+   {
+    "text": "sopra",
+    "start": 1.18,
+    "end": 1.5
+   },
+   {
+    "text": "la",
+    "start": 1.5,
+    "end": 1.58
+   },
+   {
+    "text": "macchina,",
+    "start": 1.58,
+    "end": 2.22
+   },
+   {
+    "text": "al",
+    "start": 2.22,
+    "end": 2.46
+   },
+   {
+    "text": "caldo.",
+    "start": 2.46,
+    "end": 3.26
+   }
+  ]
+ },
+ "L04-05-ugo.mp3": {
+  "text": "Così è caldo fino all'ultimo sorso.",
+  "words": [
+   {
+    "text": "Così",
+    "start": -0.18,
+    "end": 0.38
+   },
+   {
+    "text": "è",
+    "start": 0.38,
+    "end": 0.62
+   },
+   {
+    "text": "caldo",
+    "start": 0.62,
+    "end": 1.02
+   },
+   {
+    "text": "fino",
+    "start": 1.02,
+    "end": 1.26
+   },
+   {
+    "text": "all'ultimo",
+    "start": 1.26,
+    "end": 1.98
+   },
+   {
+    "text": "sorso.",
+    "start": 1.98,
+    "end": 2.78
+   }
+  ]
+ },
+ "L04-06-cornelio.mp3": {
+  "text": "Allora mi metto lassù anch'io.",
+  "words": [
+   {
+    "text": "Allora",
+    "start": -0.18,
+    "end": 0.3
+   },
+   {
+    "text": "mi",
+    "start": 0.3,
+    "end": 0.54
+   },
+   {
+    "text": "metto",
+    "start": 0.54,
+    "end": 0.86
+   },
+   {
+    "text": "lassù",
+    "start": 0.86,
+    "end": 1.34
+   },
+   {
+    "text": "anch'io.",
+    "start": 1.34,
+    "end": 2.14
+   }
+  ]
+ },
+ "L04-07-ugo.mp3": {
+  "text": "Due minuti e sei un cornetto caldo.",
+  "words": [
+   {
+    "text": "Due",
+    "start": -0.18,
+    "end": 0.38
+   },
+   {
+    "text": "minuti",
+    "start": 0.38,
+    "end": 0.86
+   },
+   {
+    "text": "e",
+    "start": 0.86,
+    "end": 1.1
+   },
+   {
+    "text": "sei",
+    "start": 1.1,
+    "end": 1.34
+   },
+   {
+    "text": "un",
+    "start": 1.34,
+    "end": 1.5
+   },
+   {
+    "text": "cornetto",
+    "start": 1.5,
+    "end": 2.14
+   },
+   {
+    "text": "caldo.",
+    "start": 2.14,
+    "end": 2.86
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+"lead_in": 0.3,
+"hold": 3.2,
+"lines": [
+{"id": "L02-01", "who": "cornelio", "text": "Ugo! Il caffè è pronto in tre secondi!", "gap": 0.4},
+{"id": "L02-02", "who": "ugo", "text": "Quella è acqua sporca. L'espresso vuole venticinque secondi.", "gap": 0.4},
+{"id": "L02-03", "who": "ugo", "text": "Uno: sette grammi, macinati al momento, pressati dritti.", "gap": 0.4},
+{"id": "L02-04", "who": "ugo", "text": "Due: venticinque secondi. Deve scendere come miele.", "gap": 0.4},
+{"id": "L02-05", "who": "ugo", "text": "Tre: la crema. Nocciola, fitta, senza buchi.", "gap": 0.4},
+{"id": "L02-06", "who": "cornelio", "text": "Venticinque secondi? Io non so aspettare!", "gap": 0.4},
+{"id": "L02-07", "who": "ugo", "text": "Hai appena guardato questo video: venticinque secondi. Ce la fai."}
+]
+}

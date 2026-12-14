@@ -1,0 +1,232 @@
+{
+ "T02-01-cornelio.mp3": {
+  "text": "Un cappuccino, per favore!",
+  "words": [
+   {
+    "text": "Un",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "cappuccino,",
+    "start": 0.14,
+    "end": 1.02
+   },
+   {
+    "text": "per",
+    "start": 1.02,
+    "end": 1.26
+   },
+   {
+    "text": "favore!",
+    "start": 1.26,
+    "end": 2.06
+   }
+  ]
+ },
+ "T02-02-cornelio.mp3": {
+  "text": "Sono le dieci di sera, vero?",
+  "words": [
+   {
+    "text": "Sono",
+    "start": -0.18,
+    "end": 0.46
+   },
+   {
+    "text": "le",
+    "start": 0.46,
+    "end": 0.62
+   },
+   {
+    "text": "dieci",
+    "start": 0.62,
+    "end": 1.02
+   },
+   {
+    "text": "di",
+    "start": 1.02,
+    "end": 1.18
+   },
+   {
+    "text": "sera,",
+    "start": 1.18,
+    "end": 1.66
+   },
+   {
+    "text": "vero?",
+    "start": 1.66,
+    "end": 2.38
+   }
+  ]
+ },
+ "T02-03-ugo.mp3": {
+  "text": "Per noi italiani, il cappuccino è colazione, è quasi un pasto.",
+  "words": [
+   {
+    "text": "Per",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "noi",
+    "start": 0.14,
+    "end": 0.46
+   },
+   {
+    "text": "italiani,",
+    "start": 0.46,
+    "end": 1.1
+   },
+   {
+    "text": "il",
+    "start": 1.1,
+    "end": 1.26
+   },
+   {
+    "text": "cappuccino",
+    "start": 1.26,
+    "end": 1.98
+   },
+   {
+    "text": "è",
+    "start": 1.98,
+    "end": 2.22
+   },
+   {
+    "text": "colazione,",
+    "start": 2.22,
+    "end": 3.1
+   },
+   {
+    "text": "è",
+    "start": 3.1,
+    "end": 3.26
+   },
+   {
+    "text": "quasi",
+    "start": 3.26,
+    "end": 3.58
+   },
+   {
+    "text": "un",
+    "start": 3.58,
+    "end": 3.82
+   },
+   {
+    "text": "pasto.",
+    "start": 3.82,
+    "end": 4.54
+   }
+  ]
+ },
+ "T02-04-cornelio.mp3": {
+  "text": "Quindi niente cappuccino.",
+  "words": [
+   {
+    "text": "Quindi",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "niente",
+    "start": 0.3,
+    "end": 0.78
+   },
+   {
+    "text": "cappuccino.",
+    "start": 0.78,
+    "end": 1.98
+   }
+  ]
+ },
+ "T02-05-ugo.mp3": {
+  "text": "Al contrario, io sono un gufo.",
+  "words": [
+   {
+    "text": "Al",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "contrario,",
+    "start": 0.14,
+    "end": 1.18
+   },
+   {
+    "text": "io",
+    "start": 1.18,
+    "end": 1.58
+   },
+   {
+    "text": "sono",
+    "start": 1.58,
+    "end": 1.74
+   },
+   {
+    "text": "un",
+    "start": 1.74,
+    "end": 1.98
+   },
+   {
+    "text": "gufo.",
+    "start": 1.98,
+    "end": 2.78
+   }
+  ]
+ },
+ "T02-06-ugo.mp3": {
+  "text": "Per me sono le sette di mattina.",
+  "words": [
+   {
+    "text": "Per",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "me",
+    "start": 0.14,
+    "end": 0.46
+   },
+   {
+    "text": "sono",
+    "start": 0.46,
+    "end": 0.78
+   },
+   {
+    "text": "le",
+    "start": 0.78,
+    "end": 1.02
+   },
+   {
+    "text": "sette",
+    "start": 1.02,
+    "end": 1.34
+   },
+   {
+    "text": "di",
+    "start": 1.34,
+    "end": 1.58
+   },
+   {
+    "text": "mattina.",
+    "start": 1.58,
+    "end": 2.38
+   }
+  ]
+ },
+ "T02-07-ugo.mp3": {
+  "text": "Due cappuccini.",
+  "words": [
+   {
+    "text": "Due",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "cappuccini.",
+    "start": 0.3,
+    "end": 1.66
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+"lead_in": 0.3,
+"hold": 3.2,
+"lines": [
+{"id": "T02-01", "who": "cornelio", "text": "Un cappuccino, per favore!", "gap": 2.0},
+{"id": "T02-02", "who": "cornelio", "text": "…Sono le dieci di sera, vero?", "gap": 0.4},
+{"id": "T02-03", "who": "ugo", "text": "Per noi italiani il cappuccino è colazione: è quasi un pasto.", "gap": 0.4},
+{"id": "T02-04", "who": "cornelio", "text": "Quindi niente cappuccino?", "gap": 0.4},
+{"id": "T02-05", "who": "ugo", "text": "Al contrario. Io sono un gufo.", "gap": 0.4},
+{"id": "T02-06", "who": "ugo", "text": "Per me sono le sette di mattina.", "gap": 0.4},
+{"id": "T02-07", "who": "ugo", "text": "Due cappuccini!"}
+]
+}

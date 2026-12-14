@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Lezioni di bancone H24 · Lezione #2 · L'espresso perfetto · Dantès Cafè</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./assets/vendor/three.module.min.js",
+          "three/addons/": "./assets/vendor/addons/"
+        }
+      }
+    </script>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/kit/base.css" />
+    <style>
+      /* the neon stopwatch */
+      #timer {
+        position: absolute;
+        left: 610px;
+        top: 440px;
+        width: 380px;
+        padding: 18px 0 22px;
+        border-radius: 46px;
+        background: rgba(11, 8, 16, 0.82);
+        border: 6px solid #45e6ff;
+        box-shadow: 0 0 36px rgba(69, 230, 255, 0.65), inset 0 0 22px rgba(69, 230, 255, 0.3);
+        text-align: center;
+        opacity: 0;
+      }
+      #timer .n {
+        display: block;
+        font-family: "Tilt Neon", sans-serif;
+        font-size: 150px;
+        line-height: 1;
+        color: #e4fdff;
+        text-shadow: 0 0 18px rgba(69, 230, 255, 0.95), 0 0 46px rgba(69, 230, 255, 0.7);
+        font-variant-numeric: tabular-nums;
+      }
+      #timer .u {
+        display: block;
+        font-family: "Outfit", sans-serif;
+        font-weight: 800;
+        font-size: 40px;
+        letter-spacing: 0.08em;
+        color: #fff;
+      }
+      #timer .ff {
+        position: absolute;
+        right: -22px;
+        top: -26px;
+        padding: 6px 16px 8px;
+        border-radius: 999px;
+        background: #ff4db8;
+        font-family: "Outfit", sans-serif;
+        font-weight: 900;
+        font-size: 36px;
+        color: #fff;
+        box-shadow: 0 0 0 5px #0b0810;
+      }
+      #timer.hit {
+        border-color: #ff4db8;
+        box-shadow: 0 0 44px rgba(255, 77, 184, 0.8), inset 0 0 22px rgba(255, 77, 184, 0.35);
+      }
+      #timer.hit .n {
+        color: #ffe3f3;
+        text-shadow: 0 0 18px rgba(255, 77, 184, 0.95), 0 0 50px rgba(255, 77, 184, 0.75);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="33" data-width="1080" data-height="1920">
+      <canvas id="gl" width="1080" height="1920"></canvas>
+      <div id="vignette" class="full"></div>
+      <div id="shade" class="full"></div>
+      <div id="dim" class="full"></div>
+
+      <div id="hook">
+        <span class="r">IL CAFFÈ</span>
+        <span class="r">NON È UNA</span>
+        <span class="r big">FONTANA <span class="emo">😱</span></span>
+      </div>
+
+      <div id="tag"><span class="c">Lezione #2</span> · L'espresso</div>
+      <div id="step1" class="label"><div class="num">1</div><div class="txt"><b>7</b> grammi</div></div>
+      <div id="step2" class="label"><div class="num">2</div><div class="txt"><b>25</b> secondi</div></div>
+      <div id="step3" class="label"><div class="num">3</div><div class="txt">La <b>crema</b></div></div>
+
+      <div id="timer"><span class="n">0,0</span><span class="u">SECONDI</span><span class="ff">×8</span></div>
+
+      <div id="logo"><img src="assets/logo/dantes-logo.svg" alt="Dantès Cafè" /></div>
+      <div id="h24">Aperti <b>H24</b> · Frattocchie</div>
+
+      <div id="caps"></div>
+
+      <audio id="vo" src="assets/vo/narration.wav" data-start="0" data-duration="31.920" data-track-index="10" data-volume="1"></audio>
+      <audio id="bgm" src="assets/music/base-cafe.wav" data-start="0" data-duration="33" data-track-index="9" data-volume="0.3"></audio>
+      <audio id="s01" src="assets/sfx/boing.wav" data-at="0.42" data-start="0.420" data-length="0.6" data-duration="0.600" data-track-index="11" data-volume="0.22"></audio>
+      <audio id="s02" src="assets/sfx/click-soft.mp3" data-at="0.66" data-start="0.660" data-length="0.366" data-duration="0.366" data-track-index="12" data-volume="0.35"></audio>
+      <audio id="s03" src="assets/sfx/fontana.wav" data-at="0.78" data-start="0.780" data-length="1.6" data-duration="1.600" data-track-index="13" data-volume="0.42"></audio>
+      <audio id="s04" src="assets/sfx/atterraggio.wav" data-at="0.98" data-start="0.980" data-length="0.35" data-duration="0.350" data-track-index="14" data-volume="0.3"></audio>
+      <audio id="s05" src="assets/sfx/whoosh.mp3" data-at="1.95" data-start="1.950" data-length="0.575" data-duration="0.575" data-track-index="15" data-volume="0.35"></audio>
+      <audio id="s06" src="assets/sfx/atterraggio.wav" data-at="2.72" data-start="2.720" data-length="0.35" data-duration="0.350" data-track-index="11" data-volume="0.42"></audio>
+      <audio id="s07" src="assets/sfx/goccia.wav" data-at="sporca" data-off="0.05" data-start="4.350" data-length="0.35" data-duration="0.350" data-track-index="12" data-volume="0.35"></audio>
+      <audio id="s08" src="assets/sfx/pop.mp3" data-at="L02-02" data-start="3.240" data-length="0.72" data-duration="0.720" data-track-index="13" data-volume="0.2"></audio>
+      <audio id="s09" src="assets/sfx/click-soft.mp3" data-at="uno" data-start="7.700" data-length="0.366" data-duration="0.366" data-track-index="14" data-volume="0.3"></audio>
+      <audio id="s10" src="assets/sfx/macinino.wav" data-at="sette" data-off="0.1" data-start="8.510" data-length="1.5" data-duration="1.500" data-track-index="15" data-volume="0.3"></audio>
+      <audio id="s11" src="assets/sfx/fischio-su.wav" data-at="pressati" data-start="11.050" data-length="0.5" data-duration="0.500" data-track-index="11" data-volume="0.2"></audio>
+      <audio id="s12" src="assets/sfx/pressa.wav" data-at="pressati" data-off="0.42" data-start="11.470" data-length="0.45" data-duration="0.450" data-track-index="12" data-volume="0.45"></audio>
+      <audio id="s13" src="assets/sfx/click-soft.mp3" data-at="due" data-start="12.470" data-length="0.366" data-duration="0.366" data-track-index="13" data-volume="0.3"></audio>
+      <audio id="s14" src="assets/sfx/colata.wav" data-at="due" data-off="0.6" data-start="13.070" data-length="2.2" data-duration="2.200" data-track-index="14" data-volume="0.32"></audio>
+      <audio id="s15" src="assets/sfx/tic-tac.wav" data-at="due" data-off="0.75" data-start="13.220" data-length="2.4" data-duration="2.400" data-track-index="15" data-volume="0.22"></audio>
+      <audio id="s16" src="assets/sfx/ping.mp3" data-at="miele" data-off="-0.2" data-start="16.010" data-length="1.32" data-duration="1.320" data-track-index="11" data-volume="0.16"></audio>
+      <audio id="s17" src="assets/sfx/click-soft.mp3" data-at="L02-05:tre" data-start="17.060" data-length="0.366" data-duration="0.366" data-track-index="12" data-volume="0.3"></audio>
+      <audio id="s18" src="assets/sfx/sparkle.mp3" data-at="fitta" data-start="19.720" data-length="1.802" data-duration="1.802" data-track-index="13" data-volume="0.2"></audio>
+      <audio id="s19" src="assets/sfx/atterraggio.wav" data-at="L02-06:secondi" data-start="22.630" data-length="0.35" data-duration="0.350" data-track-index="14" data-volume="0.22"></audio>
+      <audio id="s20" src="assets/sfx/atterraggio.wav" data-at="io" data-start="23.510" data-length="0.35" data-duration="0.350" data-track-index="15" data-volume="0.22"></audio>
+      <audio id="s21" src="assets/sfx/atterraggio.wav" data-at="aspettare" data-start="24.330" data-length="0.35" data-duration="0.350" data-track-index="11" data-volume="0.22"></audio>
+      <audio id="s22" src="assets/sfx/whoosh-short.mp3" data-at="L02-07" data-off="-0.25" data-start="25.200" data-length="0.575" data-duration="0.575" data-track-index="12" data-volume="0.25"></audio>
+      <audio id="s23" src="assets/sfx/ping.mp3" data-at="L02-07:venticinque" data-start="27.630" data-length="1.32" data-duration="1.320" data-track-index="13" data-volume="0.25"></audio>
+      <audio id="s24" src="assets/sfx/neon.wav" data-at="L02-07$" data-off="0.5" data-start="30.280" data-length="1.3" data-duration="1.300" data-track-index="14" data-volume="0.3"></audio>
+      <audio id="s25" src="assets/sfx/chime.mp3" data-at="L02-07$" data-off="0.65" data-start="30.430" data-length="2.544" data-duration="2.544" data-track-index="15" data-volume="0.22"></audio>
+    </div>
+
+    <!-- voice timings, word timings and mouth envelopes (written by tools/inject_reel.py) -->
+    <script>
+      /*DATA-BEGIN*/ const DATA = {"fps":30,"total":31.92,"end":33.0,"lines":[{"id":"L02-01","who":"cornelio","start":0.3,"end":2.84},{"id":"L02-02","who":"ugo","start":3.24,"end":7.28},{"id":"L02-03","who":"ugo","start":7.68,"end":12.07},{"id":"L02-04","who":"ugo","start":12.47,"end":16.63},{"id":"L02-05","who":"ugo","start":17.03,"end":21.25},{"id":"L02-06","who":"cornelio","start":21.65,"end":25.05},{"id":"L02-07","who":"ugo","start":25.45,"end":29.78}],"words":[{"line":"L02-01","who":"cornelio","text":"Ugo!","start":0.33,"end":0.79},{"line":"L02-01","who":"cornelio","text":"Il","start":0.92,"end":1.08},{"line":"L02-01","who":"cornelio","text":"caffè","start":1.08,"end":1.48},{"line":"L02-01","who":"cornelio","text":"è","start":1.48,"end":1.56},{"line":"L02-01","who":"cornelio","text":"pronto","start":1.58,"end":1.88},{"line":"L02-01","who":"cornelio","text":"in","start":1.88,"end":2.12},{"line":"L02-01","who":"cornelio","text":"tre","start":2.12,"end":2.36},{"line":"L02-01","who":"cornelio","text":"secondi!","start":2.36,"end":2.84},{"line":"L02-02","who":"ugo","text":"Quella","start":3.27,"end":3.58},{"line":"L02-02","who":"ugo","text":"è","start":3.58,"end":3.82},{"line":"L02-02","who":"ugo","text":"acqua","start":3.82,"end":4.23},{"line":"L02-02","who":"ugo","text":"sporca.","start":4.3,"end":4.85},{"line":"L02-02","who":"ugo","text":"L'espresso","start":5.14,"end":5.74},{"line":"L02-02","who":"ugo","text":"vuole","start":5.74,"end":6.14},{"line":"L02-02","who":"ugo","text":"venticinque","start":6.14,"end":6.86},{"line":"L02-02","who":"ugo","text":"secondi.","start":6.86,"end":7.28},{"line":"L02-03","who":"ugo","text":"Uno:","start":7.7,"end":8.06},{"line":"L02-03","who":"ugo","text":"sette","start":8.41,"end":8.78},{"line":"L02-03","who":"ugo","text":"grammi,","start":8.78,"end":9.32},{"line":"L02-03","who":"ugo","text":"macinati","start":9.61,"end":10.22},{"line":"L02-03","who":"ugo","text":"al","start":10.22,"end":10.46},{"line":"L02-03","who":"ugo","text":"momento,","start":10.46,"end":10.8},{"line":"L02-03","who":"ugo","text":"pressati","start":11.05,"end":11.58},{"line":"L02-03","who":"ugo","text":"dritti.","start":11.58,"end":12.07},{"line":"L02-04","who":"ugo","text":"Due:","start":12.47,"end":13.25},{"line":"L02-04","who":"ugo","text":"venticinque","start":13.25,"end":14.05},{"line":"L02-04","who":"ugo","text":"secondi.","start":14.05,"end":14.59},{"line":"L02-04","who":"ugo","text":"Deve","start":14.99,"end":15.33},{"line":"L02-04","who":"ugo","text":"scendere","start":15.33,"end":15.89},{"line":"L02-04","who":"ugo","text":"come","start":15.89,"end":16.21},{"line":"L02-04","who":"ugo","text":"miele.","start":16.21,"end":16.63},{"line":"L02-05","who":"ugo","text":"Tre:","start":17.06,"end":17.32},{"line":"L02-05","who":"ugo","text":"la","start":17.7,"end":17.88},{"line":"L02-05","who":"ugo","text":"crema.","start":17.88,"end":18.38},{"line":"L02-05","who":"ugo","text":"Nocciola,","start":18.79,"end":19.72},{"line":"L02-05","who":"ugo","text":"fitta,","start":19.72,"end":20.21},{"line":"L02-05","who":"ugo","text":"senza","start":20.44,"end":20.92},{"line":"L02-05","who":"ugo","text":"buchi.","start":20.92,"end":21.25},{"line":"L02-06","who":"cornelio","text":"Venticinque","start":21.68,"end":22.63},{"line":"L02-06","who":"cornelio","text":"secondi?","start":22.63,"end":23.51},{"line":"L02-06","who":"cornelio","text":"Io","start":23.51,"end":23.83},{"line":"L02-06","who":"cornelio","text":"non","start":23.83,"end":24.07},{"line":"L02-06","who":"cornelio","text":"so","start":24.07,"end":24.27},{"line":"L02-06","who":"cornelio","text":"aspettare!","start":24.33,"end":25.05},{"line":"L02-07","who":"ugo","text":"Hai","start":25.48,"end":25.7},{"line":"L02-07","who":"ugo","text":"appena","start":25.7,"end":26.1},{"line":"L02-07","who":"ugo","text":"guardato","start":26.1,"end":26.66},{"line":"L02-07","who":"ugo","text":"questo","start":26.66,"end":26.98},{"line":"L02-07","who":"ugo","text":"video:","start":26.98,"end":27.27},{"line":"L02-07","who":"ugo","text":"venticinque","start":27.63,"end":28.34},{"line":"L02-07","who":"ugo","text":"secondi.","start":28.34,"end":28.83},{"line":"L02-07","who":"ugo","text":"Ce","start":29.19,"end":29.3},{"line":"L02-07","who":"ugo","text":"la","start":29.3,"end":29.54},{"line":"L02-07","who":"ugo","text":"fai.","start":29.54,"end":29.78}],"mouth":{"cornelio":[0,0,0,0,0,0,0,0,0,1,69,99,99,99,97,79,94,99,89,79,73,49,37,30,15,8,7,10,10,19,64,89,78,57,38,84,99,73,27,22,88,99,91,84,80,76,42,35,87,99,96,90,80,48,80,99,91,91,85,55,30,77,93,74,81,80,64,49,64,87,77,47,47,97,97,72,61,68,74,58,26,26,25,20,12,8,4,3,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,18,26,28,47,53,53,81,76,26,41,88,99,69,58,79,75,92,99,85,45,40,65,99,98,63,62,68,94,86,38,51,77,99,99,82,72,66,61,46,41,33,29,35,32,24,21,19,13,6,6,10,13,15,17,17,17,14,9,11,65,78,74,86,94,99,99,99,99,93,57,59,61,88,99,84,74,55,33,11,87,99,78,26,20,14,59,99,93,81,88,89,73,63,49,37,42,33,26,27,24,18,6,4,2,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"ugo":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,54,99,99,91,93,99,97,92,89,79,60,28,14,58,91,94,78,75,82,78,54,17,50,88,96,75,48,30,15,7,82,97,91,81,75,64,54,27,23,35,58,60,42,42,39,22,14,9,6,3,2,1,1,0,6,62,90,90,92,67,31,17,58,81,82,90,85,56,43,33,77,98,90,77,90,99,99,98,96,99,97,96,82,86,86,97,90,88,71,39,91,99,59,50,46,87,98,99,83,47,93,93,59,37,81,82,43,36,80,83,74,71,59,52,45,42,44,38,26,12,8,5,2,2,1,1,0,0,0,0,0,0,87,99,99,99,97,89,83,80,68,52,40,15,7,5,3,2,1,1,1,0,0,26,51,50,47,80,96,82,32,24,13,87,98,78,86,98,95,90,76,73,71,78,81,76,72,63,51,49,25,12,7,4,2,1,1,1,0,64,98,99,89,69,55,61,97,98,99,97,98,84,38,74,99,99,95,99,99,99,90,99,96,88,68,69,62,60,54,35,34,69,68,49,30,16,9,6,3,2,1,1,60,91,87,83,65,52,43,45,84,97,78,50,35,89,99,80,77,93,79,79,72,47,14,9,6,8,48,51,46,36,15,8,6,3,2,1,1,1,0,0,0,0,0,0,86,97,99,99,99,99,95,75,58,52,46,24,12,7,4,2,2,1,1,0,0,0,50,79,83,93,99,99,99,93,56,70,99,90,52,56,58,87,99,99,99,67,76,99,96,57,44,82,91,44,47,91,99,73,61,56,51,57,52,49,47,43,24,11,6,4,3,2,1,1,0,0,0,0,7,59,67,91,90,77,87,99,85,64,56,55,58,85,93,96,96,94,83,88,86,77,87,76,33,11,66,77,99,91,88,97,92,95,93,99,95,92,88,78,65,50,50,40,42,46,40,25,18,12,6,3,2,1,1,1,0,0,0,0,0,0,0,81,99,90,99,90,69,45,25,12,8,5,3,2,1,1,1,0,0,0,75,99,99,98,99,80,42,44,80,94,92,89,77,79,82,86,72,52,52,49,29,13,8,5,3,2,1,1,1,0,0,0,7,88,99,99,99,99,63,29,52,55,76,99,99,92,87,79,74,70,62,57,49,44,18,9,6,4,3,5,31,38,31,88,99,92,48,20,17,8,5,70,65,53,51,41,15,9,7,4,2,2,25,43,48,45,99,99,99,99,68,40,89,99,99,99,93,79,59,39,17,34,42,53,49,32,12,8,7,3,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,9,68,86,89,87,99,99,79,35,17,67,99,97,99,99,95,87,79,99,99,97,89,85,93,99,96,67,64,99,86,47,82,99,77,43,22,53,89,71,58,64,63,56,44,38,54,53,49,43,43,39,23,13,11,7,5,3,2,1,1,0,0,0,0,38,64,77,87,90,94,63,41,92,88,54,61,76,99,97,74,36,73,87,63,41,61,64,29,33,54,54,42,34,31,33,41,44,31,21,17,10,5,3,2,1,1,1,0,0,0,13,26,40,67,88,77,76,49,29,38,60,52,42,39,32,28,21,12,7,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]}}; /*DATA-END*/
+      window.DATA = DATA;
+    </script>
+    <script src="assets/kit/data.js"></script>
+    <!-- 3D hold: registered synchronously so the runtime waits for the WebGL scene -->
+    <script>
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      window.__hf.buildReady["dantes-three"] = new Promise((resolve) => {
+        window.__resolveThree = resolve;
+      });
+    </script>
+    <script>
+      window.REEL = {
+        hook: { in: 0.04, out: ["L02-01$", 0.25] },
+        tag: { in: "L02-02", out: "uno" },
+        steps: [
+          ["#step1", "uno", ["due", -0.1]],
+          ["#step2", "due", ["L02-05:tre", -0.1]],
+          ["#step3", "L02-05:tre", ["L02-05$", 0.35]],
+        ],
+        pink: ["fontana", "sporca", "venticinque", "crema", "nocciola", "aspettare", "fai"],
+        cyan: ["espresso", "sette", "grammi", "pressati", "dritti", "miele", "secondi", "fitta", "buchi", "video", "momento"],
+        end: ["L02-07$", 0.5],
+        extra(tl, at) {
+          // step 2: the stopwatch runs (eight times faster) from 0 to 25
+          const a = at("due") + 0.75;
+          tl.set("#timer", { left: 610, top: 440, scale: 1 }, 0);
+          tl.set("#timer .ff", { opacity: 1 }, 0);
+          tl.fromTo("#timer", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, a - 0.3);
+          tl.to("#timer", { scale: 1.08, duration: 0.12, yoyo: true, repeat: 1, ease: "sine.inOut" }, a + 3.15);
+          tl.to("#timer", { opacity: 0, scale: 0.8, duration: 0.18, ease: "power2.in" }, at("L02-05:tre") - 0.2);
+          // the last line: the time since Ugo started the lesson, 25 seconds right on "venticinque"
+          const b = at("L02-07") - 0.1;
+          tl.set("#timer", { left: 350, top: 330 }, b - 0.05);
+          tl.set("#timer .ff", { opacity: 0 }, b - 0.05);
+          tl.fromTo("#timer", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, b);
+          tl.to("#timer", { scale: 1.12, duration: 0.14, yoyo: true, repeat: 1, ease: "sine.inOut" }, at("L02-07:venticinque"));
+          tl.to("#timer", { opacity: 0, scale: 0.85, duration: 0.2, ease: "power2.in" }, at("L02-07$") + 0.35);
+        },
+        onTime(t) {
+          const el = document.querySelector("#timer .n");
+          const box = document.getElementById("timer");
+          const a = at("due") + 0.75;
+          const v25 = at("L02-07:venticinque");
+          let v = 0,
+            hit = false;
+          if (t < at("L02-07") - 0.2) {
+            v = Math.min(25, Math.max(0, (t - a) * 8));
+            hit = v >= 25;
+          } else {
+            v = Math.min(25, t - (v25 - 25));
+            hit = t >= v25;
+          }
+          el.textContent = v.toFixed(1).replace(".", ",");
+          box.classList.toggle("hit", hit);
+        },
+      };
+    </script>
+    <script src="assets/kit/overlay.js"></script>
+    <script type="module" src="scene.js"></script>
+  </body>
+</html>

@@ -1,0 +1,287 @@
+{
+ "T03-01-cornelio.mp3": {
+  "text": "Ugo, sono le tre. A quest'ora entrano solo i vampiri.",
+  "words": [
+   {
+    "text": "Ugo,",
+    "start": -0.18,
+    "end": 0.86
+   },
+   {
+    "text": "sono",
+    "start": 0.86,
+    "end": 1.18
+   },
+   {
+    "text": "le",
+    "start": 1.18,
+    "end": 1.5
+   },
+   {
+    "text": "tre.",
+    "start": 1.5,
+    "end": 1.98
+   },
+   {
+    "text": "A",
+    "start": 1.98,
+    "end": 2.14
+   },
+   {
+    "text": "quest'ora",
+    "start": 2.14,
+    "end": 2.46
+   },
+   {
+    "text": "entrano",
+    "start": 2.62,
+    "end": 3.1
+   },
+   {
+    "text": "solo",
+    "start": 3.1,
+    "end": 3.34
+   },
+   {
+    "text": "i",
+    "start": 3.34,
+    "end": 3.42
+   },
+   {
+    "text": "vampiri.",
+    "start": 3.42,
+    "end": 4.46
+   }
+  ]
+ },
+ "T03-02-ugo.mp3": {
+  "text": "A quest'ora entra chi ha appena finito di lavorare.",
+  "words": [
+   {
+    "text": "A",
+    "start": -0.18,
+    "end": 0.06
+   },
+   {
+    "text": "quest'ora",
+    "start": 0.06,
+    "end": 0.62
+   },
+   {
+    "text": "entra",
+    "start": 0.7,
+    "end": 1.18
+   },
+   {
+    "text": "chi",
+    "start": 1.18,
+    "end": 1.34
+   },
+   {
+    "text": "ha",
+    "start": 1.34,
+    "end": 1.5
+   },
+   {
+    "text": "appena",
+    "start": 1.5,
+    "end": 1.82
+   },
+   {
+    "text": "finito",
+    "start": 1.82,
+    "end": 2.14
+   },
+   {
+    "text": "di",
+    "start": 2.14,
+    "end": 2.3
+   },
+   {
+    "text": "lavorare.",
+    "start": 2.3,
+    "end": 3.18
+   }
+  ]
+ },
+ "T03-03-notte.mp3": {
+  "text": "Un caffè, per favore, e grazie che siete aperti.",
+  "words": [
+   {
+    "text": "Un",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "caffè,",
+    "start": 0.14,
+    "end": 0.7
+   },
+   {
+    "text": "per",
+    "start": 0.7,
+    "end": 0.86
+   },
+   {
+    "text": "favore,",
+    "start": 0.86,
+    "end": 1.42
+   },
+   {
+    "text": "e",
+    "start": 1.42,
+    "end": 1.58
+   },
+   {
+    "text": "grazie",
+    "start": 1.58,
+    "end": 1.98
+   },
+   {
+    "text": "che",
+    "start": 1.98,
+    "end": 2.14
+   },
+   {
+    "text": "siete",
+    "start": 2.14,
+    "end": 2.54
+   },
+   {
+    "text": "aperti.",
+    "start": 2.54,
+    "end": 3.34
+   }
+  ]
+ },
+ "T03-04-cornelio.mp3": {
+  "text": "È la persona più gentile del mondo.",
+  "words": [
+   {
+    "text": "È",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "la",
+    "start": 0.14,
+    "end": 0.46
+   },
+   {
+    "text": "persona",
+    "start": 0.46,
+    "end": 0.86
+   },
+   {
+    "text": "più",
+    "start": 0.86,
+    "end": 1.1
+   },
+   {
+    "text": "gentile",
+    "start": 1.1,
+    "end": 1.82
+   },
+   {
+    "text": "del",
+    "start": 1.82,
+    "end": 2.14
+   },
+   {
+    "text": "mondo.",
+    "start": 2.14,
+    "end": 2.78
+   }
+  ]
+ },
+ "T03-05-cornelio.mp3": {
+  "text": "Tenga, le regalo un cornetto. Me.",
+  "words": [
+   {
+    "text": "Tenga,",
+    "start": -0.18,
+    "end": 0.62
+   },
+   {
+    "text": "le",
+    "start": 0.62,
+    "end": 0.78
+   },
+   {
+    "text": "regalo",
+    "start": 0.78,
+    "end": 1.26
+   },
+   {
+    "text": "un",
+    "start": 1.26,
+    "end": 1.34
+   },
+   {
+    "text": "cornetto.",
+    "start": 1.34,
+    "end": 2.22
+   },
+   {
+    "text": "Me.",
+    "start": 2.22,
+    "end": 3.18
+   }
+  ]
+ },
+ "T03-06-ugo.mp3": {
+  "text": "Cornelio, tu non sei in vendita.",
+  "words": [
+   {
+    "text": "Cornelio,",
+    "start": -0.18,
+    "end": 0.94
+   },
+   {
+    "text": "tu",
+    "start": 0.94,
+    "end": 1.1
+   },
+   {
+    "text": "non",
+    "start": 1.1,
+    "end": 1.34
+   },
+   {
+    "text": "sei",
+    "start": 1.34,
+    "end": 1.58
+   },
+   {
+    "text": "in",
+    "start": 1.58,
+    "end": 1.82
+   },
+   {
+    "text": "vendita.",
+    "start": 1.82,
+    "end": 2.7
+   }
+  ]
+ },
+ "T03-07-cornelio.mp3": {
+  "text": "Infatti, in regalo.",
+  "words": [
+   {
+    "text": "Infatti,",
+    "start": -0.18,
+    "end": 1.1
+   },
+   {
+    "text": "in",
+    "start": 1.1,
+    "end": 1.42
+   },
+   {
+    "text": "regalo.",
+    "start": 1.42,
+    "end": 2.22
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+"lead_in": 0.3,
+"hold": 3.2,
+"lines": [
+{"id": "L05-01", "who": "cornelio", "text": "Ugo… è nevicato?", "gap": 0.4},
+{"id": "L05-02", "who": "ugo", "text": "No. Hai riso mentre mordevi un bombolone.", "gap": 0.4},
+{"id": "L05-03", "who": "ugo", "text": "Uno: tovagliolo sotto. Sempre.", "gap": 0.4},
+{"id": "L05-04", "who": "ugo", "text": "Due: mordi di lato, dove c'è meno zucchero.", "gap": 0.4},
+{"id": "L05-05", "who": "ugo", "text": "Tre: mentre mordi, non parlare e non ridere. Lo zucchero vola col fiato.", "gap": 0.4},
+{"id": "L05-06", "who": "cornelio", "text": "Facile! Guarda…", "gap": 0.4},
+{"id": "L05-07", "who": "ugo", "text": "Quattro: mai puntare la crema verso il barista."}
+]
+}

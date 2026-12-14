@@ -1,0 +1,66 @@
+{
+ "total": 23.96,
+ "end": 25.1,
+ "lines": [
+  {
+   "id": "T04-01",
+   "who": "cornelio",
+   "start": 0.3,
+   "end": 1.25
+  },
+  {
+   "id": "T04-02",
+   "who": "zia",
+   "start": 1.55,
+   "end": 3.69
+  },
+  {
+   "id": "T04-03",
+   "who": "cornelio",
+   "start": 3.99,
+   "end": 5.98
+  },
+  {
+   "id": "T04-04",
+   "who": "zia",
+   "start": 6.28,
+   "end": 8.24
+  },
+  {
+   "id": "T04-05",
+   "who": "ugo",
+   "start": 8.59,
+   "end": 10.27
+  },
+  {
+   "id": "T04-06",
+   "who": "cornelio",
+   "start": 10.62,
+   "end": 11.29,
+   "also": [
+    {
+     "who": "zia",
+     "file": "T04-06-zia.wav"
+    }
+   ]
+  },
+  {
+   "id": "T04-07",
+   "who": "ugo",
+   "start": 11.69,
+   "end": 15.13
+  },
+  {
+   "id": "T04-08",
+   "who": "zia",
+   "start": 15.53,
+   "end": 19.05
+  },
+  {
+   "id": "T04-09",
+   "who": "cornelio",
+   "start": 19.45,
+   "end": 21.82
+  }
+ ]
+}

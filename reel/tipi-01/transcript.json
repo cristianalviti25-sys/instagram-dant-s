@@ -1,0 +1,370 @@
+[
+{
+"id": "w0",
+"line": "T01-01",
+"who": "cornelio",
+"text": "Un",
+"start": 0.33,
+"end": 0.37
+},
+{
+"id": "w1",
+"line": "T01-01",
+"who": "cornelio",
+"text": "macchiato",
+"start": 0.37,
+"end": 0.94
+},
+{
+"id": "w2",
+"line": "T01-01",
+"who": "cornelio",
+"text": "caldo,",
+"start": 0.94,
+"end": 1.32
+},
+{
+"id": "w3",
+"line": "T01-01",
+"who": "cornelio",
+"text": "al",
+"start": 1.54,
+"end": 1.74
+},
+{
+"id": "w4",
+"line": "T01-01",
+"who": "cornelio",
+"text": "vetro,",
+"start": 1.74,
+"end": 2.09
+},
+{
+"id": "w5",
+"line": "T01-01",
+"who": "cornelio",
+"text": "con",
+"start": 2.22,
+"end": 2.3
+},
+{
+"id": "w6",
+"line": "T01-01",
+"who": "cornelio",
+"text": "la",
+"start": 2.36,
+"end": 2.46
+},
+{
+"id": "w7",
+"line": "T01-01",
+"who": "cornelio",
+"text": "schiuma",
+"start": 2.46,
+"end": 3.02
+},
+{
+"id": "w8",
+"line": "T01-01",
+"who": "cornelio",
+"text": "a",
+"start": 3.02,
+"end": 3.21
+},
+{
+"id": "w9",
+"line": "T01-01",
+"who": "cornelio",
+"text": "parte.",
+"start": 3.28,
+"end": 3.42
+},
+{
+"id": "w10",
+"line": "T01-02",
+"who": "ugo",
+"text": "Macchiato",
+"start": 3.85,
+"end": 4.5
+},
+{
+"id": "w11",
+"line": "T01-02",
+"who": "ugo",
+"text": "caldo:",
+"start": 4.5,
+"end": 4.91
+},
+{
+"id": "w12",
+"line": "T01-02",
+"who": "ugo",
+"text": "caffè",
+"start": 5.32,
+"end": 5.76
+},
+{
+"id": "w13",
+"line": "T01-02",
+"who": "ugo",
+"text": "con",
+"start": 5.91,
+"end": 5.95
+},
+{
+"id": "w14",
+"line": "T01-02",
+"who": "ugo",
+"text": "un",
+"start": 5.95,
+"end": 6.1
+},
+{
+"id": "w15",
+"line": "T01-02",
+"who": "ugo",
+"text": "goccio",
+"start": 6.1,
+"end": 6.58
+},
+{
+"id": "w16",
+"line": "T01-02",
+"who": "ugo",
+"text": "di",
+"start": 6.58,
+"end": 6.66
+},
+{
+"id": "w17",
+"line": "T01-02",
+"who": "ugo",
+"text": "latte",
+"start": 6.66,
+"end": 7.06
+},
+{
+"id": "w18",
+"line": "T01-02",
+"who": "ugo",
+"text": "caldo.",
+"start": 7.06,
+"end": 7.42
+},
+{
+"id": "w19",
+"line": "T01-03",
+"who": "ugo",
+"text": "Al",
+"start": 7.85,
+"end": 7.94
+},
+{
+"id": "w20",
+"line": "T01-03",
+"who": "ugo",
+"text": "vetro:",
+"start": 7.94,
+"end": 8.48
+},
+{
+"id": "w21",
+"line": "T01-03",
+"who": "ugo",
+"text": "nel",
+"start": 8.79,
+"end": 8.9
+},
+{
+"id": "w22",
+"line": "T01-03",
+"who": "ugo",
+"text": "bicchierino,",
+"start": 8.9,
+"end": 9.86
+},
+{
+"id": "w23",
+"line": "T01-03",
+"who": "ugo",
+"text": "non",
+"start": 9.86,
+"end": 10.1
+},
+{
+"id": "w24",
+"line": "T01-03",
+"who": "ugo",
+"text": "in",
+"start": 10.1,
+"end": 10.34
+},
+{
+"id": "w25",
+"line": "T01-03",
+"who": "ugo",
+"text": "tazza.",
+"start": 10.34,
+"end": 10.69
+},
+{
+"id": "w26",
+"line": "T01-04",
+"who": "ugo",
+"text": "Schiuma",
+"start": 11.12,
+"end": 11.65
+},
+{
+"id": "w27",
+"line": "T01-04",
+"who": "ugo",
+"text": "a",
+"start": 11.68,
+"end": 11.82
+},
+{
+"id": "w28",
+"line": "T01-04",
+"who": "ugo",
+"text": "parte:",
+"start": 11.82,
+"end": 12.12
+},
+{
+"id": "w29",
+"line": "T01-04",
+"who": "ugo",
+"text": "in",
+"start": 12.39,
+"end": 12.46
+},
+{
+"id": "w30",
+"line": "T01-04",
+"who": "ugo",
+"text": "una",
+"start": 12.46,
+"end": 12.7
+},
+{
+"id": "w31",
+"line": "T01-04",
+"who": "ugo",
+"text": "tazzina",
+"start": 12.7,
+"end": 13.21
+},
+{
+"id": "w32",
+"line": "T01-04",
+"who": "ugo",
+"text": "accanto.",
+"start": 13.27,
+"end": 13.71
+},
+{
+"id": "w33",
+"line": "T01-05",
+"who": "ugo",
+"text": "Ecco",
+"start": 14.14,
+"end": 14.42
+},
+{
+"id": "w34",
+"line": "T01-05",
+"who": "ugo",
+"text": "a",
+"start": 14.42,
+"end": 14.58
+},
+{
+"id": "w35",
+"line": "T01-05",
+"who": "ugo",
+"text": "lei.",
+"start": 14.58,
+"end": 14.86
+},
+{
+"id": "w36",
+"line": "T01-06",
+"who": "cornelio",
+"text": "Perfetto.",
+"start": 15.29,
+"end": 15.92
+},
+{
+"id": "w37",
+"line": "T01-06",
+"who": "cornelio",
+"text": "Ora",
+"start": 16.36,
+"end": 16.47
+},
+{
+"id": "w38",
+"line": "T01-06",
+"who": "cornelio",
+"text": "mi",
+"start": 16.47,
+"end": 16.71
+},
+{
+"id": "w39",
+"line": "T01-06",
+"who": "cornelio",
+"text": "versa",
+"start": 16.71,
+"end": 17.03
+},
+{
+"id": "w40",
+"line": "T01-06",
+"who": "cornelio",
+"text": "la",
+"start": 17.03,
+"end": 17.11
+},
+{
+"id": "w41",
+"line": "T01-06",
+"who": "cornelio",
+"text": "schiuma",
+"start": 17.11,
+"end": 17.67
+},
+{
+"id": "w42",
+"line": "T01-06",
+"who": "cornelio",
+"text": "dentro?",
+"start": 17.67,
+"end": 17.84
+},
+{
+"id": "w43",
+"line": "T01-07",
+"who": "ugo",
+"text": "Quindi…",
+"start": 18.27,
+"end": 18.94
+},
+{
+"id": "w44",
+"line": "T01-07",
+"who": "ugo",
+"text": "un",
+"start": 19.27,
+"end": 19.36
+},
+{
+"id": "w45",
+"line": "T01-07",
+"who": "ugo",
+"text": "macchiato.",
+"start": 19.36,
+"end": 20.04
+}
+]

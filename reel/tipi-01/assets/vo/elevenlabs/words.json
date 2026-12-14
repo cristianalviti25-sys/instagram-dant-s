@@ -1,0 +1,267 @@
+{
+ "T01-01-cornelio.mp3": {
+  "text": "Un macchiato caldo, al vetro, con la schiuma a parte.",
+  "words": [
+   {
+    "text": "Un",
+    "start": -0.18,
+    "end": 0.06
+   },
+   {
+    "text": "macchiato",
+    "start": 0.06,
+    "end": 0.7
+   },
+   {
+    "text": "caldo,",
+    "start": 0.7,
+    "end": 1.26
+   },
+   {
+    "text": "al",
+    "start": 1.26,
+    "end": 1.5
+   },
+   {
+    "text": "vetro,",
+    "start": 1.5,
+    "end": 1.98
+   },
+   {
+    "text": "con",
+    "start": 1.98,
+    "end": 2.06
+   },
+   {
+    "text": "la",
+    "start": 2.06,
+    "end": 2.22
+   },
+   {
+    "text": "schiuma",
+    "start": 2.22,
+    "end": 2.78
+   },
+   {
+    "text": "a",
+    "start": 2.78,
+    "end": 3.02
+   },
+   {
+    "text": "parte.",
+    "start": 3.02,
+    "end": 3.66
+   }
+  ]
+ },
+ "T01-02-ugo.mp3": {
+  "text": "Macchiato caldo. Caffè con un goccio di latte caldo.",
+  "words": [
+   {
+    "text": "Macchiato",
+    "start": -0.18,
+    "end": 0.7
+   },
+   {
+    "text": "caldo.",
+    "start": 0.7,
+    "end": 1.42
+   },
+   {
+    "text": "Caffè",
+    "start": 1.42,
+    "end": 1.9
+   },
+   {
+    "text": "con",
+    "start": 1.98,
+    "end": 2.14
+   },
+   {
+    "text": "un",
+    "start": 2.14,
+    "end": 2.3
+   },
+   {
+    "text": "goccio",
+    "start": 2.3,
+    "end": 2.78
+   },
+   {
+    "text": "di",
+    "start": 2.78,
+    "end": 2.86
+   },
+   {
+    "text": "latte",
+    "start": 2.86,
+    "end": 3.26
+   },
+   {
+    "text": "caldo.",
+    "start": 3.26,
+    "end": 3.98
+   }
+  ]
+ },
+ "T01-03-ugo.mp3": {
+  "text": "Al vetro, nel bicchierino, non in tazza.",
+  "words": [
+   {
+    "text": "Al",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "vetro,",
+    "start": 0.14,
+    "end": 0.86
+   },
+   {
+    "text": "nel",
+    "start": 0.86,
+    "end": 1.1
+   },
+   {
+    "text": "bicchierino,",
+    "start": 1.1,
+    "end": 2.06
+   },
+   {
+    "text": "non",
+    "start": 2.06,
+    "end": 2.3
+   },
+   {
+    "text": "in",
+    "start": 2.3,
+    "end": 2.54
+   },
+   {
+    "text": "tazza.",
+    "start": 2.54,
+    "end": 3.26
+   }
+  ]
+ },
+ "T01-04-ugo.mp3": {
+  "text": "Schiuma a parte, in una tazzina accanto.",
+  "words": [
+   {
+    "text": "Schiuma",
+    "start": -0.18,
+    "end": 0.62
+   },
+   {
+    "text": "a",
+    "start": 0.62,
+    "end": 0.78
+   },
+   {
+    "text": "parte,",
+    "start": 0.78,
+    "end": 1.18
+   },
+   {
+    "text": "in",
+    "start": 1.18,
+    "end": 1.42
+   },
+   {
+    "text": "una",
+    "start": 1.42,
+    "end": 1.66
+   },
+   {
+    "text": "tazzina",
+    "start": 1.66,
+    "end": 2.22
+   },
+   {
+    "text": "accanto.",
+    "start": 2.22,
+    "end": 3.18
+   }
+  ]
+ },
+ "T01-05-ugo.mp3": {
+  "text": "Ecco a lei!",
+  "words": [
+   {
+    "text": "Ecco",
+    "start": -0.18,
+    "end": 0.38
+   },
+   {
+    "text": "a",
+    "start": 0.38,
+    "end": 0.54
+   },
+   {
+    "text": "lei!",
+    "start": 0.54,
+    "end": 1.26
+   }
+  ]
+ },
+ "T01-06-cornelio.mp3": {
+  "text": "Perfetto! Ora mi versa la schiuma dentro?",
+  "words": [
+   {
+    "text": "Perfetto!",
+    "start": -0.18,
+    "end": 0.94
+   },
+   {
+    "text": "Ora",
+    "start": 0.94,
+    "end": 1.26
+   },
+   {
+    "text": "mi",
+    "start": 1.26,
+    "end": 1.5
+   },
+   {
+    "text": "versa",
+    "start": 1.5,
+    "end": 1.82
+   },
+   {
+    "text": "la",
+    "start": 1.82,
+    "end": 1.9
+   },
+   {
+    "text": "schiuma",
+    "start": 1.9,
+    "end": 2.46
+   },
+   {
+    "text": "dentro?",
+    "start": 2.46,
+    "end": 3.18
+   }
+  ]
+ },
+ "T01-07-ugo.mp3": {
+  "text": "Quindi un macchiato.",
+  "words": [
+   {
+    "text": "Quindi",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "un",
+    "start": 0.94,
+    "end": 1.18
+   },
+   {
+    "text": "macchiato.",
+    "start": 1.18,
+    "end": 2.22
+   }
+  ]
+ }
+}
