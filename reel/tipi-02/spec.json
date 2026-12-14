@@ -1,0 +1,124 @@
+{
+ "title": "Tipi da bar #2 · Il cappuccino alle 22 · Dantès Cafè",
+ "hook": [
+  [
+   "r",
+   "CAPPUCCINO"
+  ],
+  [
+   "r big",
+   "ALLE 22? <span class=\"emo\">👀</span>"
+  ]
+ ],
+ "tag": "<span class=\"c\">Tipi da bar #2</span> · Il cappuccino alle 22",
+ "pills": [
+  [
+   "pColaz",
+   "pk",
+   "<span class=\"emo\">☕🥐</span> = <b>colazione</b>",
+   90,
+   700
+  ],
+  [
+   "pPasto",
+   "gd",
+   "quasi un <b>pasto</b> <span class=\"emo\">🍽️</span>",
+   300,
+   840
+  ]
+ ],
+ "css": "      #clock { position: absolute; left: 300px; top: 420px; width: 480px; padding: 14px 0 20px; border-radius: 46px; background: rgba(11, 8, 16, 0.82); border: 6px solid #45e6ff; box-shadow: 0 0 36px rgba(69, 230, 255, 0.65), inset 0 0 22px rgba(69, 230, 255, 0.3); text-align: center; opacity: 0; }\n      #clock .hh { font-family: \"Tilt Neon\", sans-serif; font-size: 150px; line-height: 1; color: #e4fdff; text-shadow: 0 0 18px rgba(69, 230, 255, 0.95), 0 0 46px rgba(69, 230, 255, 0.7); font-variant-numeric: tabular-nums; }\n      #clock .ic { position: absolute; right: -30px; top: -34px; font-size: 84px; }\n      #clock.am { border-color: #ffb547; box-shadow: 0 0 44px rgba(255, 181, 71, 0.8), inset 0 0 22px rgba(255, 181, 71, 0.35); }\n      #clock.am .hh { color: #fff3dc; text-shadow: 0 0 18px rgba(255, 181, 71, 0.95), 0 0 50px rgba(255, 181, 71, 0.75); }\n      #pColaz, #pPasto { font-size: 64px; padding: 16px 40px 20px; }",
+ "html": "      <div id=\"clock\"><span class=\"hh\">22:00</span><span class=\"ic emo\">🌙</span></div>",
+ "sfx": [
+  [
+   "campanello.wav",
+   "0.0",
+   0,
+   0.2
+  ],
+  [
+   "tic-tac.wav",
+   "T02-01$",
+   0.1,
+   0.32
+  ],
+  [
+   "goccia.wav",
+   "T02-02",
+   -0.2,
+   0.25
+  ],
+  [
+   "pop.mp3",
+   "colazione",
+   0,
+   0.22
+  ],
+  [
+   "pop.mp3",
+   "pasto",
+   0,
+   0.22
+  ],
+  [
+   "sgonfia.wav",
+   "T02-04:cappuccino",
+   0,
+   0.25
+  ],
+  [
+   "sveglia.wav",
+   "T02-05",
+   -0.15,
+   0.3
+  ],
+  [
+   "whoosh.mp3",
+   "gufo",
+   -0.2,
+   0.22
+  ],
+  [
+   "fischio-su.wav",
+   "sette",
+   -0.1,
+   0.25
+  ],
+  [
+   "sparkle.mp3",
+   "mattina",
+   0,
+   0.2
+  ],
+  [
+   "pop.mp3",
+   "due",
+   0,
+   0.25
+  ],
+  [
+   "pop.mp3",
+   "cappuccini",
+   0.15,
+   0.25
+  ],
+  [
+   "cuore.wav",
+   "T02-07$",
+   0,
+   0.25
+  ],
+  [
+   "neon.wav",
+   "T02-07$",
+   0.5,
+   0.3
+  ],
+  [
+   "chime.mp3",
+   "T02-07$",
+   0.65,
+   0.22
+  ]
+ ]
+}

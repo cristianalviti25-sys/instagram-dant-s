@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Tipi da bar #2 · Il cappuccino alle 22 · Dantès Cafè</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./assets/vendor/three.module.min.js",
+          "three/addons/": "./assets/vendor/addons/"
+        }
+      }
+    </script>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/kit/base.css" />
+    <style>
+      #clock { position: absolute; left: 300px; top: 420px; width: 480px; padding: 14px 0 20px; border-radius: 46px; background: rgba(11, 8, 16, 0.82); border: 6px solid #45e6ff; box-shadow: 0 0 36px rgba(69, 230, 255, 0.65), inset 0 0 22px rgba(69, 230, 255, 0.3); text-align: center; opacity: 0; }
+      #clock .hh { font-family: "Tilt Neon", sans-serif; font-size: 150px; line-height: 1; color: #e4fdff; text-shadow: 0 0 18px rgba(69, 230, 255, 0.95), 0 0 46px rgba(69, 230, 255, 0.7); font-variant-numeric: tabular-nums; }
+      #clock .ic { position: absolute; right: -30px; top: -34px; font-size: 84px; }
+      #clock.am { border-color: #ffb547; box-shadow: 0 0 44px rgba(255, 181, 71, 0.8), inset 0 0 22px rgba(255, 181, 71, 0.35); }
+      #clock.am .hh { color: #fff3dc; text-shadow: 0 0 18px rgba(255, 181, 71, 0.95), 0 0 50px rgba(255, 181, 71, 0.75); }
+      #pColaz, #pPasto { font-size: 64px; padding: 16px 40px 20px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="21.7" data-width="1080" data-height="1920">
+      <canvas id="gl" width="1080" height="1920"></canvas>
+      <div id="vignette" class="full"></div>
+      <div id="shade" class="full"></div>
+      <div id="dim" class="full"></div>
+
+      <div id="hook">
+        <span class="r">CAPPUCCINO</span>
+        <span class="r big">ALLE 22? <span class="emo">👀</span></span>
+      </div>
+
+      <div id="tag"><span class="c">Tipi da bar #2</span> · Il cappuccino alle 22</div>
+
+      <div id="pColaz" class="pill pk" style="left: 90px; top: 700px"><span class="emo">☕🥐</span> = <b>colazione</b></div>
+      <div id="pPasto" class="pill gd" style="left: 300px; top: 840px">quasi un <b>pasto</b> <span class="emo">🍽️</span></div>
+      <div id="clock"><span class="hh">22:00</span><span class="ic emo">🌙</span></div>
+      <div id="logo"><img src="assets/logo/dantes-logo.svg" alt="Dantès Cafè" /></div>
+      <div id="h24">Aperti <b>H24</b> · Frattocchie</div>
+
+      <div id="caps"></div>
+
+      <audio id="vo" src="assets/vo/narration.wav" data-start="0" data-duration="20.488" data-track-index="10" data-volume="1"></audio>
+      <audio id="bgm" src="assets/music/base-cafe.wav" data-start="0" data-duration="21.7" data-track-index="9" data-volume="0.3"></audio>
+      <audio id="s01" src="assets/sfx/campanello.wav" data-at="0.0" data-start="0.000" data-length="1.4" data-duration="1.400" data-track-index="11" data-volume="0.2"></audio>
+      <audio id="s02" src="assets/sfx/tic-tac.wav" data-at="T02-01$" data-off="0.1" data-start="1.860" data-length="2.4" data-duration="2.400" data-track-index="12" data-volume="0.32"></audio>
+      <audio id="s03" src="assets/sfx/goccia.wav" data-at="T02-02" data-off="-0.2" data-start="3.560" data-length="0.35" data-duration="0.350" data-track-index="13" data-volume="0.25"></audio>
+      <audio id="s04" src="assets/sfx/pop.mp3" data-at="colazione" data-start="8.080" data-length="0.72" data-duration="0.720" data-track-index="14" data-volume="0.22"></audio>
+      <audio id="s05" src="assets/sfx/pop.mp3" data-at="pasto" data-start="9.680" data-length="0.72" data-duration="0.720" data-track-index="15" data-volume="0.22"></audio>
+      <audio id="s06" src="assets/sfx/sgonfia.wav" data-at="T02-04:cappuccino" data-start="11.100" data-length="0.95" data-duration="0.950" data-track-index="11" data-volume="0.25"></audio>
+      <audio id="s07" src="assets/sfx/sveglia.wav" data-at="T02-05" data-off="-0.15" data-start="12.020" data-length="1.3" data-duration="1.300" data-track-index="12" data-volume="0.3"></audio>
+      <audio id="s08" src="assets/sfx/whoosh.mp3" data-at="gufo" data-off="-0.2" data-start="13.900" data-length="0.575" data-duration="0.575" data-track-index="13" data-volume="0.22"></audio>
+      <audio id="s09" src="assets/sfx/fischio-su.wav" data-at="sette" data-off="-0.1" data-start="15.820" data-length="0.5" data-duration="0.500" data-track-index="14" data-volume="0.25"></audio>
+      <audio id="s10" src="assets/sfx/sparkle.mp3" data-at="mattina" data-start="16.530" data-length="1.802" data-duration="1.802" data-track-index="15" data-volume="0.2"></audio>
+      <audio id="s11" src="assets/sfx/pop.mp3" data-at="due" data-start="17.280" data-length="0.72" data-duration="0.720" data-track-index="11" data-volume="0.25"></audio>
+      <audio id="s12" src="assets/sfx/pop.mp3" data-at="cappuccini" data-off="0.15" data-start="17.660" data-length="0.72" data-duration="0.720" data-track-index="12" data-volume="0.25"></audio>
+      <audio id="s13" src="assets/sfx/cuore.wav" data-at="T02-07$" data-start="18.440" data-length="0.7" data-duration="0.700" data-track-index="13" data-volume="0.25"></audio>
+      <audio id="s14" src="assets/sfx/neon.wav" data-at="T02-07$" data-off="0.5" data-start="18.940" data-length="1.3" data-duration="1.300" data-track-index="14" data-volume="0.3"></audio>
+      <audio id="s15" src="assets/sfx/chime.mp3" data-at="T02-07$" data-off="0.65" data-start="19.090" data-length="2.544" data-duration="2.544" data-track-index="15" data-volume="0.22"></audio>
+    </div>
+
+    <!-- voice timings, word timings and mouth envelopes (written by tools/inject_reel.py) -->
+    <script>
+      /*DATA-BEGIN*/ const DATA = {"fps":30,"total":20.488,"end":21.7,"lines":[{"id":"T02-01","who":"cornelio","start":0.3,"end":1.76},{"id":"T02-02","who":"cornelio","start":3.76,"end":5.55},{"id":"T02-03","who":"ugo","start":5.95,"end":9.97},{"id":"T02-04","who":"cornelio","start":10.37,"end":11.77},{"id":"T02-05","who":"ugo","start":12.17,"end":14.54},{"id":"T02-06","who":"ugo","start":14.94,"end":16.85},{"id":"T02-07","who":"ugo","start":17.25,"end":18.44}],"words":[{"line":"T02-01","who":"cornelio","text":"Un","start":0.33,"end":0.38},{"line":"T02-01","who":"cornelio","text":"cappuccino,","start":0.38,"end":1.26},{"line":"T02-01","who":"cornelio","text":"per","start":1.26,"end":1.5},{"line":"T02-01","who":"cornelio","text":"favore!","start":1.5,"end":1.76},{"line":"T02-02","who":"cornelio","text":"…Sono","start":3.79,"end":4.14},{"line":"T02-02","who":"cornelio","text":"le","start":4.14,"end":4.3},{"line":"T02-02","who":"cornelio","text":"dieci","start":4.3,"end":4.7},{"line":"T02-02","who":"cornelio","text":"di","start":4.7,"end":4.86},{"line":"T02-02","who":"cornelio","text":"sera,","start":4.86,"end":5.34},{"line":"T02-02","who":"cornelio","text":"vero?","start":5.34,"end":5.55},{"line":"T02-03","who":"ugo","text":"Per","start":5.98,"end":6.02},{"line":"T02-03","who":"ugo","text":"noi","start":6.02,"end":6.32},{"line":"T02-03","who":"ugo","text":"italiani","start":6.32,"end":6.96},{"line":"T02-03","who":"ugo","text":"il","start":7.05,"end":7.12},{"line":"T02-03","who":"ugo","text":"cappuccino","start":7.12,"end":7.84},{"line":"T02-03","who":"ugo","text":"è","start":7.84,"end":8.08},{"line":"T02-03","who":"ugo","text":"colazione:","start":8.08,"end":8.72},{"line":"T02-03","who":"ugo","text":"è","start":8.99,"end":9.09},{"line":"T02-03","who":"ugo","text":"quasi","start":9.12,"end":9.44},{"line":"T02-03","who":"ugo","text":"un","start":9.44,"end":9.68},{"line":"T02-03","who":"ugo","text":"pasto.","start":9.68,"end":9.97},{"line":"T02-04","who":"cornelio","text":"Quindi","start":10.4,"end":10.62},{"line":"T02-04","who":"cornelio","text":"niente","start":10.62,"end":11.1},{"line":"T02-04","who":"cornelio","text":"cappuccino?","start":11.1,"end":11.77},{"line":"T02-05","who":"ugo","text":"Al","start":12.2,"end":12.26},{"line":"T02-05","who":"ugo","text":"contrario.","start":12.26,"end":13.1},{"line":"T02-05","who":"ugo","text":"Io","start":13.45,"end":13.7},{"line":"T02-05","who":"ugo","text":"sono","start":13.7,"end":13.86},{"line":"T02-05","who":"ugo","text":"un","start":13.86,"end":14.1},{"line":"T02-05","who":"ugo","text":"gufo.","start":14.1,"end":14.54},{"line":"T02-06","who":"ugo","text":"Per","start":14.97,"end":15.04},{"line":"T02-06","who":"ugo","text":"me","start":15.04,"end":15.33},{"line":"T02-06","who":"ugo","text":"sono","start":15.42,"end":15.68},{"line":"T02-06","who":"ugo","text":"le","start":15.68,"end":15.92},{"line":"T02-06","who":"ugo","text":"sette","start":15.92,"end":16.24},{"line":"T02-06","who":"ugo","text":"di","start":16.24,"end":16.47},{"line":"T02-06","who":"ugo","text":"mattina.","start":16.53,"end":16.85},{"line":"T02-07","who":"ugo","text":"Due","start":17.28,"end":17.51},{"line":"T02-07","who":"ugo","text":"cappuccini!","start":17.51,"end":18.44}],"mouth":{"cornelio":[0,0,0,0,0,0,0,0,0,1,41,95,99,85,44,79,99,97,38,33,76,99,69,38,68,76,88,75,88,85,83,93,86,65,30,67,89,57,46,32,81,99,71,64,86,88,89,75,54,64,52,38,16,10,7,4,2,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,43,65,65,68,62,84,94,98,99,99,99,99,86,83,90,89,69,46,71,99,99,96,55,70,76,85,65,68,79,68,65,59,91,95,91,76,51,43,48,44,38,37,21,15,58,90,93,68,56,59,48,29,14,7,5,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,92,99,99,99,87,93,99,93,92,93,99,98,99,99,88,88,79,43,68,89,53,39,97,78,22,21,70,78,42,57,74,65,89,86,78,61,54,46,37,29,17,7,4,2,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"ugo":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,70,99,99,89,95,99,99,99,89,94,99,99,73,39,89,90,86,95,99,89,85,77,68,76,79,88,90,88,76,40,18,12,16,89,93,80,50,32,80,99,78,29,25,82,99,73,35,53,54,78,99,99,95,93,95,97,85,75,53,18,13,56,90,99,98,91,92,69,40,36,42,43,61,90,80,70,59,54,47,57,57,46,24,9,7,4,2,1,1,1,4,82,99,57,19,43,98,99,95,66,83,99,92,99,93,54,43,91,69,57,54,48,46,38,19,10,55,72,47,31,12,7,4,2,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58,87,84,91,68,30,54,92,96,90,91,61,57,83,88,93,82,76,72,64,64,67,67,59,48,43,29,14,7,4,3,2,1,1,1,0,0,13,84,99,99,99,99,99,73,41,38,76,99,88,89,84,89,87,85,89,99,99,99,99,99,78,57,37,29,46,62,53,40,20,12,7,5,3,2,1,1,0,0,0,0,0,0,69,96,89,88,86,95,95,97,95,79,53,22,16,10,44,46,46,84,99,91,95,98,88,80,91,83,60,44,43,70,99,95,73,29,15,77,99,91,72,90,88,99,96,78,35,19,13,46,90,84,72,64,57,56,46,35,16,8,4,3,2,1,1,1,0,0,0,0,0,31,69,81,85,99,99,99,97,84,48,63,95,81,44,22,71,99,99,49,37,45,64,98,93,91,98,93,90,74,70,66,42,15,7,4,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]}}; /*DATA-END*/
+      window.DATA = DATA;
+    </script>
+    <script src="assets/kit/data.js"></script>
+    <!-- 3D hold: registered synchronously so the runtime waits for the WebGL scene -->
+    <script>
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      window.__hf.buildReady["dantes-three"] = new Promise((resolve) => {
+        window.__resolveThree = resolve;
+      });
+    </script>
+    <script src="reel.js"></script>
+    <script src="assets/kit/overlay.js"></script>
+    <script type="module" src="scene.js"></script>
+  </body>
+</html>
