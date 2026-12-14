@@ -1,6 +1,6 @@
 # Logo ufficiale · Dantès Cafè
 
-Il badge del logo 07 con una E piccola al centro della corona. Ha due anelli in neon rosa, con «DANTÈS CAFÈ» sopra e «FRATTOCCHIE · H24» sotto. Al centro c'è la corona reale capovolta, azzurra con le perle ambra. È pronto in tutte le versioni che servono: a colori per Instagram, in bianco e nero per la stampa, con lo sfondo trasparente per calendari, magliette e grafiche.
+Il badge del logo 07, con la S piccola al centro della corona. Ha due anelli in neon rosa, con «DANTÈS CAFÈ» sopra e «FRATTOCCHIE · H24» sotto. Al centro c'è la corona reale capovolta, azzurra con le perle ambra. È pronto in tutte le versioni che servono: a colori per Instagram, in bianco e nero per la stampa, con lo sfondo trasparente per calendari, magliette e grafiche.
 
 ![Le versioni del logo ufficiale](anteprima.png)
 
@@ -45,13 +45,13 @@ Il bagliore del neon è fatto con filtri che non tutti i programmi leggono allo 
 | Azzurro neon | `#45E6FF` | 69 230 255 | Corona |
 | Ambra | `#FFB547` | 255 181 71 | Stelle e perle |
 | Crema | `#FFF6EC` | 255 246 236 | Scritte |
-| Rosa tenue | `#F3A6D3` | 243 166 211 | Bordo della E |
-| Bianco | `#FFFFFF` | 255 255 255 | La E |
+| Rosa tenue | `#F3A6D3` | 243 166 211 | Bordo della S |
+| Bianco | `#FFFFFF` | 255 255 255 | La S |
 | Notte | `#1E1726` → `#0B0810` | 30 23 38 → 11 8 16 | Lo sfondo, dal centro ai bordi |
 
 ## Font
 
-La E è in Chewy, il font della scritta «Dantès» del sito. Le scritte nell'anello sono in Outfit ExtraBold. Tutti e due hanno la licenza SIL Open Font License 1.1, che ne permette l'uso anche commerciale, logo compreso (`../logo/sorgente/font/LICENZA.txt`). Nei file le lettere sono già tracciati, quindi non serve installarli.
+La S è la «s» di Chewy, la stessa della scritta «Dantès» del sito. Le scritte nell'anello sono in Outfit ExtraBold. Tutti e due hanno la licenza SIL Open Font License 1.1, che ne permette l'uso anche commerciale, logo compreso (`../logo/sorgente/font/LICENZA.txt`). Nei file le lettere sono già tracciati, quindi non serve installarli.
 
 ## Rigenerare i file
 
@@ -73,4 +73,4 @@ python genera_ufficiale.py
 node render_ufficiale.cjs
 ```
 
-Il primo comando scrive gli SVG, il secondo i PNG, il JPG, i PDF e l'anteprima. La lettera al centro si cambia in `LETTERA`, all'inizio di `genera_ufficiale.py`. Il disegno è lo stesso del logo 07 in `logo/`: corona, anelli e scritte vengono da `genera_logo.py`.
+Il primo comando scrive gli SVG, il secondo i PNG, il JPG, i PDF e l'anteprima. La lettera al centro si cambia in `LETTERA`, all'inizio di `genera_ufficiale.py`. Il disegno è lo stesso del logo 07 in `logo/`: corona, anelli, scritte e S vengono da `genera_logo.py`.

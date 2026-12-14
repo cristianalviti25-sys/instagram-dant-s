@@ -1,4 +1,4 @@
-"""Logo ufficiale di Dantès Cafè: il badge (logo 07) con una E piccola al centro della corona.
+"""Logo ufficiale di Dantès Cafè: il badge (logo 07) con la S piccola al centro della corona.
 
 Scrive gli SVG nella cartella logo-ufficiale/, in cima al repository, divisi per uso:
     instagram/              a colori con il fondo notte: l'immagine profilo e il master per il digitale
@@ -22,12 +22,14 @@ from geometria import allarga, cerchio, d, fascia, limiti, poligono, semplifica,
 
 USCITA = Percorso(__file__).resolve().parents[2] / "logo-ufficiale"
 LATO = G.LATO
-LETTERA = "E"      # la E maiuscola di Chewy: stesse proporzioni della «s» di Dantès che c'era prima
+# La lettera al centro: la «s» di Chewy, la stessa della scritta «Dantès» del sito e del logo 07,
+# grande quanto nel 07 (SCALA_S in genera_logo.py). Con "E" diventa la E maiuscola di Chewy.
+LETTERA = "s"
 NERO = "#000000"
 # Nelle versioni senza bagliori i tratti sono un po' più larghi del tubo al neon (10 e 9),
 # che con il bagliore intorno sembra più spesso di quanto è.
 TRATTO_ANELLI, TRATTO_CORONA = 12, 10.5
-CONTORNO_LETTERA = 0.052   # il bordo rosa intorno alla E, in frazione della sua altezza (come nel neon)
+CONTORNO_LETTERA = 0.052   # il bordo rosa intorno alla S, in frazione della sua altezza (come nel neon)
 
 
 def badge(lettera=LETTERA):
@@ -127,7 +129,7 @@ def colori_piatti(f, titolo):
 
 
 def un_colore(f, titolo, colore):
-    """Tutto in un colore solo: la corona e le perle diventano una forma unica, la E resta piena."""
+    """Tutto in un colore solo: la corona e le perle diventano una forma unica, la S resta piena."""
     def pieno(forma):
         return f'    <path d="{d(forma)}" fill="{colore}"/>\n'
     corpo = (gruppo("anelli", pieno(f["anelli"]))

@@ -4,7 +4,7 @@ La corona capovolta con la S al centro, in otto stili. Quattro corone, tutte al 
 
 ![Gli otto loghi](anteprima.png)
 
-Il 07 è diventato il logo ufficiale, con una E piccola al posto della S. Le versioni pronte all'uso, per Instagram, per la stampa e con lo sfondo trasparente, sono in [`logo-ufficiale/`](../logo-ufficiale/).
+Il 07 è diventato il logo ufficiale. Le versioni pronte all'uso, per Instagram, per la stampa e con lo sfondo trasparente, sono in [`logo-ufficiale/`](../logo-ufficiale/).
 
 | File | Cosa contiene |
 |---|---|
