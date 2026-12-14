@@ -39,7 +39,7 @@ audio = []
 for n, (f, at, off, vol) in enumerate(spec["sfx"], 1):
     d = length(f)
     o = f' data-off="{off:g}"' if off else ""
-    audio.append(f'      <audio id="s{n:02d}" src="assets/sfx/{f}" data-at="{at}"{o} data-start="0" data-length="{d:g}" data-duration="{d:.3f}" data-track-index="{11 + (n - 1) % 5}" data-volume="{vol:g}"></audio>')
+    audio.append(f'      <audio id="s{n:02d}" src="assets/sfx/{f}" data-at="{at}"{o} data-start="0" data-length="{d:g}" data-duration="{d:.3f}" data-track-index="{11 + (n - 1) % 8}" data-volume="{vol:g}"></audio>')
 audio = "\n".join(audio)
 
 page = f"""<!doctype html>

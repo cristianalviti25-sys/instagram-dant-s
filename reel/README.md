@@ -14,6 +14,51 @@ I reel animati di Dantès Cafè: Ugo, il gufo barista del turno di notte, insegn
 
 Il copione completo è nell'Allegato 1 di [`ROADMAP.md`](../ROADMAP.md).
 
+## I reel 2-10
+
+Stesso stile della Lezione #1, con le voci ElevenLabs caricate nello zip `Dantes Reel 2-10 Audio.zip`. Ogni reel ha l'MP4 finito (1080 × 1920, 30 fps, circa -15 LUFS), la copertina senza sottotitoli e la didascalia nella sua cartella.
+
+| Reel | Video | Copertina | Didascalia |
+|---|---|---|---|
+| Lezione #2 · L'espresso | [`lezione-02-espresso.mp4`](lezione-02-espresso.mp4) | [jpg](lezione-02-copertina.jpg) | [`lezione-02/DIDASCALIA.txt`](lezione-02/DIDASCALIA.txt) |
+| Lezione #3 · Cappuccino o latte macchiato | [`lezione-03-cappuccino.mp4`](lezione-03-cappuccino.mp4) | [jpg](lezione-03-copertina.jpg) | [`lezione-03/DIDASCALIA.txt`](lezione-03/DIDASCALIA.txt) |
+| Lezione #4 · La tazzina calda | [`lezione-04-tazzina-calda.mp4`](lezione-04-tazzina-calda.mp4) | [jpg](lezione-04-copertina.jpg) | [`lezione-04/DIDASCALIA.txt`](lezione-04/DIDASCALIA.txt) |
+| Lezione #5 · Il bombolone | [`lezione-05-bombolone.mp4`](lezione-05-bombolone.mp4) | [jpg](lezione-05-copertina.jpg) | [`lezione-05/DIDASCALIA.txt`](lezione-05/DIDASCALIA.txt) |
+| Tipi da bar #1 · Il pignolo | [`tipi-01-macchiato-al-vetro.mp4`](tipi-01-macchiato-al-vetro.mp4) | [jpg](tipi-01-copertina.jpg) | [`tipi-01/DIDASCALIA.txt`](tipi-01/DIDASCALIA.txt) |
+| Tipi da bar #2 · Il cappuccino alle 22 | [`tipi-02-cappuccino-alle-22.mp4`](tipi-02-cappuccino-alle-22.mp4) | [jpg](tipi-02-copertina.jpg) | [`tipi-02/DIDASCALIA.txt`](tipi-02/DIDASCALIA.txt) |
+| Tipi da bar #3 · Il cliente delle 3 di notte | [`tipi-03-cliente-delle-3.mp4`](tipi-03-cliente-delle-3.mp4) | [jpg](tipi-03-copertina.jpg) | [`tipi-03/DIDASCALIA.txt`](tipi-03/DIDASCALIA.txt) |
+| Tipi da bar #4 · Offro io! | [`tipi-04-offro-io.mp4`](tipi-04-offro-io.mp4) | [jpg](tipi-04-copertina.jpg) | [`tipi-04/DIDASCALIA.txt`](tipi-04/DIDASCALIA.txt) |
+| Tipi da bar #5 · L'aperitivo di gruppo | [`tipi-05-aperitivo.mp4`](tipi-05-aperitivo.mp4) | [jpg](tipi-05-copertina.jpg) | [`tipi-05/DIDASCALIA.txt`](tipi-05/DIDASCALIA.txt) |
+
+**Il kit comune** è in `shared/` e ogni cartella lo collega con dei link in `assets/` (`vendor`, `fonts`, `logo`, `sfx`, `kit`):
+- `shared/kit/engine.js`: il bancone, la macchina, Ugo, Cornelio, il riccio del turno di notte, la Zia Sfogliatella, tazze, bicchieri, particelle e inquadrature;
+- `shared/kit/overlay.js` e `base.css`: titolo iniziale, etichette, sottotitoli parola per parola e logo finale;
+- in ogni reel: `spec.json` (testi, etichette, effetti sonori), `reel.js` (quando entrano e escono i testi) e `scene.js` (la regia 3D). I tempi si scrivono legati alle parole (per esempio `"pagato"` o `["T04-09$", 0.5]`), così se cambia una voce tutto resta a tempo.
+
+**Per rifare un reel** (dalla cartella `reel`, qui `tipi-04` con fine a 25,1 secondi):
+
+```bash
+python3 tools/make_index.py tipi-04
+```
+
+```bash
+python3 tools/make_cafe_bed.py 25.1 tipi-04/assets/music/base-cafe.wav 108 53 --duck tipi-04/assets/vo/narration.wav
+```
+
+```bash
+python3 tools/inject_reel.py tipi-04 30
+```
+
+```bash
+node tools/render_frames.cjs tipi-04 /tmp/video.mp4 30 3 18
+```
+
+```bash
+tools/finish_reel.sh tipi-04 /tmp/video.mp4 tipi-04-offro-io.mp4
+```
+
+`make_index.py` scrive la composizione da `spec.json`, `make_cafe_bed.py` fa la musica (durata, file, battiti al minuto, variante) e la abbassa sotto la voce, `inject_reel.py` mette nella pagina i tempi delle parole e le bocche, `finish_reel.sh` mixa voce, musica ed effetti, passa il limitatore e unisce audio e video. `tools/emoji_subset.py` rifà il font delle emoji con quelle usate nei reel.
+
 ## Prima di pubblicare
 
 - Controlla che il piano ElevenLabs sia **a pagamento** (dallo Starter in su). Il piano gratuito non permette l'uso commerciale delle voci, e questo reel fa pubblicità al bar.

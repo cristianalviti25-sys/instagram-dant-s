@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Tipi da bar #4 · Offro io! · Dantès Cafè</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./assets/vendor/three.module.min.js",
+          "three/addons/": "./assets/vendor/addons/"
+        }
+      }
+    </script>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/kit/base.css" />
+    <style>
+      #pSospeso, #pNapoli { font-size: 64px; padding: 16px 40px 20px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="25.1" data-width="1080" data-height="1920">
+      <canvas id="gl" width="1080" height="1920"></canvas>
+      <div id="vignette" class="full"></div>
+      <div id="shade" class="full"></div>
+      <div id="dim" class="full"></div>
+
+      <div id="hook">
+        <span class="r">LA GUERRA DELL'</span>
+        <span class="r big">«OFFRO IO» <span class="emo">⚔️</span></span>
+      </div>
+
+      <div id="tag"><span class="c">Tipi da bar #4</span> · Offro io!</div>
+
+      <div id="pSospeso" class="pill pk" style="left: 260px; top: 330px"><span class="emo">☕</span> caffè <b>sospeso</b></div>
+      <div id="pNapoli" class="pill cy" style="left: 230px; top: 330px">usanza di <b>Napoli</b> <span class="emo">🌋</span></div>
+
+      <div id="logo"><img src="assets/logo/dantes-logo.svg" alt="Dantès Cafè" /></div>
+      <div id="h24">Aperti <b>H24</b> · Frattocchie</div>
+
+      <div id="caps"></div>
+
+      <audio id="vo" src="assets/vo/narration.wav" data-start="0" data-duration="23.960" data-track-index="10" data-volume="1"></audio>
+      <audio id="bgm" src="assets/music/base-cafe.wav" data-start="0" data-duration="25.1" data-track-index="9" data-volume="0.3"></audio>
+      <audio id="s01" src="assets/sfx/whoosh-short.mp3" data-at="T04-01" data-off="-0.1" data-start="0.200" data-length="0.575" data-duration="0.575" data-track-index="11" data-volume="0.25"></audio>
+      <audio id="s02" src="assets/sfx/whoosh-short.mp3" data-at="T04-02:pago" data-off="-0.15" data-start="2.680" data-length="0.575" data-duration="0.575" data-track-index="12" data-volume="0.25"></audio>
+      <audio id="s03" src="assets/sfx/fischio-su.wav" data-at="T04-03" data-off="-0.15" data-start="3.840" data-length="0.5" data-duration="0.500" data-track-index="13" data-volume="0.2"></audio>
+      <audio id="s04" src="assets/sfx/spazzata.wav" data-at="portafoglio" data-start="5.370" data-length="0.6" data-duration="0.600" data-track-index="14" data-volume="0.2"></audio>
+      <audio id="s05" src="assets/sfx/sbuffo.wav" data-at="nipote" data-start="6.750" data-length="0.7" data-duration="0.700" data-track-index="15" data-volume="0.2"></audio>
+      <audio id="s06" src="assets/sfx/colpetto.wav" data-at="fermi" data-off="-0.03" data-start="8.590" data-length="0.6" data-duration="0.600" data-track-index="11" data-volume="0.35"></audio>
+      <audio id="s07" src="assets/sfx/timbro.wav" data-at="pagato" data-start="9.820" data-length="0.35" data-duration="0.350" data-track-index="12" data-volume="0.35"></audio>
+      <audio id="s08" src="assets/sfx/boing.wav" data-at="T04-06" data-off="-0.05" data-start="10.570" data-length="0.6" data-duration="0.600" data-track-index="13" data-volume="0.22"></audio>
+      <audio id="s09" src="assets/sfx/sparkle.mp3" data-at="sospeso" data-start="14.450" data-length="1.802" data-duration="1.802" data-track-index="14" data-volume="0.2"></audio>
+      <audio id="s10" src="assets/sfx/pop.mp3" data-at="napoli" data-start="16.370" data-length="0.72" data-duration="0.720" data-track-index="15" data-volume="0.22"></audio>
+      <audio id="s11" src="assets/sfx/moneta.wav" data-at="T04-09:offro" data-off="0.1" data-start="19.980" data-length="0.9" data-duration="0.900" data-track-index="11" data-volume="0.3"></audio>
+      <audio id="s12" src="assets/sfx/tink.wav" data-at="T04-09:io" data-off="0.42" data-start="20.780" data-length="0.5" data-duration="0.500" data-track-index="12" data-volume="0.3"></audio>
+      <audio id="s13" src="assets/sfx/sparkle.mp3" data-at="domani" data-start="21.480" data-length="1.802" data-duration="1.802" data-track-index="13" data-volume="0.25"></audio>
+      <audio id="s14" src="assets/sfx/cuore.wav" data-at="T04-09$" data-start="21.820" data-length="0.7" data-duration="0.700" data-track-index="14" data-volume="0.22"></audio>
+      <audio id="s15" src="assets/sfx/neon.wav" data-at="T04-09$" data-off="0.5" data-start="22.320" data-length="1.3" data-duration="1.300" data-track-index="15" data-volume="0.3"></audio>
+      <audio id="s16" src="assets/sfx/chime.mp3" data-at="T04-09$" data-off="0.65" data-start="22.470" data-length="2.544" data-duration="2.544" data-track-index="11" data-volume="0.22"></audio>
+    </div>
+
+    <!-- voice timings, word timings and mouth envelopes (written by tools/inject_reel.py) -->
+    <script>
+      /*DATA-BEGIN*/ const DATA = {"fps":30,"total":23.96,"end":25.1,"lines":[{"id":"T04-01","who":"cornelio","start":0.3,"end":1.25},{"id":"T04-02","who":"zia","start":1.55,"end":3.69},{"id":"T04-03","who":"cornelio","start":3.99,"end":5.98},{"id":"T04-04","who":"zia","start":6.28,"end":8.24},{"id":"T04-05","who":"ugo","start":8.59,"end":10.27},{"id":"T04-06","who":"cornelio","start":10.62,"end":11.29,"also":[{"who":"zia","file":"T04-06-zia.wav"}]},{"id":"T04-07","who":"ugo","start":11.69,"end":15.13},{"id":"T04-08","who":"zia","start":15.53,"end":19.05},{"id":"T04-09","who":"cornelio","start":19.45,"end":21.82}],"words":[{"line":"T04-01","who":"cornelio","text":"Offro","start":0.33,"end":0.87},{"line":"T04-01","who":"cornelio","text":"io!","start":0.87,"end":1.25},{"line":"T04-02","who":"zia","text":"Ma","start":1.58,"end":1.75},{"line":"T04-02","who":"zia","text":"quando","start":1.81,"end":2.35},{"line":"T04-02","who":"zia","text":"mai!","start":2.35,"end":2.79},{"line":"T04-02","who":"zia","text":"Pago","start":2.83,"end":3.39},{"line":"T04-02","who":"zia","text":"io!","start":3.39,"end":3.69},{"line":"T04-03","who":"cornelio","text":"Zia,","start":4.02,"end":4.41},{"line":"T04-03","who":"cornelio","text":"giù","start":4.41,"end":4.81},{"line":"T04-03","who":"cornelio","text":"le","start":4.81,"end":4.97},{"line":"T04-03","who":"cornelio","text":"mani","start":4.97,"end":5.21},{"line":"T04-03","who":"cornelio","text":"dal","start":5.21,"end":5.37},{"line":"T04-03","who":"cornelio","text":"portafoglio!","start":5.37,"end":5.98},{"line":"T04-04","who":"zia","text":"Sei","start":6.31,"end":6.47},{"line":"T04-04","who":"zia","text":"mio","start":6.47,"end":6.75},{"line":"T04-04","who":"zia","text":"nipote:","start":6.75,"end":7.32},{"line":"T04-04","who":"zia","text":"pago","start":7.62,"end":7.99},{"line":"T04-04","who":"zia","text":"io!","start":7.99,"end":8.24},{"line":"T04-05","who":"ugo","text":"Fermi.","start":8.62,"end":9.1},{"line":"T04-05","who":"ugo","text":"È","start":9.38,"end":9.5},{"line":"T04-05","who":"ugo","text":"già","start":9.5,"end":9.82},{"line":"T04-05","who":"ugo","text":"pagato.","start":9.82,"end":10.27},{"line":"T04-06","who":"cornelio","text":"Da","start":10.65,"end":10.98},{"line":"T04-06","who":"cornelio","text":"chi?!","start":10.98,"end":11.29},{"line":"T04-07","who":"ugo","text":"Da","start":11.72,"end":11.81},{"line":"T04-07","who":"ugo","text":"uno","start":11.81,"end":12.29},{"line":"T04-07","who":"ugo","text":"passato","start":12.29,"end":12.77},{"line":"T04-07","who":"ugo","text":"ieri.","start":12.77,"end":13.05},{"line":"T04-07","who":"ugo","text":"Si","start":13.35,"end":13.49},{"line":"T04-07","who":"ugo","text":"chiama","start":13.49,"end":13.94},{"line":"T04-07","who":"ugo","text":"caffè","start":14.04,"end":14.45},{"line":"T04-07","who":"ugo","text":"sospeso.","start":14.45,"end":15.13},{"line":"T04-08","who":"zia","text":"È","start":15.56,"end":15.6},{"line":"T04-08","who":"zia","text":"un'usanza","start":15.6,"end":16.21},{"line":"T04-08","who":"zia","text":"di","start":16.21,"end":16.37},{"line":"T04-08","who":"zia","text":"Napoli:","start":16.37,"end":16.79},{"line":"T04-08","who":"zia","text":"paghi","start":17.16,"end":17.49},{"line":"T04-08","who":"zia","text":"un","start":17.49,"end":17.57},{"line":"T04-08","who":"zia","text":"caffè","start":17.57,"end":17.9},{"line":"T04-08","who":"zia","text":"per","start":18.03,"end":18.13},{"line":"T04-08","who":"zia","text":"chi","start":18.13,"end":18.37},{"line":"T04-08","who":"zia","text":"arriva","start":18.37,"end":18.85},{"line":"T04-08","who":"zia","text":"dopo.","start":18.85,"end":19.05},{"line":"T04-09","who":"cornelio","text":"Allora","start":19.48,"end":19.88},{"line":"T04-09","who":"cornelio","text":"offro","start":19.88,"end":20.36},{"line":"T04-09","who":"cornelio","text":"io…","start":20.36,"end":20.76},{"line":"T04-09","who":"cornelio","text":"a","start":20.79,"end":21.0},{"line":"T04-09","who":"cornelio","text":"quello","start":21.0,"end":21.32},{"line":"T04-09","who":"cornelio","text":"di","start":21.32,"end":21.48},{"line":"T04-09","who":"cornelio","text":"domani!","start":21.48,"end":21.82}],"mouth":{"cornelio":[0,0,0,0,0,0,0,0,0,1,47,91,99,99,63,29,25,44,83,97,99,99,93,65,70,69,85,99,94,88,78,68,43,23,14,9,6,4,3,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,36,55,92,99,99,98,89,99,93,77,56,32,20,12,6,4,16,27,45,69,98,99,99,98,88,94,76,90,92,77,63,72,70,52,93,86,53,27,40,89,86,47,25,67,90,55,28,79,90,66,47,32,24,19,20,22,18,11,7,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,26,51,59,99,99,82,41,21,52,89,99,91,63,43,31,21,13,8,4,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,28,64,83,75,79,76,97,99,98,85,99,99,99,99,97,60,30,26,31,78,86,99,92,84,73,74,79,75,65,60,48,25,14,9,6,8,12,13,10,67,85,55,28,14,31,55,99,99,92,62,67,87,81,54,70,87,68,72,95,73,72,86,66,43,32,21,20,18,13,10,5,3,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"zia":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,26,51,68,68,56,32,14,17,31,82,99,97,65,26,46,81,99,88,85,87,85,61,48,44,38,33,33,29,25,29,26,22,14,8,10,9,11,9,11,9,36,99,99,98,65,55,99,99,74,81,99,99,98,88,64,63,68,66,50,38,26,18,15,9,4,3,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,51,67,62,73,89,75,87,95,99,99,99,87,99,99,99,73,29,70,91,91,74,56,43,17,30,39,36,34,30,20,11,6,4,3,2,2,8,7,34,93,97,84,82,95,99,99,95,75,68,58,52,60,60,45,35,30,23,12,6,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22,60,61,93,99,86,61,34,47,70,75,83,99,99,72,59,51,38,25,17,9,5,2,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,69,86,80,84,96,99,99,99,84,93,99,98,79,67,51,64,88,85,55,88,99,93,90,84,60,56,54,24,33,56,66,50,56,58,44,35,26,14,8,6,4,3,3,3,3,3,3,3,89,99,99,84,66,71,99,99,92,74,49,48,83,78,48,37,30,28,97,99,72,53,40,17,11,8,53,88,79,53,25,30,73,99,88,84,76,80,88,69,65,89,73,46,62,70,58,55,29,12,35,50,46,35,24,12,7,4,3,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"ugo":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,29,40,86,99,99,87,79,75,82,90,77,76,63,36,12,7,4,3,2,1,1,1,48,82,87,76,70,64,77,99,90,66,28,78,99,81,66,89,94,82,75,69,52,18,58,70,54,37,21,9,6,4,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,41,73,83,95,95,89,99,99,98,99,99,99,99,99,68,27,73,93,71,46,37,36,79,99,76,30,78,99,99,79,92,99,79,64,61,65,58,46,52,44,26,8,6,4,2,1,1,1,0,11,38,42,61,91,72,42,50,94,97,90,80,81,90,90,81,74,58,18,11,8,31,72,92,75,49,28,26,23,70,99,98,76,44,41,75,99,83,46,33,13,8,83,88,73,65,64,57,44,47,53,42,33,17,8,5,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]}}; /*DATA-END*/
+      window.DATA = DATA;
+    </script>
+    <script src="assets/kit/data.js"></script>
+    <!-- 3D hold: registered synchronously so the runtime waits for the WebGL scene -->
+    <script>
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      window.__hf.buildReady["dantes-three"] = new Promise((resolve) => {
+        window.__resolveThree = resolve;
+      });
+    </script>
+    <script src="reel.js"></script>
+    <script src="assets/kit/overlay.js"></script>
+    <script type="module" src="scene.js"></script>
+  </body>
+</html>

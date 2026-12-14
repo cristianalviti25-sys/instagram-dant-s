@@ -1,0 +1,129 @@
+{
+ "title": "Tipi da bar #4 · Offro io! · Dantès Cafè",
+ "hook": [
+  [
+   "r",
+   "LA GUERRA DELL'"
+  ],
+  [
+   "r big",
+   "«OFFRO IO» <span class=\"emo\">⚔️</span>"
+  ]
+ ],
+ "tag": "<span class=\"c\">Tipi da bar #4</span> · Offro io!",
+ "pills": [
+  [
+   "pSospeso",
+   "pk",
+   "<span class=\"emo\">☕</span> caffè <b>sospeso</b>",
+   260,
+   330
+  ],
+  [
+   "pNapoli",
+   "cy",
+   "usanza di <b>Napoli</b> <span class=\"emo\">🌋</span>",
+   230,
+   330
+  ]
+ ],
+ "css": "      #pSospeso, #pNapoli { font-size: 64px; padding: 16px 40px 20px; }",
+ "sfx": [
+  [
+   "whoosh-short.mp3",
+   "T04-01",
+   -0.1,
+   0.25
+  ],
+  [
+   "whoosh-short.mp3",
+   "T04-02:pago",
+   -0.15,
+   0.25
+  ],
+  [
+   "fischio-su.wav",
+   "T04-03",
+   -0.15,
+   0.2
+  ],
+  [
+   "spazzata.wav",
+   "portafoglio",
+   0,
+   0.2
+  ],
+  [
+   "sbuffo.wav",
+   "nipote",
+   0,
+   0.2
+  ],
+  [
+   "colpetto.wav",
+   "fermi",
+   -0.03,
+   0.35
+  ],
+  [
+   "timbro.wav",
+   "pagato",
+   0,
+   0.35
+  ],
+  [
+   "boing.wav",
+   "T04-06",
+   -0.05,
+   0.22
+  ],
+  [
+   "sparkle.mp3",
+   "sospeso",
+   0,
+   0.2
+  ],
+  [
+   "pop.mp3",
+   "napoli",
+   0,
+   0.22
+  ],
+  [
+   "moneta.wav",
+   "T04-09:offro",
+   0.1,
+   0.3
+  ],
+  [
+   "tink.wav",
+   "T04-09:io",
+   0.42,
+   0.3
+  ],
+  [
+   "sparkle.mp3",
+   "domani",
+   0,
+   0.25
+  ],
+  [
+   "cuore.wav",
+   "T04-09$",
+   0,
+   0.22
+  ],
+  [
+   "neon.wav",
+   "T04-09$",
+   0.5,
+   0.3
+  ],
+  [
+   "chime.mp3",
+   "T04-09$",
+   0.65,
+   0.22
+  ]
+ ]
+}

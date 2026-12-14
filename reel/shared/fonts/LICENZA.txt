@@ -3,4 +3,6 @@ SIL Open Font License 1.1: https://openfontlicense.org
 Fonte: Google Fonts (fonts.google.com/specimen/Chewy, /Outfit, /Tilt+Neon), scaricati il 15/10/2026
 e serviti dal sito, così il browser dei visitatori non si collega ai server di Google.
 
-noto-emoji-subset.ttf: solo le emoji 😱 e ☕ del font Noto Color Emoji (Google), licenza SIL Open Font License 1.1.
+noto-emoji-subset.ttf: solo le emoji usate nei reel (☀ ☕ ⚔ ✅ 🌋 🌙 🍹 🍽 🎁 👀 😅 😱 😵 🚗 🤔 🤯 🥐 🥛 🥶)
+del font Noto Color Emoji (Google), licenza SIL Open Font License 1.1.
+Si rifà con: python3 tools/emoji_subset.py
