@@ -1,0 +1,423 @@
+COPIONI DEI PROSSIMI 9 REEL DI UGO E CORNELIO
+Idee 2-10 della roadmap · da registrare su ElevenLabs
+
+Lezioni di bancone:   #2 L'espresso perfetto · #3 Cappuccino o latte macchiato?
+                      #4 La tazzina calda · #5 Il bombolone senza doccia di zucchero
+Tipi da bar:          #1 Il macchiato al vetro · #2 Il cappuccino alle 22
+                      #3 Il cliente delle 3 di notte · #4 «Offro io!»
+                      #5 Il gruppo dell'aperitivo
+
+
+========================================================
+COME REGISTRARE (vale per tutti i reel)
+========================================================
+
+- Voci: Ugo = «Chris Basetta», Cornelio = «Antonio Farina», come nella
+  Lezione #1. Modello Eleven v4. Due personaggi nuovi hanno bisogno di
+  una voce in più: la persona del turno di notte (Tipi da bar #3) e la
+  Zia Sfogliatella (Tipi da bar #4). Le descrizioni sono nei loro copioni.
+- Un file per battuta. Nomi: codice del reel + codice della battuta +
+  personaggio, per esempio  L02-01-cornelio.mp3, T01-03-ugo.mp3.
+  (L = Lezione di bancone, T = Tipi da bar)
+- Le durate accanto alle battute sono quelle giuste per il reel: nella
+  Lezione #1 le voci di ElevenLabs sono uscite più lente di un terzo, per
+  questo qui le battute sono più corte. Se una presa supera di molto la
+  durata indicata, rifalla.
+- Per avere prese più svelte: niente tag che rallentano ([calmly],
+  [warmly], [pause]); fai 2-3 prese per battuta e tieni la più corta.
+- I tag tra parentesi quadre (come [excited]) funzionano con Eleven v4 e
+  v3. Con altri modelli toglili, altrimenti la voce li legge.
+- Solo la voce, senza musica né effetti: il resto lo aggiungo io.
+- La frase finale a schermo «Domani: …» la scegliamo quando fissiamo il
+  calendario di pubblicazione.
+- Le parole sono anche i sottotitoli: se cambi una parola in ElevenLabs,
+  dimmelo.
+
+
+========================================================
+LEZIONE #2 · L'ESPRESSO PERFETTO
+Lezioni di bancone · circa 27 secondi · 54 parole
+========================================================
+
+Gancio a schermo: «IL CAFFÈ NON È UNA FONTANA 😱»
+Etichette dei passaggi: ① 7 grammi · ② 25 secondi · ③ La crema
+
+Cosa si vede: Cornelio aziona la macchina e il caffè schizza fuori come
+una fontana, in tre secondi. Ugo plana sul bancone. Passaggio 1: il
+macinino, la dose nel filtro, e Cornelio che salta sul pressino per
+pressare. Passaggio 2: un grande cronometro al neon conta 25 secondi;
+il caffè scende denso, «a coda di topo», e Cornelio ci prova col dito.
+Passaggio 3: primo piano della crema color nocciola. Finale: Cornelio
+batte il piede impaziente; Ugo guarda in camera, e il cronometro sullo
+sfondo segna proprio 25.
+
+L02-01 · CORNELIO · circa 2,5 s · fiero, di corsa
+[excited] Ugo! Il caffè è pronto in tre secondi!
+
+L02-02 · UGO · circa 3,5 s · secco, poi da maestro
+Quella è acqua sporca. L'espresso vuole venticinque secondi.
+
+L02-03 · UGO · circa 3,5 s · pratico
+Uno: sette grammi, macinati al momento, pressati dritti.
+
+L02-04 · UGO · circa 3 s
+Due: venticinque secondi. Deve scendere come miele.
+
+L02-05 · UGO · circa 3 s · soddisfatto
+Tre: la crema. Nocciola, fitta, senza buchi.
+
+L02-06 · CORNELIO · circa 2,5 s · disperato
+[whining] Venticinque secondi? Io non so aspettare!
+
+L02-07 · UGO · circa 4 s · impassibile, a chi guarda
+[deadpan] Hai appena guardato questo video: venticinque secondi. Ce la fai.
+
+Nota: perché la battuta sia vera, «venticinque secondi» deve cadere
+intorno al 25° secondo del video. Con le durate indicate ci siamo;
+al montaggio aggiusto le pause.
+
+È vero? Sì. Sono i valori dell'espresso italiano certificato
+dall'Istituto Nazionale Espresso Italiano: 7 grammi di caffè, circa
+25 ml in tazza, 25 secondi di erogazione, acqua a 88 °C, 9 bar.
+
+
+========================================================
+LEZIONE #3 · CAPPUCCINO O LATTE MACCHIATO?
+Lezioni di bancone · circa 26 secondi · 55 parole
+========================================================
+
+Gancio a schermo: «CAPPUCCINO O LATTE MACCHIATO? 🤔»
+Etichette: ☕ Prima il caffè · 🥛 Prima il latte
+
+Cosa si vede: Cornelio porta trionfante un bicchiere alto e lo chiama
+cappuccino. Ugo mette sul bancone una tazza e un bicchiere, uno accanto
+all'altro. Nella tazza: prima il caffè, poi il latte montato che lo
+copre. Nel bicchiere: prima il latte, poi il caffè che scende e si
+ferma a metà, e si vedono i tre strati (latte, caffè, schiuma).
+Finale: Cornelio abbraccia tazza e bicchiere insieme, con gli occhi
+golosi.
+
+L03-01 · CORNELIO · circa 2 s · trionfante
+[proudly] Ecco il tuo cappuccino, Ugo!
+
+L03-02 · UGO · circa 4,5 s · paziente
+Quello è un latte macchiato. Sembrano uguali, ma sono al contrario.
+
+L03-03 · UGO · circa 4 s
+Cappuccino: prima il caffè, in tazza. Poi il latte montato.
+
+L03-04 · UGO · circa 5 s
+Latte macchiato: prima il latte, nel bicchiere. Poi il caffè, che lo macchia.
+
+L03-05 · UGO · circa 2 s
+Per questo resta a strati.
+
+L03-06 · CORNELIO · circa 2 s · furbo
+E se li prendo tutti e due?
+
+L03-07 · UGO · circa 2 s · secco
+[deadpan] Si chiama fame, Cornelio.
+
+È vero? Sì. Nel cappuccino il latte montato si versa sull'espresso, in
+tazza; nel latte macchiato l'espresso si versa nel latte caldo, in un
+bicchiere alto, e resta a strati.
+
+
+========================================================
+LEZIONE #4 · PERCHÉ LA TAZZINA VA SERVITA CALDA
+Lezioni di bancone · circa 26 secondi · 56 parole
+========================================================
+
+Gancio a schermo: «TAZZINA FREDDA = CAFFÈ ROVINATO 🥶»
+Etichette: ① Pesa più del caffè · ② Sopra la macchina · ③ Caldo fino in fondo
+
+Cosa si vede: Cornelio apre un frigorifero pieno di tazzine coperte di
+brina. Il caffè finisce in una tazzina gelata e il vapore sparisce di
+colpo, con un termometro da cartone che crolla. Ugo mostra la fila di
+tazzine sopra la macchina, avvolte dall'aria calda. Finale: Cornelio si
+sdraia lassù come al sole, e diventa dorato e lucido.
+
+L04-01 · CORNELIO · circa 3,5 s · contento di sé
+[cheerfully] Ugo, ho messo le tazzine in frigo. Così sono fresche!
+
+L04-02 · UGO · circa 2,5 s · drammatico
+Così il caffè muore di freddo.
+
+L04-03 · UGO · circa 4,5 s
+La tazzina pesa più del caffè: se è fredda, gli ruba il calore.
+
+L04-04 · UGO · circa 3,5 s
+Per questo le teniamo sopra la macchina, al caldo.
+
+L04-05 · UGO · circa 2,5 s · soddisfatto
+Così è caldo fino all'ultimo sorso.
+
+L04-06 · CORNELIO · circa 2 s · entusiasta
+[excited] Allora mi metto lassù anch'io!
+
+L04-07 · UGO · circa 2,5 s · impassibile
+[deadpan] Due minuti, e sei un cornetto caldo.
+
+È vero? Sì. Una tazzina pesa tre o quattro volte i 25 ml di un
+espresso: se è fredda, assorbe gran parte del suo calore. Per questo le
+macchine da bar hanno lo scaldatazze sopra.
+
+
+========================================================
+LEZIONE #5 · IL BOMBOLONE SENZA DOCCIA DI ZUCCHERO
+Lezioni di bancone · circa 23 secondi · 45 parole
+========================================================
+
+Gancio a schermo: «LA DOCCIA DI ZUCCHERO? EVITABILE 😅»
+Etichette: ① Tovagliolo · ② Di lato · ③ Zitto e mordi
+
+Cosa si vede: Cornelio morde un bombolone ridendo ed esplode una nuvola
+di zucchero: resta bianco dalla testa all'elmo. Ugo spiega i tre
+passaggi mentre Cornelio tossisce. Cornelio ci riprova e fa tutto
+giusto, ma morde dal lato sbagliato: uno schizzo di crema colpisce Ugo
+in pieno. Ugo, gocciolante, non muove un muscolo.
+
+L05-01 · CORNELIO · circa 1,5 s · stordito, tossisce
+[coughs] Ugo… è nevicato?
+
+L05-02 · UGO · circa 3 s
+No. Hai riso mentre mordevi un bombolone.
+
+L05-03 · UGO · circa 2 s
+Uno: tovagliolo sotto. Sempre.
+
+L05-04 · UGO · circa 3 s
+Due: mordi di lato, dove c'è meno zucchero.
+
+L05-05 · UGO · circa 4,5 s
+Tre: mentre mordi, non parlare e non ridere. Lo zucchero vola col fiato.
+
+L05-06 · CORNELIO · circa 1,5 s · sicuro di sé
+[confidently] Facile! Guarda…
+
+L05-07 · UGO · circa 3 s · coperto di crema, impassibile
+[deadpan] Quattro: mai puntare la crema verso il barista.
+
+Da controllare: i bomboloni ci sono in vetrina da Dantès? Se no,
+scegliamo un altro dolce con lo zucchero (per esempio la ciambella).
+
+
+========================================================
+TIPI DA BAR #1 · IL «MACCHIATO CALDO, AL VETRO, CON LA SCHIUMA A PARTE»
+circa 22 secondi · 46 parole
+========================================================
+
+Gancio a schermo: «L'ORDINAZIONE PIÙ DIFFICILE DEL BAR 🤯»
+
+Cosa si vede: Cornelio fa il cliente, travestito con baffi finti e
+occhiali. Ugo prepara l'ordine una parola alla volta: il goccio di latte
+caldo, il bicchierino di vetro, la tazzina di schiuma accanto. Finale:
+il cliente chiede di versare la schiuma dentro; Ugo la versa, e sul
+bancone resta… un macchiato normale. Primo piano di Ugo impassibile.
+
+T01-01 · CORNELIO (cliente pignolo) · circa 3,5 s · voce impostata
+[pompous] Un macchiato caldo, al vetro, con la schiuma a parte.
+
+T01-02 · UGO · circa 3 s · professionale
+Macchiato caldo: caffè con un goccio di latte caldo.
+
+T01-03 · UGO · circa 2,5 s
+Al vetro: nel bicchierino, non in tazza.
+
+T01-04 · UGO · circa 2,5 s
+Schiuma a parte: in una tazzina accanto.
+
+T01-05 · UGO · circa 1 s · cortese
+Ecco a lei.
+
+T01-06 · CORNELIO (cliente pignolo) · circa 2,5 s
+[pompous] Perfetto. Ora mi versa la schiuma dentro?
+
+T01-07 · UGO · circa 2 s · secco, con una pausa
+[deadpan] Quindi… un macchiato.
+
+È vero? Sì, è il linguaggio del bancone: «caldo» vuol dire con il latte
+caldo (c'è anche il macchiato freddo), «al vetro» vuol dire nel
+bicchierino.
+
+
+========================================================
+TIPI DA BAR #2 · IL CAPPUCCINO ALLE 22
+circa 21 secondi · 39 parole
+========================================================
+
+Gancio a schermo: «CAPPUCCINO ALLE 22? 👀»
+
+Cosa si vede: l'orologio del bar segna le 22:00. Cornelio, travestito da
+cliente, ordina un cappuccino. Ugo lo fissa in silenzio, gli occhi che
+si stringono piano, e si sente solo il ticchettio. Poi una sveglia
+suona per Ugo: si stiracchia come appena alzato e prepara due
+cappuccini con il cuore.
+
+T02-01 · CORNELIO (cliente) · circa 1,5 s · allegro
+[cheerfully] Un cappuccino, per favore!
+
+(qui nessuna battuta: 2 secondi di silenzio, Ugo lo fissa)
+
+T02-02 · CORNELIO (cliente) · circa 2 s · a disagio
+[nervously] …Sono le dieci di sera, vero?
+
+T02-03 · UGO · circa 3,5 s · serio
+Per noi italiani il cappuccino è colazione: è quasi un pasto.
+
+T02-04 · CORNELIO (cliente) · circa 1,5 s · deluso
+Quindi niente cappuccino?
+
+T02-05 · UGO · circa 2 s · cambia tono, si illumina
+Al contrario. Io sono un gufo.
+
+T02-06 · UGO · circa 2,5 s
+Per me sono le sette di mattina.
+
+T02-07 · UGO · circa 1 s · allegro
+[cheerfully] Due cappuccini!
+
+Il messaggio: da Dantès il cappuccino si fa a ogni ora, H24. La
+«regola» del cappuccino solo la mattina è un'abitudine italiana, non
+una legge: Ugo la prende in giro.
+
+
+========================================================
+TIPI DA BAR #3 · IL CLIENTE DELLE 3 DI NOTTE
+circa 22 secondi · 50 parole
+========================================================
+
+Gancio a schermo: «CHI ENTRA AL BAR ALLE 3 DI NOTTE? 🌙»
+
+Personaggio nuovo: la persona del turno di notte, che esce dal lavoro.
+Va disegnata: propongo un riccio con la giacca da lavoro e gli occhi
+stanchi ma sorridenti. Voce: italiana, calda e stanca, gentile. Una
+sola battuta.
+
+Cosa si vede: è notte, la porta si apre nella nebbia e si vede una
+sagoma. Cornelio si nasconde dietro la zuccheriera. Entra la persona
+del turno di notte, stanca e sorridente. Cornelio si commuove, salta sul
+piattino accanto alla tazzina e si offre come regalo. Ugo lo riprende
+con un'ala.
+
+T03-01 · CORNELIO · circa 3,5 s · sussurrato, spaventato
+[whispers] Ugo… sono le tre. A quest'ora entrano solo i vampiri.
+
+T03-02 · UGO · circa 3 s · calmo
+A quest'ora entra chi ha appena finito di lavorare.
+
+T03-03 · PERSONA DEL TURNO DI NOTTE · circa 3 s · stanca, sorridente
+[tired] Un caffè, per favore. E grazie che siete aperti.
+
+T03-04 · CORNELIO · circa 2 s · commosso
+[emotional] È la persona più gentile del mondo!
+
+T03-05 · CORNELIO · circa 2,5 s · generoso
+Tenga, le regalo un cornetto: me!
+
+T03-06 · UGO · circa 2 s · impassibile
+[deadpan] Cornelio, tu non sei in vendita.
+
+T03-07 · CORNELIO · circa 1,5 s · felice
+[cheerfully] Infatti: in regalo!
+
+Il messaggio: Dantès è aperto H24 per chi lavora di notte. Nella firma
+finale: «Aperti H24 · Frattocchie».
+
+
+========================================================
+TIPI DA BAR #4 · «OFFRO IO!»
+circa 23 secondi · 50 parole
+========================================================
+
+Gancio a schermo: «LA GUERRA DELL'"OFFRO IO" ⚔️»
+
+Personaggio nuovo: la Zia Sfogliatella, la zia napoletana di Cornelio.
+Va disegnata: una sfogliatella riccia con gli occhiali e la borsetta.
+Voce: italiana, donna matura, energica, con un leggero accento
+napoletano.
+
+Cosa si vede: Cornelio e la zia si contendono lo scontrino come in un
+duello al rallentatore, portafogli e borsetta in aria. Ugo sbatte sul
+bancone uno scontrino con il timbro «PAGATO». Sul muro c'è una
+lavagnetta: «Caffè sospesi: 3». Finale: Cornelio infila una moneta e
+il numero sulla lavagnetta diventa 4.
+
+T04-01 · CORNELIO · circa 1 s · deciso
+[shouting] Offro io!
+
+T04-02 · ZIA SFOGLIATELLA · circa 1,5 s
+[indignant] Ma quando mai! Pago io!
+
+T04-03 · CORNELIO · circa 2 s
+Zia, giù le mani dal portafoglio!
+
+T04-04 · ZIA SFOGLIATELLA · circa 1,5 s
+Sei mio nipote: pago io!
+
+T04-05 · UGO · circa 2 s · calmo
+Fermi. È già pagato.
+
+T04-06 · CORNELIO e ZIA SFOGLIATELLA insieme · circa 1 s
+[surprised] Da chi?!
+(registrala con tutte e due le voci, due file: li sovrappongo io)
+
+T04-07 · UGO · circa 3 s
+Da uno passato ieri. Si chiama caffè sospeso.
+
+T04-08 · ZIA SFOGLIATELLA · circa 3,5 s · fiera
+[proudly] È un'usanza di Napoli: paghi un caffè per chi arriva dopo.
+
+T04-09 · CORNELIO · circa 2,5 s · illuminato
+[excited] Allora offro io… a quello di domani!
+
+È vero? Sì. Il caffè sospeso è un'usanza napoletana: si paga un caffè
+in più per uno sconosciuto che verrà dopo. L'origine è incerta; una
+delle spiegazioni sono proprio le gare tra amici per offrire il caffè.
+Da decidere prima di pubblicare: il video fa capire che da Dantès il
+caffè sospeso si può lasciare. Se lo fate davvero (basta una
+lavagnetta alla cassa), è una bella iniziativa; se no, cambiamo il
+finale.
+
+
+========================================================
+TIPI DA BAR #5 · IL GRUPPO DELL'APERITIVO
+circa 24 secondi · 45 parole
+========================================================
+
+Gancio a schermo: «12 PERSONE, 12 ORDINI DIVERSI 😵»
+
+Cosa si vede: Cornelio fa da solo tutto il gruppo, cambiando cappello a
+ogni ordinazione: stacchi velocissimi. Ugo prende gli ordini con le ali
+che si muovono così veloci da sembrare un polpo, e sul bancone compare
+una fila di dodici bicchieri tutti diversi. Finale: Cornelio con tutti
+i cappelli impilati ordina dodici spritz; Ugo spazza via la fila e ne
+mette undici, più un analcolico.
+
+T05-01 · CORNELIO (cappello 1) · circa 1 s
+Uno spritz!
+
+T05-02 · CORNELIO (cappello 2) · circa 1,5 s
+Per me analcolico!
+
+T05-03 · CORNELIO (cappello 3) · circa 1,5 s
+Un succo, senza ghiaccio!
+
+T05-04 · CORNELIO (cappello 4) · circa 1,5 s
+Una tonica, con tanto ghiaccio!
+
+T05-05 · CORNELIO (cappelli a raffica) · circa 5 s · velocissimo
+[quickly] Un chinotto, un prosecco, una frizzante, una naturale, un bitter, una birra, un tè freddo, una spremuta!
+
+T05-06 · UGO · circa 3 s · calmo, fiero
+Fatto. Dodici ordini, dodici bicchieri.
+
+T05-07 · CORNELIO (tutti i cappelli) · circa 2 s
+[cheerfully] Anzi… facciamo dodici spritz!
+
+T05-08 · UGO · circa 3 s · impassibile
+[deadpan] Undici. Chi guida prende l'analcolico.
+
+Nota: se vuoi, le quattro battute T05-01…T05-04 possono essere dette
+ognuna con un tono diverso (snob, timido, di fretta, svogliato): sono
+«persone» diverse.
