@@ -1,0 +1,140 @@
+{
+ "title": "Tipi da bar #3 · Il cliente delle 3 di notte · Dantès Cafè",
+ "hook": [
+  [
+   "r",
+   "CHI ENTRA AL BAR"
+  ],
+  [
+   "r cy",
+   "ALLE 3"
+  ],
+  [
+   "r big",
+   "DI NOTTE? <span class=\"emo\">🌙</span>"
+  ]
+ ],
+ "tag": "<span class=\"c\">Tipi da bar #3</span> · Il cliente delle 3",
+ "pills": [
+  [
+   "pTurno",
+   "cy",
+   "turno di notte: <b>finito</b> <span class=\"emo\">✅</span>",
+   150,
+   560
+  ],
+  [
+   "pRegalo",
+   "pk",
+   "<span class=\"emo\">🎁</span> <b>in regalo</b>",
+   330,
+   600
+  ]
+ ],
+ "css": "      #clock { position: absolute; left: 300px; top: 560px; width: 480px; padding: 14px 0 20px; border-radius: 46px; background: rgba(11, 8, 16, 0.82); border: 6px solid #45e6ff; box-shadow: 0 0 36px rgba(69, 230, 255, 0.65), inset 0 0 22px rgba(69, 230, 255, 0.3); text-align: center; opacity: 0; }\n      #clock .hh { font-family: \"Tilt Neon\", sans-serif; font-size: 150px; line-height: 1; color: #e4fdff; text-shadow: 0 0 18px rgba(69, 230, 255, 0.95), 0 0 46px rgba(69, 230, 255, 0.7); font-variant-numeric: tabular-nums; }\n      #clock .ic { position: absolute; right: -30px; top: -34px; font-size: 84px; }\n      #pTurno, #pRegalo { font-size: 62px; padding: 16px 40px 20px; }",
+ "html": "      <div id=\"clock\"><span class=\"hh\">03:00</span><span class=\"ic emo\">🌙</span></div>",
+ "sfx": [
+  [
+   "tic-tac.wav",
+   "tre",
+   -0.1,
+   0.32
+  ],
+  [
+   "brina.wav",
+   "entrano",
+   -0.1,
+   0.2
+  ],
+  [
+   "whoosh-short.mp3",
+   "vampiri",
+   0,
+   0.25
+  ],
+  [
+   "vortice.wav",
+   "T03-02:entra",
+   -0.15,
+   0.22
+  ],
+  [
+   "campanello.wav",
+   "T03-02:entra",
+   0,
+   0.3
+  ],
+  [
+   "sparkle.mp3",
+   "lavorare",
+   0,
+   0.18
+  ],
+  [
+   "tink.wav",
+   "T03-03:caffè",
+   0.35,
+   0.3
+  ],
+  [
+   "cuore.wav",
+   "gentile",
+   0,
+   0.28
+  ],
+  [
+   "boing.wav",
+   "T03-05:regalo",
+   -0.1,
+   0.25
+  ],
+  [
+   "atterraggio.wav",
+   "T03-05:regalo",
+   0.3,
+   0.25
+  ],
+  [
+   "pop.mp3",
+   "me",
+   0,
+   0.3
+  ],
+  [
+   "sparkle.mp3",
+   "me",
+   0.05,
+   0.22
+  ],
+  [
+   "cassa.wav",
+   "vendita",
+   0,
+   0.28
+  ],
+  [
+   "pop.mp3",
+   "T03-07:regalo",
+   0,
+   0.25
+  ],
+  [
+   "cuore.wav",
+   "T03-07$",
+   0,
+   0.25
+  ],
+  [
+   "neon.wav",
+   "T03-07$",
+   0.5,
+   0.3
+  ],
+  [
+   "chime.mp3",
+   "T03-07$",
+   0.65,
+   0.22
+  ]
+ ]
+}

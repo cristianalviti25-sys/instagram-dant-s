@@ -1232,23 +1232,26 @@ function buildHedgehog() {
   const strip = glowMat(0xdfe8ee, 1.15);
   for (const y of [0.06, 0.12]) mesh(new THREE.CylinderGeometry(0.1585, 0.1585, 0.016, 40, 1, true, -1.25, 2.5), strip, body, [0, y, 0.0], [1, 1, 1.05], null, false);
   const head = group(body, [0, 0.2, 0.02]);
-  const snout = group(head, [0, -0.02, 0.12]);
-  mesh(sph(0.055, 24, 16), skin, snout, [0, 0, 0], [1, 0.85, 1.3]);
-  mesh(sph(0.018, 12, 10), M.pupil, snout, [0, 0.008, 0.07]);
+  // a tan muzzle with a small glossy pink-brown nose (from the front a pale snout read as a single eye)
+  const snout = group(head, [0, -0.03, 0.12]);
+  mesh(sph(0.05, 24, 16), std(0xc89a72, 0.8), snout, [0, 0, 0], [1.05, 0.8, 1.15]);
+  mesh(sph(0.016, 14, 10), phys(0x5a2630, 0.25, { clearcoat: 1 }), snout, [0, 0.012, 0.058], [1.5, 1, 1]);
   const eyes = [-1, 1].map((s) => {
-    const e = group(head, [s * 0.05, 0.035, 0.11]);
-    mesh(sph(0.022, 20, 14), M.white, e);
+    const e = group(head, [s * 0.055, 0.04, 0.105]);
+    mesh(sph(0.028, 20, 14), M.white, e);
     const ball = group(e);
-    mesh(sph(0.013, 14, 10), M.pupil, ball, [0, 0, 0.014], [1, 1, 0.6]);
-    mesh(sph(0.005, 8, 6), M.hi, e, [-0.007, 0.008, 0.02], null, null, false);
+    mesh(sph(0.016, 14, 10), M.pupil, ball, [0, 0, 0.018], [1, 1, 0.6]);
+    mesh(sph(0.006, 8, 6), M.hi, e, [-0.008, 0.01, 0.026], null, null, false);
     const lid = group(e);
-    mesh(new THREE.SphereGeometry(0.0235, 18, 10, 0, TAU, 0, Math.PI / 2), fur, lid, [0, 0, 0], null, null, false);
+    mesh(new THREE.SphereGeometry(0.0295, 18, 10, 0, TAU, 0, Math.PI / 2), fur, lid, [0, 0, 0], null, null, false);
     // tired: soft bags under the eyes
-    mesh(new THREE.CircleGeometry(0.016, 16), new THREE.MeshBasicMaterial({ color: 0x9a6a78, transparent: true, opacity: 0.35, depthWrite: false }), e, [0, -0.02, 0.016], [1.2, 0.5, 1], null, false);
+    mesh(new THREE.CircleGeometry(0.02, 16), new THREE.MeshBasicMaterial({ color: 0x9a6a78, transparent: true, opacity: 0.35, depthWrite: false }), e, [0, -0.025, 0.02], [1.2, 0.5, 1], null, false);
     return { e, ball, lid };
   });
   for (const s of [-1, 1]) mesh(sph(0.026, 14, 10), fur, head, [s * 0.1, 0.1, 0.0], [1, 1, 0.6]);
-  const mouthG = group(head, [0, -0.06, 0.13]);
+  // the mouth sits on the lower front of the muzzle, above the vest
+  const mouthG = group(head, [0, -0.056, 0.168]);
+  mouthG.rotation.x = 0.35;
   mesh(new THREE.CircleGeometry(0.02, 20, Math.PI, Math.PI), M.mouth, mouthG, [0, 0, 0], null, null, false);
   // a wool cap
   const capM = std(0x2b3a67, 0.95);
@@ -1304,8 +1307,9 @@ function buildZia() {
     y += n.y * disp;
     z += n.z * disp;
     pa.setXYZ(i, x, y, z * 0.62);
-    const c = new THREE.Color().setRGB(0.93, 0.63, 0.28).lerp(new THREE.Color(0.72, 0.4, 0.15), 1 - ridge);
-    if (hash(i, 31) > 0.93) c.lerp(new THREE.Color(1, 1, 1), 0.8); // powdered sugar
+    // golden pastry, darker in the grooves between the layers (hex colours are sRGB)
+    const c = new THREE.Color(0xe0953f).lerp(new THREE.Color(0x9c5418), 1 - ridge);
+    if (hash(i, 31) > 0.95) c.lerp(new THREE.Color(1, 1, 1), 0.7); // powdered sugar
     col.push(c.r, c.g, c.b);
   }
   geo.setAttribute("color", new THREE.Float32BufferAttribute(col, 3));
