@@ -7,11 +7,13 @@ Scrive gli SVG nella cartella logo-ufficiale/, in cima al repository, divisi per
 Le lettere sono già tracciati, quindi gli SVG si aprono uguali in Illustrator, Inkscape, Canva e nel
 browser, anche senza i font. Nelle versioni piatte e in bianco e nero non ci sono né tratti né
 effetti: solo forme piene che non si sovrappongono, come le vogliono tipografie, serigrafie,
-plotter da taglio e timbrifici. I PNG e i PDF li fa render_ufficiale.cjs.
+plotter da taglio e timbrifici. I PNG e i PDF li fa render_ufficiale.cjs, il PDF con tutte le
+versioni (dantes-logo-ufficiale.pdf) pdf_ufficiale.cjs.
 
 Uso (dalla cartella logo/sorgente/):
     python genera_ufficiale.py
     node render_ufficiale.cjs
+    node pdf_ufficiale.cjs
 """
 import math
 from pathlib import Path as Percorso

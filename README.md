@@ -9,6 +9,7 @@ Materiale per il profilo Instagram di Dantès Cafè, i bar e cornetterie aperti 
 | [`logo-ufficiale/`](logo-ufficiale/) | Il logo ufficiale, il badge con la S nella corona: a colori per Instagram, in bianco e nero per la stampa e con lo sfondo trasparente per calendari, magliette e grafiche. Quale file usare e per cosa è scritto in [`logo-ufficiale/README.md`](logo-ufficiale/README.md) |
 | [`logo-ufficiale/instagram/dantes-profilo-instagram-1080.png`](logo-ufficiale/instagram/dantes-profilo-instagram-1080.png) | La foto profilo di Instagram con il logo ufficiale (1080 × 1080) |
 | [`logo-ufficiale/anteprima.png`](logo-ufficiale/anteprima.png) | Tutte le versioni del logo ufficiale affiancate |
+| [`logo-ufficiale/dantes-logo-ufficiale.pdf`](logo-ufficiale/dantes-logo-ufficiale.pdf) | Tutto il logo ufficiale in un PDF di 9 pagine A4: le versioni, i file da usare, i colori e le regole d'uso |
 | [`immagine-profilo/dantes-cafe-profilo-1080.png`](immagine-profilo/dantes-cafe-profilo-1080.png) | La prima immagine profilo, con la sola scritta «Dantès Cafè» (1080 × 1080) |
 | [`immagine-profilo/dantes-cafe-profilo.svg`](immagine-profilo/dantes-cafe-profilo.svg) | La stessa immagine in vettoriale, con il testo già convertito in tracciati |
 | [`immagine-profilo/anteprima-cerchio.png`](immagine-profilo/anteprima-cerchio.png) | Come appare nel cerchio di Instagram, alle misure reali |

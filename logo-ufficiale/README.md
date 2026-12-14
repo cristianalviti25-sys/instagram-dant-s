@@ -4,6 +4,8 @@ Il badge del logo 07, con la S piccola al centro della corona. Ha due anelli in 
 
 ![Le versioni del logo ufficiale](anteprima.png)
 
+Tutte le versioni sono anche in un unico PDF di 9 pagine A4, [`dantes-logo-ufficiale.pdf`](dantes-logo-ufficiale.pdf), con ogni versione in grande, i file da usare, i colori e le regole d'uso. È il file da mandare a chi deve usare il logo: la tipografia, un grafico, chi stampa le magliette. Anche lì colori piatti, nero e bianco sono vettoriali.
+
 ## Quale file usare
 
 | Per cosa | File | Sfondo |
@@ -73,4 +75,8 @@ python genera_ufficiale.py
 node render_ufficiale.cjs
 ```
 
-Il primo comando scrive gli SVG, il secondo i PNG, il JPG, i PDF e l'anteprima. La lettera al centro si cambia in `LETTERA`, all'inizio di `genera_ufficiale.py`. Il disegno è lo stesso del logo 07 in `logo/`: corona, anelli, scritte e S vengono da `genera_logo.py`.
+```bash
+node pdf_ufficiale.cjs
+```
+
+Il primo comando scrive gli SVG, il secondo i PNG, il JPG, i PDF delle singole versioni e l'anteprima, il terzo il PDF con tutte le versioni. La lettera al centro si cambia in `LETTERA`, all'inizio di `genera_ufficiale.py`. Il disegno è lo stesso del logo 07 in `logo/`: corona, anelli, scritte e S vengono da `genera_logo.py`.
