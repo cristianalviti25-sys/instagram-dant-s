@@ -1,10 +1,10 @@
 # Reel IA · Lezioni di bancone H24
 
-I reel animati di Dantès Cafè: Ugo, il gufo barista del turno di notte, insegna a Cornelio, il cornetto legionario, i segreti del bancone. Sono fatti con gli stessi strumenti dei video di MakeItMoney e tutto gira in locale, senza servizi a pagamento.
+I reel animati di Dantès Cafè: Ugo, il gufo barista del turno di notte, insegna a Cornelio, il cornetto legionario, i segreti del bancone. Sono fatti con gli stessi strumenti dei video di MakeItMoney. Le voci sono generate su ElevenLabs; tutto il resto gira in locale, senza servizi a pagamento.
 
 | File | Cosa contiene |
 |---|---|
-| [`lezione-01-latte.mp4`](lezione-01-latte.mp4) | **Il reel finito** della Lezione #1, «Come si monta il latte»: 1080 × 1920, 30 fps, 32 secondi, da caricare su Instagram |
+| [`lezione-01-latte.mp4`](lezione-01-latte.mp4) | **Il reel finito** della Lezione #1, «Come si monta il latte»: 1080 × 1920, 30 fps, 38 secondi, da caricare su Instagram |
 | [`lezione-01-copertina.jpg`](lezione-01-copertina.jpg) | La copertina del reel (1080 × 1920): Cornelio nella schiuma con la scritta del gancio |
 | [`lezione-01/DIDASCALIA.txt`](lezione-01/DIDASCALIA.txt) | La didascalia da incollare quando lo pubblichi |
 | [`lezione-01/COPIONE-ELEVENLABS.txt`](lezione-01/COPIONE-ELEVENLABS.txt) | Il copione per rifare le voci di Ugo e Cornelio su ElevenLabs: le 8 battute con il tono e la durata di ognuna |
@@ -15,6 +15,7 @@ Il copione completo è nell'Allegato 1 di [`ROADMAP.md`](../ROADMAP.md).
 
 ## Prima di pubblicare
 
+- Controlla che il piano ElevenLabs sia **a pagamento** (dallo Starter in su). Il piano gratuito non permette l'uso commerciale delle voci, e questo reel fa pubblicità al bar.
 - Attiva l'**etichetta IA** nelle impostazioni avanzate del reel: il video è fatto al computer e va dichiarato.
 - Come copertina carica `lezione-01-copertina.jpg` (da «Modifica copertina», prendendola dalla galleria del telefono): Cornelio nella schiuma e la scritta «Stai montando il latte sbagliato», senza sottotitoli.
 - Il reel ha già voce, musica ed effetti: non aggiungere un brano di Instagram, coprirebbe la voce.
@@ -26,8 +27,14 @@ Il copione completo è nell'Allegato 1 di [`ROADMAP.md`](../ROADMAP.md).
 - **HyperFrames 0.10.28**, la stessa versione di MakeItMoney: la composizione è una pagina HTML che diventa un MP4.
 - **Three.js**: il bancone, la macchina del caffè, Ugo e Cornelio sono costruiti nel codice, senza immagini scaricate.
 - **GSAP**: il titolo iniziale, le etichette dei tre passaggi e i sottotitoli che compaiono parola per parola.
-- **Piper**, sintesi vocale in locale, con la voce italiana «Riccardo» (`it_IT-riccardo-x_low`): è addestrata da zero solo su parlato italiano (audiolibri letti da un italiano), quindi ha il ritmo e l'intonazione dell'italiano e non l'accento di una voce straniera. Ogni frase è stata scelta tra dieci prese, come in sala di doppiaggio: intonazione giusta (le domande salgono sull'accento, come si dice a Roma), voce più pulita, durata adatta. Ugo parla con la voce così com'è; Cornelio è la stessa voce più alta e più veloce, con il timbro conservato (Rubber Band), così suona come un'altra persona e non come un effetto. Il modello lavora a 16 kHz: sopra gli 8 kHz si ricostruisce piano l'ottava mancante, poi c'è un trattamento leggero da doppiaggio (equalizzazione, de-esser, compressione, una stanza piccola). Il modello dà anche i tempi esatti di ogni suono, che muovono i sottotitoli e le bocche. Crediti della voce in `lezione-01/assets/vo/CREDITS.md`.
-- **Mappa dei tempi**: l'animazione 3D, gli stacchi e gli effetti sono costruiti sulla prima registrazione della voce (`lezione-01/assets/vo/timing-ref.json`). Quando la voce cambia, `tools/inject_data.py` ricalcola la mappa tra i tempi nuovi e quelli di allora: una curva morbida che passa per le parole a cui reagisce l'animazione, senza mai farla andare più lenta del 72% o più veloce del 145%, e con i cambi di velocità più netti sugli stacchi, dove non si vedono. Così tutto resta a tempo senza ritoccare l'animazione.
+- **ElevenLabs** (modello Eleven v4) per le voci: Ugo è «Chris Basetta», Cornelio è «Antonio Farina». Ogni battuta è un file. `tools/voice_files.py`:
+  - taglia i silenzi all'inizio e alla fine di ogni file e porta le battute allo stesso volume;
+  - aggiunge un trattamento leggero da doppiaggio: equalizzazione, de-esser, compressione, una stanza piccola;
+  - sulla prima battuta di Cornelio mette l'effetto «soffocato nella schiuma»;
+  - mette le battute una dopo l'altra con le pause di prima.
+
+  I tempi di ogni parola, che muovono i sottotitoli, li trova in locale il riconoscimento vocale Parakeet (`tools/align_words.py`). Le bocche seguono il volume della voce. Le voci di prima, fatte in locale con Piper, si possono ancora rifare con `tools/voice_it.py`. Crediti delle voci in `lezione-01/assets/vo/CREDITS.md`.
+- **Mappa dei tempi**: l'animazione 3D, gli stacchi e gli effetti sono costruiti sulla prima registrazione della voce (`lezione-01/assets/vo/timing-ref.json`). Quando la voce cambia, `tools/inject_data.py` ricalcola la mappa tra i tempi nuovi e quelli di allora: una curva morbida che passa per le parole a cui reagisce l'animazione, senza mai farla andare più lenta del 72% o più veloce del 145%, e con i cambi di velocità più netti sugli stacchi, dove non si vedono. Così tutto resta a tempo senza ritoccare l'animazione. Se la voce nuova è più lunga, si allunga anche il video. È il caso delle voci ElevenLabs: 38,3 secondi invece di 32,2. La durata è `end` in `lezione-01/assets/vo/timing.json`, e `inject_data.py` la scrive nella composizione e nella musica.
 - **Musica ed effetti**: la musica jazz da bar notturno e quasi tutti gli effetti sono sintetizzati dagli script in `tools/`, quindi non hanno diritti da pagare. I pochi effetti presi da Pixabay sono elencati in `lezione-01/assets/sfx/CREDITS.md`.
 - **Font**: Chewy (lo stesso del logo del sito), Outfit, Tilt Neon e Noto Color Emoji, tutti con licenza SIL Open Font License (`lezione-01/assets/fonts/LICENZA.txt`).
 
@@ -39,24 +46,41 @@ Servono Node.js 22 o più recente, Python 3 con ffmpeg e, per i controlli delle 
 cd reel
 ```
 
-**1. La voce**, solo se cambiano le battute o la voce. Le battute sono in `lezione-01/assets/vo/lines.json`: `text` è il sottotitolo, `say` quello che si dice quando è diverso (una `|` lo divide in pezzi detti uno alla volta, con una pausa in mezzo), `fix` corregge la pronuncia (per esempio l'accento di «È»: `"e "` diventa `"ˈɛ "`), `seed` sceglie la presa di ogni frase (lo stesso numero dà sempre la stessa presa: se una frase non convince, si prova un altro numero), `at` è il secondo in cui parte la battuta. La voce di Riccardo la scarica lo script la prima volta in `~/.cache/hyperframes/tts/piper/`, dalla release «tts-models» del progetto sherpa-onnx su GitHub, che raccoglie le voci di Piper. Chi preferisce Kokoro può rimettere `"engine": "kokoro"` e `"voice": "im_nicola"` nel `CAST` di `tools/voice_it.py` (servono anche `kokoro-onnx` e i suoi modelli in `~/.cache/hyperframes/tts/`).
+**1. La voce**, solo se cambiano le battute o la voce.
+
+Le battute sono in `lezione-01/assets/vo/lines.json`:
+- `text` è il sottotitolo;
+- `fx` è l'effetto: `muffled` per la voce soffocata nella schiuma;
+- `gap` è la pausa dopo la battuta, in secondi.
+
+I file di ElevenLabs vanno in `lezione-01/assets/vo/elevenlabs/`, uno per battuta, con il nome `L01-cornelio.mp3`, `L02-ugo.mp3` e così via. Il copione per rifarli è `lezione-01/COPIONE-ELEVENLABS.txt`.
+
+Prima si trovano i tempi delle parole con Parakeet. È il modello `sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8` della release «asr-models» di sherpa-onnx su GitHub, da scaricare e scompattare una volta: il suo percorso prende il posto di `<cartella-del-modello>`.
 
 ```bash
-pip install piper-tts onnx onnxruntime soundfile numpy scipy
+pip install sherpa-onnx soundfile numpy scipy
 ```
 
 ```bash
-python3 tools/voice_it.py lezione-01
+cd lezione-01/assets/vo/elevenlabs && python3 ../../../../tools/align_words.py <cartella-del-modello> words.json L0*.mp3 && cd ../../../..
+```
+
+Lo script scrive anche cosa ha sentito: se le parole di una battuta non sono tante quante quelle del sottotitolo, `voice_files.py` si ferma e lo dice. Poi si monta la voce e si rimettono a tempo animazione e sottotitoli:
+
+```bash
+python3 tools/voice_files.py lezione-01
 ```
 
 ```bash
 python3 tools/inject_data.py lezione-01 30
 ```
 
-**2. La musica**, solo se cambia la durata (qui 32,2 secondi). Si abbassa da sola sotto la voce.
+Con Piper, in locale, al posto di `voice_files.py` si usa `python3 tools/voice_it.py lezione-01`, che legge anche i campi `say`, `fix` e `seed` di `lines.json` (`pip install piper-tts onnx onnxruntime`). La voce «Riccardo» la scarica lo script la prima volta in `~/.cache/hyperframes/tts/piper/`.
+
+**2. La musica**, solo se cambia la durata (qui 38,3 secondi: è `end` in `lezione-01/assets/vo/timing.json`). Si abbassa da sola sotto la voce.
 
 ```bash
-python3 tools/make_cafe_bed.py 32.2 lezione-01/assets/music/base-cafe.wav 96 3 --duck lezione-01/assets/vo/narration.wav
+python3 tools/make_cafe_bed.py 38.3 lezione-01/assets/music/base-cafe.wav 96 3 --duck lezione-01/assets/vo/narration.wav
 ```
 
 **3. Gli effetti sintetizzati**:

@@ -5,614 +5,614 @@
 "who": "cornelio",
 "text": "Ugooo…",
 "start": 0.33,
-"end": 0.737
+"end": 1.15
 },
 {
 "id": "w1",
 "line": "L01",
 "who": "cornelio",
 "text": "aiuto!",
-"start": 1.03,
-"end": 1.548
+"start": 1.15,
+"end": 1.83
 },
 {
 "id": "w2",
 "line": "L02",
 "who": "ugo",
 "text": "Fermo!",
-"start": 1.978,
-"end": 2.385
+"start": 2.26,
+"end": 2.76
 },
 {
 "id": "w3",
 "line": "L02",
 "who": "ugo",
 "text": "Il",
-"start": 2.676,
-"end": 2.788
+"start": 3.15,
+"end": 3.31
 },
 {
 "id": "w4",
 "line": "L02",
 "who": "ugo",
 "text": "latte",
-"start": 2.82,
-"end": 3.092
+"start": 3.31,
+"end": 3.79
 },
 {
 "id": "w5",
 "line": "L02",
 "who": "ugo",
 "text": "si",
-"start": 3.14,
-"end": 3.236
+"start": 3.79,
+"end": 4.03
 },
 {
 "id": "w6",
 "line": "L02",
 "who": "ugo",
 "text": "monta,",
-"start": 3.268,
-"end": 3.556
+"start": 4.03,
+"end": 4.41
 },
 {
 "id": "w7",
 "line": "L02",
 "who": "ugo",
 "text": "non",
-"start": 3.62,
-"end": 3.716
+"start": 4.59,
+"end": 4.83
 },
 {
 "id": "w8",
 "line": "L02",
 "who": "ugo",
 "text": "si",
-"start": 3.748,
-"end": 3.812
+"start": 4.83,
+"end": 5.07
 },
 {
 "id": "w9",
 "line": "L02",
 "who": "ugo",
 "text": "fa",
-"start": 3.86,
-"end": 3.988
+"start": 5.07,
+"end": 5.23
 },
 {
 "id": "w10",
 "line": "L02",
 "who": "ugo",
 "text": "esplodere.",
-"start": 4.036,
-"end": 4.552
+"start": 5.23,
+"end": 5.87
 },
 {
 "id": "w11",
 "line": "L03",
 "who": "ugo",
 "text": "Uno:",
-"start": 5.021,
-"end": 5.229
+"start": 6.34,
+"end": 6.69
 },
 {
 "id": "w12",
 "line": "L03",
 "who": "ugo",
 "text": "latte",
-"start": 5.357,
-"end": 5.645
+"start": 7.14,
+"end": 7.58
 },
 {
 "id": "w13",
 "line": "L03",
 "who": "ugo",
 "text": "e",
-"start": 5.709,
-"end": 5.741
+"start": 7.58,
+"end": 7.74
 },
 {
 "id": "w14",
 "line": "L03",
 "who": "ugo",
 "text": "lattiera",
-"start": 5.773,
-"end": 6.157
+"start": 7.74,
+"end": 8.3
 },
 {
 "id": "w15",
 "line": "L03",
 "who": "ugo",
 "text": "freddi,",
-"start": 6.189,
-"end": 6.477
+"start": 8.3,
+"end": 8.65
 },
 {
 "id": "w16",
 "line": "L03",
 "who": "ugo",
 "text": "fino",
-"start": 6.557,
-"end": 6.765
+"start": 8.97,
+"end": 9.18
 },
 {
 "id": "w17",
 "line": "L03",
 "who": "ugo",
 "text": "all'attacco",
-"start": 6.797,
-"end": 7.357
+"start": 9.18,
+"end": 9.74
 },
 {
 "id": "w18",
 "line": "L03",
 "who": "ugo",
 "text": "del",
-"start": 7.389,
-"end": 7.549
+"start": 9.74,
+"end": 9.9
 },
 {
 "id": "w19",
 "line": "L03",
 "who": "ugo",
 "text": "beccuccio.",
-"start": 7.581,
-"end": 8.045
+"start": 9.9,
+"end": 10.54
 },
 {
 "id": "w20",
 "line": "L03",
 "who": "ugo",
 "text": "Prima,",
-"start": 8.356,
-"end": 8.612
+"start": 10.98,
+"end": 11.32
 },
 {
 "id": "w21",
 "line": "L03",
 "who": "ugo",
 "text": "un",
-"start": 8.676,
-"end": 8.772
+"start": 11.59,
+"end": 11.66
 },
 {
 "id": "w22",
 "line": "L03",
 "who": "ugo",
 "text": "soffio",
-"start": 8.82,
-"end": 9.204
+"start": 11.66,
+"end": 12.14
 },
 {
 "id": "w23",
 "line": "L03",
 "who": "ugo",
 "text": "di",
-"start": 9.236,
-"end": 9.332
+"start": 12.14,
+"end": 12.22
 },
 {
 "id": "w24",
 "line": "L03",
 "who": "ugo",
 "text": "vapore",
-"start": 9.38,
-"end": 9.684
+"start": 12.22,
+"end": 12.62
 },
 {
 "id": "w25",
 "line": "L03",
 "who": "ugo",
 "text": "a",
-"start": 9.732,
-"end": 9.812
+"start": 12.62,
+"end": 12.86
 },
 {
 "id": "w26",
 "line": "L03",
 "who": "ugo",
 "text": "vuoto.",
-"start": 9.844,
-"end": 10.128
+"start": 12.86,
+"end": 13.19
 },
 {
 "id": "w27",
 "line": "L04",
 "who": "ugo",
 "text": "Due:",
-"start": 10.558,
-"end": 11.022
+"start": 13.61,
+"end": 13.99
 },
 {
 "id": "w28",
 "line": "L04",
 "who": "ugo",
 "text": "lancia",
-"start": 11.322,
-"end": 11.626
+"start": 14.35,
+"end": 14.85
 },
 {
 "id": "w29",
 "line": "L04",
 "who": "ugo",
 "text": "appena",
-"start": 11.658,
-"end": 11.914
+"start": 14.85,
+"end": 15.25
 },
 {
 "id": "w30",
 "line": "L04",
 "who": "ugo",
 "text": "sotto",
-"start": 11.946,
-"end": 12.17
+"start": 15.25,
+"end": 15.57
 },
 {
 "id": "w31",
 "line": "L04",
 "who": "ugo",
 "text": "la",
-"start": 12.202,
-"end": 12.282
+"start": 15.57,
+"end": 15.73
 },
 {
 "id": "w32",
 "line": "L04",
 "who": "ugo",
 "text": "superficie.",
-"start": 12.33,
-"end": 12.882
+"start": 15.73,
+"end": 16.35
 },
 {
 "id": "w33",
 "line": "L04",
 "who": "ugo",
 "text": "Senti",
-"start": 13.194,
-"end": 13.546
+"start": 16.78,
+"end": 17.09
 },
 {
 "id": "w34",
 "line": "L04",
 "who": "ugo",
 "text": "il",
-"start": 13.594,
-"end": 13.706
+"start": 17.09,
+"end": 17.25
 },
 {
 "id": "w35",
 "line": "L04",
 "who": "ugo",
 "text": "sibilo?",
-"start": 13.786,
-"end": 14.161
+"start": 17.25,
+"end": 17.65
 },
 {
 "id": "w36",
 "line": "L04",
 "who": "ugo",
 "text": "È",
-"start": 14.492,
-"end": 14.652
+"start": 18.07,
+"end": 18.13
 },
 {
 "id": "w37",
 "line": "L04",
 "who": "ugo",
 "text": "l'aria.",
-"start": 14.748,
-"end": 15.192
+"start": 18.13,
+"end": 18.68
 },
 {
 "id": "w38",
 "line": "L04",
 "who": "ugo",
 "text": "Pochi",
-"start": 15.503,
-"end": 15.807
+"start": 19.09,
+"end": 19.41
 },
 {
 "id": "w39",
 "line": "L04",
 "who": "ugo",
 "text": "secondi.",
-"start": 15.855,
-"end": 16.239
+"start": 19.41,
+"end": 19.86
 },
 {
 "id": "w40",
 "line": "L05",
 "who": "ugo",
 "text": "Tre:",
-"start": 16.669,
-"end": 16.845
+"start": 20.29,
+"end": 20.52
 },
 {
 "id": "w41",
 "line": "L05",
 "who": "ugo",
 "text": "fallo",
-"start": 17.145,
-"end": 17.401
+"start": 20.9,
+"end": 21.35
 },
 {
 "id": "w42",
 "line": "L05",
 "who": "ugo",
 "text": "girare.",
-"start": 17.433,
-"end": 17.814
+"start": 21.35,
+"end": 21.79
 },
 {
 "id": "w43",
 "line": "L05",
 "who": "ugo",
 "text": "Quando",
-"start": 18.125,
-"end": 18.413
+"start": 22.15,
+"end": 22.31
 },
 {
 "id": "w44",
 "line": "L05",
 "who": "ugo",
 "text": "la",
-"start": 18.461,
-"end": 18.541
+"start": 22.31,
+"end": 22.47
 },
 {
 "id": "w45",
 "line": "L05",
 "who": "ugo",
 "text": "lattiera",
-"start": 18.589,
-"end": 19.053
+"start": 22.47,
+"end": 23.01
 },
 {
 "id": "w46",
 "line": "L05",
 "who": "ugo",
 "text": "scotta,",
-"start": 19.101,
-"end": 19.405
+"start": 23.06,
+"end": 23.75
 },
 {
 "id": "w47",
 "line": "L05",
 "who": "ugo",
 "text": "basta.",
-"start": 19.469,
-"end": 19.821
+"start": 23.75,
+"end": 24.21
 },
 {
 "id": "w48",
 "line": "L05",
 "who": "ugo",
 "text": "Un",
-"start": 20.134,
-"end": 20.278
+"start": 24.52,
+"end": 24.63
 },
 {
 "id": "w49",
 "line": "L05",
 "who": "ugo",
 "text": "colpetto",
-"start": 20.326,
-"end": 20.71
+"start": 24.63,
+"end": 25.19
 },
 {
 "id": "w50",
 "line": "L05",
 "who": "ugo",
 "text": "sul",
-"start": 20.742,
-"end": 20.902
+"start": 25.19,
+"end": 25.43
 },
 {
 "id": "w51",
 "line": "L05",
 "who": "ugo",
 "text": "bancone,",
-"start": 20.934,
-"end": 21.462
+"start": 25.43,
+"end": 25.89
 },
 {
 "id": "w52",
 "line": "L05",
 "who": "ugo",
 "text": "e",
-"start": 21.722,
-"end": 21.754
+"start": 26.12,
+"end": 26.31
 },
 {
 "id": "w53",
 "line": "L05",
 "who": "ugo",
 "text": "via",
-"start": 21.818,
-"end": 22.026
+"start": 26.31,
+"end": 26.63
 },
 {
 "id": "w54",
 "line": "L05",
 "who": "ugo",
 "text": "le",
-"start": 22.058,
-"end": 22.138
+"start": 26.63,
+"end": 26.79
 },
 {
 "id": "w55",
 "line": "L05",
 "who": "ugo",
 "text": "bolle.",
-"start": 22.17,
-"end": 22.432
+"start": 26.79,
+"end": 27.1
 },
 {
 "id": "w56",
 "line": "L06",
 "who": "cornelio",
 "text": "L'ho",
-"start": 22.962,
-"end": 23.074
+"start": 27.63,
+"end": 27.98
 },
 {
 "id": "w57",
 "line": "L06",
 "who": "cornelio",
 "text": "fatto",
-"start": 23.138,
-"end": 23.41
+"start": 27.98,
+"end": 28.3
 },
 {
 "id": "w58",
 "line": "L06",
 "who": "cornelio",
 "text": "uguale!",
-"start": 23.442,
-"end": 23.801
+"start": 28.3,
+"end": 28.88
 },
 {
 "id": "w59",
 "line": "L07",
 "who": "ugo",
 "text": "…è",
-"start": 24.331,
-"end": 24.459
+"start": 29.41,
+"end": 29.45
 },
 {
 "id": "w60",
 "line": "L07",
 "who": "ugo",
 "text": "un",
-"start": 24.523,
-"end": 24.619
+"start": 29.45,
+"end": 29.69
 },
 {
 "id": "w61",
 "line": "L07",
 "who": "ugo",
 "text": "cornetto,",
-"start": 24.667,
-"end": 25.106
+"start": 29.69,
+"end": 30.49
 },
 {
 "id": "w62",
 "line": "L07",
 "who": "ugo",
 "text": "Cornelio.",
-"start": 25.377,
-"end": 25.971
+"start": 30.92,
+"end": 31.63
 },
 {
 "id": "w63",
 "line": "L08",
 "who": "ugo",
 "text": "Non",
-"start": 26.601,
-"end": 26.809
+"start": 32.26,
+"end": 32.31
 },
 {
 "id": "w64",
 "line": "L08",
 "who": "ugo",
 "text": "ti",
-"start": 26.889,
-"end": 26.969
+"start": 32.31,
+"end": 32.55
 },
 {
 "id": "w65",
 "line": "L08",
 "who": "ugo",
 "text": "riesce?",
-"start": 27.001,
-"end": 27.437
+"start": 32.55,
+"end": 33.09
 },
 {
 "id": "w66",
 "line": "L08",
 "who": "ugo",
 "text": "Il",
-"start": 27.769,
-"end": 27.865
+"start": 33.34,
+"end": 33.43
 },
 {
 "id": "w67",
 "line": "L08",
 "who": "ugo",
 "text": "cappuccino",
-"start": 27.897,
-"end": 28.409
+"start": 33.43,
+"end": 34.14
 },
 {
 "id": "w68",
 "line": "L08",
 "who": "ugo",
 "text": "te",
-"start": 28.457,
-"end": 28.521
+"start": 34.2,
+"end": 34.31
 },
 {
 "id": "w69",
 "line": "L08",
 "who": "ugo",
 "text": "lo",
-"start": 28.553,
-"end": 28.617
+"start": 34.31,
+"end": 34.47
 },
 {
 "id": "w70",
 "line": "L08",
 "who": "ugo",
 "text": "facciamo",
-"start": 28.649,
-"end": 29.001
+"start": 34.47,
+"end": 34.95
 },
 {
 "id": "w71",
 "line": "L08",
 "who": "ugo",
 "text": "noi.",
-"start": 29.049,
-"end": 29.268
+"start": 34.95,
+"end": 35.06
 },
 {
 "id": "w72",
 "line": "L08",
 "who": "ugo",
 "text": "Anche",
-"start": 29.58,
-"end": 29.852
+"start": 35.38,
+"end": 35.67
 },
 {
 "id": "w73",
 "line": "L08",
 "who": "ugo",
 "text": "alle",
-"start": 29.9,
-"end": 30.076
+"start": 35.67,
+"end": 35.91
 },
 {
 "id": "w74",
 "line": "L08",
 "who": "ugo",
 "text": "tre",
-"start": 30.108,
-"end": 30.252
+"start": 35.91,
+"end": 36.15
 },
 {
 "id": "w75",
 "line": "L08",
 "who": "ugo",
 "text": "di",
-"start": 30.284,
-"end": 30.348
+"start": 36.15,
+"end": 36.39
 },
 {
 "id": "w76",
 "line": "L08",
 "who": "ugo",
 "text": "notte.",
-"start": 30.38,
-"end": 30.604
+"start": 36.39,
+"end": 36.66
 }
 ]

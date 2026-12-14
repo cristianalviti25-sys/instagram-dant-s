@@ -4,7 +4,7 @@
 Usage: python3 inject_data.py <project_dir> [fps]
 
 The 3D animation, the cuts and the sound effects were authored against the first voice take,
-kept in assets/vo/timing-ref.json. DATA.warp maps real time onto that reference time, so a new take
+kept in assets/vo/timing-ref.json, for a video of REF_END seconds. DATA.warp maps real time onto that reference time, so a new take
 keeps everything in sync without touching the animation. The map is a smooth curve fitted through
 anchor words (the first and last word of each line, the words the animation reacts to) whose speed
 stays between MIN_SPEED and MAX_SPEED: where a take is much slower or faster than the reference,
@@ -13,6 +13,8 @@ the difference is spread over the neighbourhood instead of making the animation 
   - the 2D timeline places its fixed moments with toReal(...)
   - every <audio data-ref-start="..."> gets data-start = toReal(data-ref-start)
 Captions read DATA.words, in real time.
+A take can be longer than the reference: timing.json "end" is then the length of the video, the warp
+maps it onto REF_END, and the root and the music bed get that length (DATA.end for the 2D timeline).
 Mouth envelopes: per character, one value 0-99 per frame, from the processed line files.
 """
 import json
@@ -24,7 +26,7 @@ import numpy as np
 import soundfile as sf
 from scipy.optimize import lsq_linear
 
-END = 32.2  # length of the composition
+REF_END = 32.2  # length of the composition the animation was authored for, in reference time
 # the words the 3D animation reacts to (wordAt in index.html: a word whose text contains the key)
 EVENTS = ["fermo", "esplodere", "uno:", "freddi", "attacco", "soffio", "lancia", "senti", "pochi", "tre:",
           "quando", "scotta", "basta", "colpetto", "bolle", "l'ho", "cornetto,", "riesce", "noi."]
@@ -40,6 +42,7 @@ timing = json.loads((vo / "timing.json").read_text())
 words = json.loads((proj / "transcript.json").read_text())
 ref = json.loads((vo / "timing-ref.json").read_text())
 total = timing["total"]
+END = float(timing.get("end", REF_END))  # length of the video, in real time: the warp maps it onto REF_END
 
 # ---- the warp: real time of every reference grid point, fitted through the anchors ----
 pts = []  # (real time, reference time, weight, label)
@@ -54,8 +57,8 @@ for L in timing["lines"]:
             pts.append((a["start"], b["start"], 3.0, a["text"]))
         elif low in ANCHORS:
             pts.append((a["start"], b["start"], 1.5, a["text"]))
-grid = np.arange(0, END + STEP / 2, STEP)
-grid[-1] = END
+grid = np.arange(0, REF_END + STEP / 2, STEP)
+grid[-1] = REF_END
 n = len(grid) - 1
 # unknowns: d[i], the real time spent on reference step i; real(grid[k]) = d[0] + ... + d[k-1]
 rows, rhs = [], []
@@ -104,7 +107,7 @@ for L in timing["lines"]:
         i1 = int(min(len(a), t * sr + hop * 0.75))
         if i1 > i0:
             mouth[L["who"]][f] = max(mouth[L["who"]][f], np.sqrt(np.mean(a[i0:i1] ** 2)))
-nf = int(np.ceil(END * FPS)) + 1
+nf = int(np.ceil(REF_END * FPS)) + 1
 at_real = to_real(np.arange(nf) / FPS) * FPS
 for k, v in mouth.items():
     ref90 = np.percentile(v[v > 1e-4], 90) if np.any(v > 1e-4) else 1
@@ -115,6 +118,7 @@ for k, v in mouth.items():
 data = {
     "fps": FPS,
     "total": total,
+    "end": END,
     "lines": timing["lines"],
     "words": [{k: w[k] for k in ("line", "who", "text", "start", "end")} for w in words],
     "ref": {"lines": ref["lines"], "words": ref["words"]},
@@ -138,7 +142,10 @@ def place(m):
 
 
 html, ns = re.subn(r"<audio\b[^>]*\bdata-ref-start=\"[0-9.]+\"[^>]*>", place, html)
+for el in ("root", "bgm"):  # the video and the music bed last END
+    html, k = re.subn(rf'(id="{el}"[^>]*?data-duration=")[0-9.]+(")', lambda m: f"{m.group(1)}{END:g}{m.group(2)}", html)
+    assert k == 1, el
 html, nv = re.subn(r'(<audio id="vo"[^>]*data-duration=")[0-9.]+(")', lambda m: f"{m.group(1)}{min(total, END):.3f}{m.group(2)}", html)
 assert nv == 1, nv
 (proj / "index.html").write_text(html)
-print(f"injected: {len(data['words'])} words, {nf} frames, total {total}s, {ns} sound effects placed")
+print(f"injected: {len(data['words'])} words, video {END}s (reference {REF_END}s), narration {total}s, {ns} sound effects placed")
