@@ -7,6 +7,7 @@ I reel animati di Dantès Cafè: Ugo, il gufo barista del turno di notte, insegn
 | [`lezione-01-latte.mp4`](lezione-01-latte.mp4) | **Il reel finito** della Lezione #1, «Come si monta il latte»: 1080 × 1920, 30 fps, 32 secondi, da caricare su Instagram |
 | [`lezione-01-copertina.jpg`](lezione-01-copertina.jpg) | La copertina del reel (1080 × 1920): Cornelio nella schiuma con la scritta del gancio |
 | [`lezione-01/DIDASCALIA.txt`](lezione-01/DIDASCALIA.txt) | La didascalia da incollare quando lo pubblichi |
+| [`lezione-01/COPIONE-ELEVENLABS.txt`](lezione-01/COPIONE-ELEVENLABS.txt) | Il copione per rifare le voci di Ugo e Cornelio su ElevenLabs: le 8 battute con il tono e la durata di ognuna |
 | [`lezione-01/`](lezione-01/) | Il progetto del reel: la composizione `index.html` (scena 3D, sottotitoli, logo finale), la voce, la musica, gli effetti, i font e il logo |
 | [`tools/`](tools/) | Gli script che fanno la voce, la musica e gli effetti, e quelli che controllano le inquadrature |
 

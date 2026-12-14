@@ -1,0 +1,163 @@
+COPIONE PER ELEVENLABS
+Lezione #1 «Come si monta il latte» · le voci di Ugo e Cornelio
+
+Servono 8 file audio, uno per battuta: 6 di Ugo e 2 di Cornelio.
+Quando li hai, mandameli e li metto al posto delle voci di adesso.
+
+
+========================================================
+COME FARLE
+========================================================
+
+1. Su ElevenLabs apri «Text to Speech».
+
+2. Come modello scegli Eleven v4 (o Eleven v3). Sono i modelli che
+   capiscono le indicazioni tra parentesi quadre, come [warmly]: la voce
+   non le legge, le usa per capire come recitare.
+   Con un altro modello (per esempio Multilingual v2) usa la riga
+   «Senza indicazioni», altrimenti la voce legge anche le parentesi.
+
+3. Se trovi l'impostazione «Stability», mettila su Natural.
+   Se la voce viene piatta, prova Creative.
+
+4. Scegli la voce del personaggio (vedi «Le voci» qui sotto) e usa
+   sempre la stessa per tutte le sue battute.
+
+5. Incolla una battuta alla volta: ogni battuta deve essere un file.
+
+6. Fai 2 o 3 prese per battuta e tieni la migliore: ogni presa recita
+   un po' diversa.
+
+7. Scarica i file in MP3, o in WAV se il tuo piano lo permette.
+   Se riesci, chiamali con il codice della battuta:
+   L01-cornelio.mp3, L02-ugo.mp3, L03-ugo.mp3 e così via.
+   Se è scomodo, mandameli come sono: li riconosco io dalle parole.
+
+Da rispettare:
+- Non cambiare le parole: sono anche i sottotitoli del video.
+- Solo la voce, senza musica né effetti. L'effetto «soffocato nella
+  schiuma» della prima battuta di Cornelio lo aggiungo io.
+- Le durate sono quelle delle voci di adesso. Va bene anche un po' più
+  lunga o più corta, fino a circa un quinto: l'animazione la rimetto a
+  tempo io. Se una presa viene molto più lenta, rifalla.
+
+
+========================================================
+LE VOCI
+========================================================
+
+UGO · il gufo barista del turno di notte. Insegna: è calmo, sicuro,
+con un'ironia gentile. Voce maschile matura (40-60 anni), calda,
+medio-bassa ma non cupa.
+
+CORNELIO · il cornetto con l'elmo da legionario, l'apprendista
+pasticcione. Entusiasta, si agita subito. Voce maschile giovane,
+squillante, più alta e più veloce di quella di Ugo.
+
+Le due voci devono essere molto diverse: si devono riconoscere anche
+senza guardare il video.
+
+Dove trovarle:
+
+A) Voice Library, la strada più semplice. Filtra per lingua Italian e
+   ascolta le anteprime. Prendi voci italiane madrelingua, non voci
+   inglesi che parlano italiano.
+
+B) Voice Design, se nella Voice Library non trovi quella giusta.
+   Incolla la descrizione (è in inglese perché la capisce meglio) e il
+   testo di prova. Ti propone alcune voci: salva quella che ti piace.
+   Il testo di prova serve solo a sentire la voce, non va nel reel.
+
+   Descrizione per UGO:
+   Italian man in his fifties, a wise night-shift barista from Rome. Warm, mellow, mid-low voice, calm and unhurried, with a dry, kind sense of humor. Native Italian speaker with a light Roman accent. Clear diction, close microphone, studio quality.
+
+   Testo di prova per UGO:
+   Uno: latte e lattiera freddi, fino all'attacco del beccuccio. Prima, un soffio di vapore a vuoto. Due: lancia appena sotto la superficie. Senti il sibilo? È l'aria.
+
+   Descrizione per CORNELIO:
+   Young Italian man in his early twenties, an eager and clumsy cartoon apprentice. Bright, slightly high voice, quick and enthusiastic, easily flustered. Native Italian speaker with a light Roman accent. Clear diction, close microphone, studio quality.
+
+   Testo di prova per CORNELIO:
+   Ugo! Aiuto! Sono finito nella schiuma! Aspetta, aspetta… ce l'ho fatta! Guarda: l'ho fatto uguale al tuo, identico! Lo vedi anche tu, vero?
+
+
+========================================================
+LE BATTUTE, IN ORDINE
+========================================================
+
+L01 · CORNELIO · circa 1,3 secondi
+Scena: Cornelio è sommerso dalla schiuma che trabocca dalla lattiera.
+Come: chiede aiuto in preda al panico, un grido breve.
+Se «Ugooo» esce strano, scrivi «Ugo! Aiuto!».
+Testo da incollare:
+[panicked] [shouting] Ugooo! Aiuto!
+Senza indicazioni:
+Ugooo! Aiuto!
+
+L02 · UGO · circa 2,6 secondi
+Scena: Ugo atterra sul bancone accanto alla lattiera.
+Come: «Fermo!» deciso, il resto bonario, quasi divertito.
+Testo da incollare:
+[firmly] Fermo! [warmly] Il latte si monta, non si fa esplodere.
+Senza indicazioni:
+Fermo! Il latte si monta, non si fa esplodere.
+
+L03 · UGO · circa 5,1 secondi
+Scena: versa il latte freddo nella lattiera e fa un soffio di vapore a vuoto.
+Come: calmo e chiaro, da maestro. Una piccola pausa dopo «Uno».
+Testo da incollare:
+[calmly] Uno: latte e lattiera freddi, fino all'attacco del beccuccio. Prima, un soffio di vapore a vuoto.
+Senza indicazioni:
+Uno: latte e lattiera freddi, fino all'attacco del beccuccio. Prima, un soffio di vapore a vuoto.
+
+L04 · UGO · circa 5,7 secondi
+Scena: la lancia appena sotto la superficie, si sente «ssss»; Cornelio ascolta incantato.
+Come: complice, invita ad ascoltare. La domanda sale alla fine.
+Testo da incollare:
+Due: lancia appena sotto la superficie. [softly] Senti il sibilo? È l'aria. Pochi secondi.
+Senza indicazioni:
+Due: lancia appena sotto la superficie. Senti il sibilo? È l'aria. Pochi secondi.
+
+L05 · UGO · circa 5,8 secondi
+Scena: il latte gira a vortice; Ugo tocca la lattiera e ritira l'ala, poi dà un colpetto sul bancone.
+Come: pratico, con uno scatto su «basta», poi soddisfatto.
+Testo da incollare:
+Tre: fallo girare. Quando la lattiera scotta, basta. [playfully] Un colpetto sul bancone, e via le bolle.
+Senza indicazioni:
+Tre: fallo girare. Quando la lattiera scotta, basta. Un colpetto sul bancone, e via le bolle.
+
+L06 · CORNELIO · circa 0,9 secondi
+Scena: Cornelio prova a fare il cappuccino: nella sua tazza compare un cornetto.
+Come: fierissimo, convinto di avercela fatta.
+Testo da incollare:
+[excited] L'ho fatto uguale!
+Senza indicazioni:
+L'ho fatto uguale!
+
+L07 · UGO · circa 1,7 secondi
+Scena: Ugo guarda la tazza di Cornelio.
+Come: impassibile, una battuta secca. Una pausa breve prima del nome.
+Testo da incollare:
+[deadpan] È un cornetto, [short pause] Cornelio.
+Senza indicazioni:
+È un cornetto… Cornelio.
+
+L08 · UGO · circa 4 secondi
+Scena: alzano le tazze sotto le luci neon e si accende il logo.
+Come: caldo e accogliente, con il sorriso nella voce: parla a chi guarda.
+Testo da incollare:
+[warmly] Non ti riesce? Il cappuccino te lo facciamo noi. Anche alle tre di notte.
+Senza indicazioni:
+Non ti riesce? Il cappuccino te lo facciamo noi. Anche alle tre di notte.
+
+
+========================================================
+DA SAPERE
+========================================================
+
+- Il reel è per il bar, quindi è un uso commerciale. Con il piano
+  gratuito ElevenLabs permette solo usi non commerciali, citando
+  ElevenLabs. La licenza commerciale c'è nei piani a pagamento, a
+  partire dallo Starter: controlla il tuo piano prima di pubblicare.
+- Le battute sono poche, circa 550 caratteri in tutto: anche con tre
+  prese per battuta si consumano pochi crediti.
