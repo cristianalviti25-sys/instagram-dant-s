@@ -6,11 +6,14 @@ Materiale per il profilo Instagram di Dantès Cafè, i bar e cornetterie aperti 
 |---|---|
 | [`ROADMAP.md`](ROADMAP.md) | La roadmap operativa dalla A alla Z: da dove iniziare, cosa pubblicare, quando e come |
 | [`ROADMAP.txt`](ROADMAP.txt) | La versione corta, solo i passaggi pratici: foto, video, reel, storie, clienti e pubblicità |
-| [`immagine-profilo/dantes-cafe-profilo-1080.png`](immagine-profilo/dantes-cafe-profilo-1080.png) | L'immagine profilo da caricare su Instagram (1080 × 1080) |
+| [`logo-ufficiale/`](logo-ufficiale/) | Il logo ufficiale, il badge con la E nella corona: a colori per Instagram, in bianco e nero per la stampa e con lo sfondo trasparente per calendari, magliette e grafiche. Quale file usare e per cosa è scritto in [`logo-ufficiale/README.md`](logo-ufficiale/README.md) |
+| [`logo-ufficiale/instagram/dantes-profilo-instagram-1080.png`](logo-ufficiale/instagram/dantes-profilo-instagram-1080.png) | La foto profilo di Instagram con il logo ufficiale (1080 × 1080) |
+| [`logo-ufficiale/anteprima.png`](logo-ufficiale/anteprima.png) | Tutte le versioni del logo ufficiale affiancate |
+| [`immagine-profilo/dantes-cafe-profilo-1080.png`](immagine-profilo/dantes-cafe-profilo-1080.png) | La prima immagine profilo, con la sola scritta «Dantès Cafè» (1080 × 1080) |
 | [`immagine-profilo/dantes-cafe-profilo.svg`](immagine-profilo/dantes-cafe-profilo.svg) | La stessa immagine in vettoriale, con il testo già convertito in tracciati |
 | [`immagine-profilo/anteprima-cerchio.png`](immagine-profilo/anteprima-cerchio.png) | Come appare nel cerchio di Instagram, alle misure reali |
 | [`immagine-profilo/sorgente/`](immagine-profilo/sorgente/) | Lo script che genera l'immagine con il font del logo del sito (Chewy) |
-| [`logo/`](logo/) | Il logo con la corona capovolta e la S al centro, in otto stili: PNG 2048 × 2048, SVG e le istruzioni per rifarli ([`logo/README.md`](logo/README.md)) |
+| [`logo/`](logo/) | Le prove del logo con la corona capovolta e la S al centro, in otto stili (il 07 è diventato il logo ufficiale): PNG 2048 × 2048, SVG e le istruzioni per rifarli ([`logo/README.md`](logo/README.md)) |
 | [`logo/anteprima.png`](logo/anteprima.png) | Gli otto loghi affiancati |
 | [`reel/lezione-01-latte.mp4`](reel/lezione-01-latte.mp4) | Il primo reel IA, Lezione #1 «Come si monta il latte», con Ugo e Cornelio: pronto da pubblicare |
 | [`reel/lezione-01-copertina.jpg`](reel/lezione-01-copertina.jpg) | La copertina del reel |
