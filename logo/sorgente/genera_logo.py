@@ -20,9 +20,9 @@ from geometria import (Font, adatta, allarga, cerchio, d, ellisse, limiti, polig
 QUI = Percorso(__file__).resolve().parent
 USCITA = QUI.parent / "svg"
 LATO = 1024
-# Grandezza della S al centro: 1.0 era la prima versione, ora la S è più piccola.
+# Grandezza della S al centro: 1.0 era la prima versione, 0.45 la rende piccola, meno della metà.
 # Con la lettera si rimpicciolisce anche il suo tubo al neon, così resta uguale, solo più piccola.
-SCALA_S = 0.75
+SCALA_S = 0.45
 
 # Colori del sito (index.html, :root) e del reel
 NOTTE, NOTTE_2, NOTTE_3 = "#0B0810", "#120D18", "#1E1726"

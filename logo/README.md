@@ -51,6 +51,6 @@ node render_logo.cjs
 
 Il primo comando scrive gli SVG in `svg/`, il secondo i PNG in `png/` e le due anteprime. Per rifarne solo alcuni basta scrivere l'inizio del nome, per esempio `python genera_logo.py 02 05` e `node render_logo.cjs 02 05`.
 
-Le corone sono in `corone.py`, gli stili in `genera_logo.py`, gli strumenti di disegno (forme, contorni, testo su arco) in `geometria.py`. La grandezza della S si cambia in un punto solo, `SCALA_S` all'inizio di `genera_logo.py`: 1.0 era la prima versione, ora è 0.75, cioè un quarto più piccola, uguale in tutti gli otto loghi.
+Le corone sono in `corone.py`, gli stili in `genera_logo.py`, gli strumenti di disegno (forme, contorni, testo su arco) in `geometria.py`. La grandezza della S si cambia in un punto solo, `SCALA_S` all'inizio di `genera_logo.py`: 1.0 era la prima versione, ora è 0.45, cioè meno della metà, uguale in tutti gli otto loghi.
 
 I font Chewy, Outfit e Tilt Neon sono distribuiti con la licenza SIL Open Font License 1.1 (`sorgente/font/LICENZA.txt`).
