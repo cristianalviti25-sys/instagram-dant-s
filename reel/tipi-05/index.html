@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Tipi da bar #5 · Il gruppo dell'aperitivo · Dantès Cafè</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./assets/vendor/three.module.min.js",
+          "three/addons/": "./assets/vendor/addons/"
+        }
+      }
+    </script>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/kit/base.css" />
+    <style>
+      #count { position: absolute; left: 330px; top: 440px; width: 420px; padding: 12px 0 18px; border-radius: 40px; background: rgba(11, 8, 16, 0.82); border: 6px solid #ff4db8; box-shadow: 0 0 34px rgba(255, 77, 184, 0.6), inset 0 0 20px rgba(255, 77, 184, 0.3); text-align: center; opacity: 0; font-family: "Tilt Neon", sans-serif; font-size: 104px; line-height: 1; color: #ffe9f6; text-shadow: 0 0 16px rgba(255, 77, 184, 0.95), 0 0 40px rgba(255, 77, 184, 0.7); font-variant-numeric: tabular-nums; }
+      #count .emo { font-size: 84px; margin-right: 14px; }
+      #count.done { border-color: #45e6ff; box-shadow: 0 0 40px rgba(69, 230, 255, 0.8), inset 0 0 20px rgba(69, 230, 255, 0.35); }
+      #pGuida { font-size: 60px; padding: 16px 40px 20px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="25.7" data-width="1080" data-height="1920">
+      <canvas id="gl" width="1080" height="1920"></canvas>
+      <div id="vignette" class="full"></div>
+      <div id="shade" class="full"></div>
+      <div id="dim" class="full"></div>
+
+      <div id="hook">
+        <span class="r cy">12 PERSONE</span>
+        <span class="r">12 ORDINI</span>
+        <span class="r big">DIVERSI <span class="emo">😵</span></span>
+      </div>
+
+      <div id="tag"><span class="c">Tipi da bar #5</span> · L'aperitivo di gruppo</div>
+
+      <div id="pGuida" class="pill gd" style="left: 150px; top: 560px"><span class="emo">🚗</span> chi guida: <b>analcolico</b></div>
+      <div id="count"><span class="emo">🍹</span><span class="n">0/12</span></div>
+      <div id="logo"><img src="assets/logo/dantes-logo.svg" alt="Dantès Cafè" /></div>
+      <div id="h24">Aperti <b>H24</b> · Frattocchie</div>
+
+      <div id="caps"></div>
+
+      <audio id="vo" src="assets/vo/narration.wav" data-start="0" data-duration="24.560" data-track-index="10" data-volume="1"></audio>
+      <audio id="bgm" src="assets/music/base-cafe.wav" data-start="0" data-duration="25.7" data-track-index="9" data-volume="0.3"></audio>
+      <audio id="s01" src="assets/sfx/pop.mp3" data-at="spritz" data-off="0.08" data-start="0.560" data-length="0.72" data-duration="0.720" data-track-index="11" data-volume="0.22"></audio>
+      <audio id="s02" src="assets/sfx/pop.mp3" data-at="analcolico" data-off="0.08" data-start="2.150" data-length="0.72" data-duration="0.720" data-track-index="12" data-volume="0.22"></audio>
+      <audio id="s03" src="assets/sfx/pop.mp3" data-at="succo" data-off="0.08" data-start="3.320" data-length="0.72" data-duration="0.720" data-track-index="13" data-volume="0.22"></audio>
+      <audio id="s04" src="assets/sfx/pop.mp3" data-at="tonica" data-off="0.08" data-start="5.510" data-length="0.72" data-duration="0.720" data-track-index="14" data-volume="0.22"></audio>
+      <audio id="s05" src="assets/sfx/pop.mp3" data-at="chinotto" data-off="0.08" data-start="7.720" data-length="0.72" data-duration="0.720" data-track-index="15" data-volume="0.18"></audio>
+      <audio id="s06" src="assets/sfx/pop.mp3" data-at="prosecco" data-off="0.08" data-start="8.410" data-length="0.72" data-duration="0.720" data-track-index="16" data-volume="0.18"></audio>
+      <audio id="s07" src="assets/sfx/pop.mp3" data-at="frizzante" data-off="0.08" data-start="9.130" data-length="0.72" data-duration="0.720" data-track-index="17" data-volume="0.18"></audio>
+      <audio id="s08" src="assets/sfx/pop.mp3" data-at="naturale" data-off="0.08" data-start="9.930" data-length="0.72" data-duration="0.720" data-track-index="18" data-volume="0.18"></audio>
+      <audio id="s09" src="assets/sfx/pop.mp3" data-at="bitter" data-off="0.08" data-start="10.410" data-length="0.72" data-duration="0.720" data-track-index="11" data-volume="0.18"></audio>
+      <audio id="s10" src="assets/sfx/pop.mp3" data-at="birra" data-off="0.08" data-start="11.050" data-length="0.72" data-duration="0.720" data-track-index="12" data-volume="0.18"></audio>
+      <audio id="s11" src="assets/sfx/pop.mp3" data-at="T05-05:tè" data-off="0.08" data-start="11.450" data-length="0.72" data-duration="0.720" data-track-index="13" data-volume="0.18"></audio>
+      <audio id="s12" src="assets/sfx/pop.mp3" data-at="spremuta" data-off="0.08" data-start="12.250" data-length="0.72" data-duration="0.720" data-track-index="14" data-volume="0.18"></audio>
+      <audio id="s13" src="assets/sfx/whoosh-short.mp3" data-at="T05-02" data-off="-0.1" data-start="1.430" data-length="0.575" data-duration="0.575" data-track-index="15" data-volume="0.2"></audio>
+      <audio id="s14" src="assets/sfx/whoosh-short.mp3" data-at="T05-03" data-off="-0.1" data-start="3.040" data-length="0.575" data-duration="0.575" data-track-index="16" data-volume="0.2"></audio>
+      <audio id="s15" src="assets/sfx/whoosh-short.mp3" data-at="T05-04" data-off="-0.1" data-start="5.040" data-length="0.575" data-duration="0.575" data-track-index="17" data-volume="0.2"></audio>
+      <audio id="s16" src="assets/sfx/whoosh-short.mp3" data-at="T05-05" data-off="-0.1" data-start="7.470" data-length="0.575" data-duration="0.575" data-track-index="18" data-volume="0.2"></audio>
+      <audio id="s17" src="assets/sfx/vortice.wav" data-at="T05-05" data-off="0.3" data-start="7.870" data-length="1.7" data-duration="1.700" data-track-index="11" data-volume="0.16"></audio>
+      <audio id="s18" src="assets/sfx/ping.mp3" data-at="fatto" data-start="13.150" data-length="1.32" data-duration="1.320" data-track-index="12" data-volume="0.25"></audio>
+      <audio id="s19" src="assets/sfx/sparkle.mp3" data-at="bicchieri" data-start="15.620" data-length="1.802" data-duration="1.802" data-track-index="13" data-volume="0.2"></audio>
+      <audio id="s20" src="assets/sfx/boing.wav" data-at="anzi" data-off="-0.05" data-start="16.570" data-length="0.6" data-duration="0.600" data-track-index="14" data-volume="0.22"></audio>
+      <audio id="s21" src="assets/sfx/fischio-giu.wav" data-at="T05-07:spritz" data-off="0.2" data-start="18.730" data-length="0.8" data-duration="0.800" data-track-index="15" data-volume="0.2"></audio>
+      <audio id="s22" src="assets/sfx/spazzata.wav" data-at="undici" data-off="-0.1" data-start="19.420" data-length="0.6" data-duration="0.600" data-track-index="16" data-volume="0.3"></audio>
+      <audio id="s23" src="assets/sfx/brindisi.wav" data-at="undici" data-off="0.55" data-start="20.070" data-length="0.9" data-duration="0.900" data-track-index="17" data-volume="0.28"></audio>
+      <audio id="s24" src="assets/sfx/sparkle.mp3" data-at="guida" data-start="20.610" data-length="1.802" data-duration="1.802" data-track-index="18" data-volume="0.22"></audio>
+      <audio id="s25" src="assets/sfx/neon.wav" data-at="T05-08$" data-off="0.5" data-start="22.920" data-length="1.3" data-duration="1.300" data-track-index="11" data-volume="0.3"></audio>
+      <audio id="s26" src="assets/sfx/chime.mp3" data-at="T05-08$" data-off="0.65" data-start="23.070" data-length="2.544" data-duration="2.544" data-track-index="12" data-volume="0.22"></audio>
+    </div>
+
+    <!-- voice timings, word timings and mouth envelopes (written by tools/inject_reel.py) -->
+    <script>
+      /*DATA-BEGIN*/ const DATA = {"fps":30,"total":24.56,"end":25.7,"lines":[{"id":"T05-01","who":"cornelio","start":0.3,"end":1.28},{"id":"T05-02","who":"cornelio","start":1.53,"end":2.89},{"id":"T05-03","who":"cornelio","start":3.14,"end":4.89},{"id":"T05-04","who":"cornelio","start":5.14,"end":7.27},{"id":"T05-05","who":"cornelio","start":7.57,"end":12.72},{"id":"T05-06","who":"ugo","start":13.12,"end":16.19},{"id":"T05-07","who":"cornelio","start":16.59,"end":19.09},{"id":"T05-08","who":"ugo","start":19.49,"end":22.42}],"words":[{"line":"T05-01","who":"cornelio","text":"Uno","start":0.33,"end":0.48},{"line":"T05-01","who":"cornelio","text":"spritz!","start":0.48,"end":1.28},{"line":"T05-02","who":"cornelio","text":"Per","start":1.56,"end":1.6},{"line":"T05-02","who":"cornelio","text":"me","start":1.6,"end":2.07},{"line":"T05-02","who":"cornelio","text":"analcolico!","start":2.07,"end":2.89},{"line":"T05-03","who":"cornelio","text":"Un","start":3.17,"end":3.24},{"line":"T05-03","who":"cornelio","text":"succo,","start":3.24,"end":3.83},{"line":"T05-03","who":"cornelio","text":"senza","start":4.0,"end":4.36},{"line":"T05-03","who":"cornelio","text":"ghiaccio!","start":4.36,"end":4.89},{"line":"T05-04","who":"cornelio","text":"Una","start":5.17,"end":5.4},{"line":"T05-04","who":"cornelio","text":"tonica,","start":5.43,"end":5.94},{"line":"T05-04","who":"cornelio","text":"con","start":6.13,"end":6.44},{"line":"T05-04","who":"cornelio","text":"tanto","start":6.44,"end":6.76},{"line":"T05-04","who":"cornelio","text":"ghiaccio!","start":6.76,"end":7.27},{"line":"T05-05","who":"cornelio","text":"Un","start":7.6,"end":7.64},{"line":"T05-05","who":"cornelio","text":"chinotto,","start":7.64,"end":8.17},{"line":"T05-05","who":"cornelio","text":"un","start":8.17,"end":8.33},{"line":"T05-05","who":"cornelio","text":"prosecco,","start":8.33,"end":8.89},{"line":"T05-05","who":"cornelio","text":"una","start":8.89,"end":9.05},{"line":"T05-05","who":"cornelio","text":"frizzante,","start":9.05,"end":9.61},{"line":"T05-05","who":"cornelio","text":"una","start":9.61,"end":9.85},{"line":"T05-05","who":"cornelio","text":"naturale,","start":9.85,"end":10.17},{"line":"T05-05","who":"cornelio","text":"un","start":10.17,"end":10.33},{"line":"T05-05","who":"cornelio","text":"bitter,","start":10.33,"end":10.81},{"line":"T05-05","who":"cornelio","text":"una","start":10.81,"end":10.97},{"line":"T05-05","who":"cornelio","text":"birra,","start":10.97,"end":11.29},{"line":"T05-05","who":"cornelio","text":"un","start":11.29,"end":11.37},{"line":"T05-05","who":"cornelio","text":"tè","start":11.37,"end":11.61},{"line":"T05-05","who":"cornelio","text":"freddo,","start":11.61,"end":12.01},{"line":"T05-05","who":"cornelio","text":"una","start":12.01,"end":12.17},{"line":"T05-05","who":"cornelio","text":"spremuta!","start":12.17,"end":12.72},{"line":"T05-06","who":"ugo","text":"Fatto.","start":13.15,"end":13.69},{"line":"T05-06","who":"ugo","text":"Dodici","start":13.96,"end":14.5},{"line":"T05-06","who":"ugo","text":"ordini,","start":14.5,"end":14.93},{"line":"T05-06","who":"ugo","text":"dodici","start":15.09,"end":15.62},{"line":"T05-06","who":"ugo","text":"bicchieri.","start":15.62,"end":16.19},{"line":"T05-07","who":"cornelio","text":"Anzi…","start":16.62,"end":17.46},{"line":"T05-07","who":"cornelio","text":"facciamo","start":17.51,"end":17.97},{"line":"T05-07","who":"cornelio","text":"dodici","start":17.97,"end":18.53},{"line":"T05-07","who":"cornelio","text":"spritz!","start":18.53,"end":19.09},{"line":"T05-08","who":"ugo","text":"Undici.","start":19.52,"end":20.08},{"line":"T05-08","who":"ugo","text":"Chi","start":20.48,"end":20.61},{"line":"T05-08","who":"ugo","text":"guida","start":20.61,"end":21.06},{"line":"T05-08","who":"ugo","text":"prende","start":21.25,"end":21.49},{"line":"T05-08","who":"ugo","text":"l'analcolico.","start":21.49,"end":22.42}],"mouth":{"cornelio":[0,0,0,0,0,0,0,0,0,1,65,98,99,99,99,96,74,47,27,15,93,90,88,87,91,79,34,42,55,52,47,49,37,16,9,6,4,2,2,1,1,1,0,0,0,0,2,71,96,91,70,70,81,85,99,87,84,66,31,17,10,9,84,99,95,69,79,95,87,66,44,21,40,91,99,97,75,47,38,37,23,13,19,31,31,21,12,7,4,3,2,1,1,1,0,51,89,99,99,94,60,66,67,99,99,98,62,26,21,40,58,80,77,53,27,17,10,6,4,3,21,48,59,86,99,88,77,68,50,66,98,75,45,67,91,99,86,64,33,19,38,51,36,33,28,17,11,6,3,2,1,1,1,0,0,40,65,92,95,96,98,73,31,78,99,99,99,89,72,66,71,53,22,34,57,57,45,31,19,9,6,3,2,3,63,89,92,59,49,49,33,14,9,97,99,86,57,59,52,19,75,99,75,49,67,96,95,78,55,35,18,28,58,61,39,32,21,15,11,5,4,2,1,1,1,0,0,0,33,83,99,91,51,81,99,99,92,99,87,78,49,21,18,68,79,76,87,97,99,93,43,73,92,79,51,60,88,84,63,27,15,42,69,83,87,87,97,99,93,91,65,43,81,99,95,45,32,50,81,93,77,71,69,56,29,80,99,88,88,90,91,94,84,96,99,94,59,46,87,78,86,97,87,84,73,61,83,96,99,99,99,99,73,99,99,90,62,26,31,83,88,63,60,82,99,88,93,96,56,94,99,87,94,83,60,56,64,82,81,76,98,99,80,23,93,99,62,28,29,73,94,96,87,68,46,45,80,97,86,89,99,99,99,77,43,26,31,79,78,86,78,93,95,88,86,56,27,46,49,37,25,17,7,4,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,24,33,96,99,99,91,79,77,68,51,58,55,50,54,44,33,21,10,7,9,12,14,17,18,16,10,14,27,69,99,73,28,55,80,99,99,87,85,97,99,92,49,32,37,33,77,99,99,97,58,80,99,80,60,78,89,86,70,53,20,24,86,84,73,51,35,17,29,46,44,34,23,18,10,5,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"ugo":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,19,29,62,94,92,78,56,27,13,8,25,74,76,55,41,20,10,6,4,2,2,1,1,2,37,53,63,91,99,99,92,78,99,99,60,49,52,87,99,98,87,89,87,81,78,76,75,96,99,99,93,83,61,26,12,8,6,6,46,59,57,66,99,98,99,85,75,96,78,53,57,83,95,72,97,99,65,20,28,34,99,99,84,71,63,64,52,49,37,26,10,6,4,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,30,99,99,99,99,92,97,82,79,83,59,43,51,46,74,72,52,28,10,7,4,2,1,1,1,1,0,0,0,25,68,99,92,72,77,93,99,99,94,81,74,60,80,90,86,69,43,17,12,7,4,3,46,91,85,85,77,88,99,93,80,99,88,88,91,89,96,98,96,90,63,25,39,84,97,80,71,64,64,63,51,20,31,56,61,46,30,11,8,4,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]}}; /*DATA-END*/
+      window.DATA = DATA;
+    </script>
+    <script src="assets/kit/data.js"></script>
+    <!-- 3D hold: registered synchronously so the runtime waits for the WebGL scene -->
+    <script>
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      window.__hf.buildReady["dantes-three"] = new Promise((resolve) => {
+        window.__resolveThree = resolve;
+      });
+    </script>
+    <script src="reel.js"></script>
+    <script src="assets/kit/overlay.js"></script>
+    <script type="module" src="scene.js"></script>
+  </body>
+</html>
