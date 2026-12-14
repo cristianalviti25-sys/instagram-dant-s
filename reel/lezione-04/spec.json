@@ -1,38 +1,196 @@
 {
-  "title": "Lezioni di bancone H24 · Lezione #4 · La tazzina va servita calda · Dantès Cafè",
-  "hook": [["r cy", "TAZZINA FREDDA ="], ["r big", "CAFFÈ"], ["r big", "ROVINATO <span class=\"emo\">🥶</span>"]],
-  "tag": "<span class=\"c\">Lezione #4</span> · La tazzina calda",
-  "labels": [
-    ["step1", "1", "", "Pesa più del <b>caffè</b>"],
-    ["step2", "2", "", "Sopra la <b>macchina</b>"],
-    ["step3", "3", "", "Caldo fino in <b>fondo</b>"]
+ "title": "Lezioni di bancone H24 · Lezione #4 · La tazzina va servita calda · Dantès Cafè",
+ "hook": [
+  [
+   "r cy",
+   "TAZZINA FREDDA"
   ],
-  "sfx": [
-    ["frigo.wav", "frigo", -0.1, 0.35],
-    ["brina.wav", "frigo", 0.2, 0.25],
-    ["sparkle.mp3", "fresche", 0, 0.16],
-    ["colata.wav", "L04-02", -0.15, 0.26],
-    ["fischio-giu.wav", "muore", 0, 0.3],
-    ["trombone-triste.wav", "freddo", 0, 0.2],
-    ["click-soft.mp3", "L04-03", 0, 0.3],
-    ["colpetto.wav", "pesa", 0.12, 0.35],
-    ["brina.wav", "fredda", 0, 0.22],
-    ["vortice.wav", "ruba", -0.1, 0.2],
-    ["click-soft.mp3", "L04-04", 0, 0.3],
-    ["whoosh-short.mp3", "sopra", -0.1, 0.25],
-    ["tepore.wav", "caldo", -0.2, 0.3],
-    ["click-soft.mp3", "L04-05", 0, 0.3],
-    ["goccia.wav", "fino", 0, 0.22],
-    ["goccia.wav", "all'ultimo", 0.2, 0.22],
-    ["goccia.wav", "sorso", 0.05, 0.22],
-    ["ping.mp3", "sorso", 0.3, 0.18],
-    ["boing.wav", "metto", 0, 0.25],
-    ["atterraggio.wav", "lassù", 0.15, 0.3],
-    ["tink.wav", "anch'io", 0.1, 0.25],
-    ["tepore.wav", "minuti", 0, 0.25],
-    ["sparkle.mp3", "cornetto", 0, 0.24],
-    ["scotta.wav", "L04-07:caldo", 0.05, 0.22],
-    ["neon.wav", "L04-07$", 0.5, 0.3],
-    ["chime.mp3", "L04-07$", 0.65, 0.22]
+  [
+   "r",
+   "= CAFFÈ"
+  ],
+  [
+   "r big",
+   "ROVINATO <span class=\"emo\">🥶</span>"
   ]
+ ],
+ "tag": "<span class=\"c\">Lezione #4</span> · La tazzina calda",
+ "labels": [
+  [
+   "step1",
+   "1",
+   "",
+   "Pesa più del <b>caffè</b>"
+  ],
+  [
+   "step2",
+   "2",
+   "",
+   "Sopra la <b>macchina</b>"
+  ],
+  [
+   "step3",
+   "3",
+   "",
+   "Caldo fino in <b>fondo</b>"
+  ]
+ ],
+ "sfx": [
+  [
+   "frigo.wav",
+   "frigo",
+   -0.1,
+   0.35
+  ],
+  [
+   "brina.wav",
+   "frigo",
+   0.2,
+   0.25
+  ],
+  [
+   "sparkle.mp3",
+   "fresche",
+   0,
+   0.16
+  ],
+  [
+   "colata.wav",
+   "L04-02",
+   -0.15,
+   0.26
+  ],
+  [
+   "fischio-giu.wav",
+   "muore",
+   0,
+   0.3
+  ],
+  [
+   "trombone-triste.wav",
+   "freddo",
+   0,
+   0.2
+  ],
+  [
+   "click-soft.mp3",
+   "L04-03",
+   0,
+   0.3
+  ],
+  [
+   "colpetto.wav",
+   "pesa",
+   0.12,
+   0.35
+  ],
+  [
+   "brina.wav",
+   "fredda",
+   0,
+   0.22
+  ],
+  [
+   "vortice.wav",
+   "ruba",
+   -0.1,
+   0.2
+  ],
+  [
+   "click-soft.mp3",
+   "L04-04",
+   0,
+   0.3
+  ],
+  [
+   "whoosh-short.mp3",
+   "sopra",
+   -0.1,
+   0.25
+  ],
+  [
+   "tepore.wav",
+   "caldo",
+   -0.2,
+   0.3
+  ],
+  [
+   "click-soft.mp3",
+   "L04-05",
+   0,
+   0.3
+  ],
+  [
+   "goccia.wav",
+   "fino",
+   0,
+   0.22
+  ],
+  [
+   "goccia.wav",
+   "all'ultimo",
+   0.2,
+   0.22
+  ],
+  [
+   "goccia.wav",
+   "sorso",
+   0.05,
+   0.22
+  ],
+  [
+   "ping.mp3",
+   "sorso",
+   0.3,
+   0.18
+  ],
+  [
+   "boing.wav",
+   "metto",
+   0,
+   0.25
+  ],
+  [
+   "atterraggio.wav",
+   "lassù",
+   0.15,
+   0.3
+  ],
+  [
+   "tink.wav",
+   "anch'io",
+   0.1,
+   0.25
+  ],
+  [
+   "tepore.wav",
+   "minuti",
+   0,
+   0.25
+  ],
+  [
+   "sparkle.mp3",
+   "cornetto",
+   0,
+   0.24
+  ],
+  [
+   "scotta.wav",
+   "L04-07:caldo",
+   0.05,
+   0.22
+  ],
+  [
+   "neon.wav",
+   "L04-07$",
+   0.5,
+   0.3
+  ],
+  [
+   "chime.mp3",
+   "L04-07$",
+   0.65,
+   0.22
+  ]
+ ]
 }

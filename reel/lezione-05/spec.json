@@ -1,0 +1,35 @@
+{
+  "title": "Lezioni di bancone H24 · Lezione #5 · Il bombolone senza doccia di zucchero · Dantès Cafè",
+  "hook": [["r", "LA DOCCIA"], ["r", "DI ZUCCHERO?"], ["r big", "EVITABILE <span class=\"emo\">😅</span>"]],
+  "tag": "<span class=\"c\">Lezione #5</span> · Il bombolone",
+  "labels": [
+    ["step1", "1", "", "<b>Tovagliolo</b>"],
+    ["step2", "2", "", "Di <b>lato</b>"],
+    ["step3", "3", "", "Zitto e <b>mordi</b>"],
+    ["step4", "4", "gold", "Mai verso il <b>barista</b>"]
+  ],
+  "sfx": [
+    ["sgonfia.wav", "0.0", 0, 0.3],
+    ["schiuma.wav", "0.02", 0, 0.16],
+    ["tosse.wav", "0.3", 0, 0.32],
+    ["brina.wav", "nevicato", 0, 0.18],
+    ["click-soft.mp3", "L05-03", 0, 0.3],
+    ["spazzata.wav", "tovagliolo", 0, 0.28],
+    ["ping.mp3", "sempre", 0, 0.18],
+    ["click-soft.mp3", "L05-04", 0, 0.3],
+    ["whoosh-short.mp3", "lato", -0.1, 0.22],
+    ["sparkle.mp3", "zucchero", 0, 0.18],
+    ["click-soft.mp3", "L05-05", 0, 0.3],
+    ["colpetto.wav", "parlare", 0, 0.2],
+    ["sgonfia.wav", "ridere", 0, 0.2],
+    ["sbuffo.wav", "fiato", -0.05, 0.35],
+    ["sparkle.mp3", "L05-06", -0.2, 0.18],
+    ["boing.wav", "guarda", 0.15, 0.2],
+    ["splat.wav", "L05-06$", 0.12, 0.45],
+    ["click-soft.mp3", "L05-07", 0, 0.3],
+    ["goccia.wav", "crema", 0, 0.22],
+    ["goccia.wav", "barista", 0.1, 0.22],
+    ["neon.wav", "L05-07$", 0.5, 0.3],
+    ["chime.mp3", "L05-07$", 0.65, 0.22]
+  ]
+}

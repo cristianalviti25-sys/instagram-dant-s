@@ -1,0 +1,30 @@
+{
+  "title": "Tipi da bar #1 · Il macchiato caldo, al vetro, con la schiuma a parte · Dantès Cafè",
+  "hook": [["r", "L'ORDINAZIONE"], ["r", "PIÙ DIFFICILE"], ["r big", "DEL BAR <span class=\"emo\">🤯</span>"]],
+  "tag": "<span class=\"c\">Tipi da bar #1</span> · Il pignolo",
+  "labels": [
+    ["step1", "1", "", "<b>Caldo</b>"],
+    ["step2", "2", "", "Al <b>vetro</b>"],
+    ["step3", "3", "", "Schiuma <b>a parte</b>"]
+  ],
+  "sfx": [
+    ["campanello.wav", "0.0", 0, 0.22],
+    ["click-soft.mp3", "T01-02", 0, 0.3],
+    ["goccia.wav", "goccio", 0.25, 0.3],
+    ["vapore-soffio.wav", "latte", 0.1, 0.2],
+    ["click-soft.mp3", "T01-03", 0, 0.3],
+    ["colpetto.wav", "bicchierino", -0.2, 0.25],
+    ["spazzata.wav", "bicchierino", 0.05, 0.25],
+    ["tink.wav", "tazza", 0.1, 0.25],
+    ["click-soft.mp3", "T01-04", 0, 0.3],
+    ["spazzata.wav", "tazzina", -0.1, 0.25],
+    ["pop.mp3", "accanto", 0, 0.22],
+    ["campanello.wav", "ecco", 0, 0.3],
+    ["sparkle.mp3", "perfetto", 0, 0.2],
+    ["versata.wav", "quindi", 0.25, 0.22],
+    ["schiuma.wav", "quindi", 0.45, 0.14],
+    ["trombone-triste.wav", "T01-07$", -0.1, 0.16],
+    ["neon.wav", "T01-07$", 0.5, 0.3],
+    ["chime.mp3", "T01-07$", 0.65, 0.22]
+  ]
+}
