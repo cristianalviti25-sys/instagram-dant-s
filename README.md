@@ -10,6 +10,8 @@ Materiale per il profilo Instagram di Dantès Cafè, i bar e cornetterie aperti 
 | [`immagine-profilo/dantes-cafe-profilo.svg`](immagine-profilo/dantes-cafe-profilo.svg) | La stessa immagine in vettoriale, con il testo già convertito in tracciati |
 | [`immagine-profilo/anteprima-cerchio.png`](immagine-profilo/anteprima-cerchio.png) | Come appare nel cerchio di Instagram, alle misure reali |
 | [`immagine-profilo/sorgente/`](immagine-profilo/sorgente/) | Lo script che genera l'immagine con il font del logo del sito (Chewy) |
+| [`logo/`](logo/) | Il logo con la corona capovolta e la S al centro, in otto stili: PNG 2048 × 2048, SVG e le istruzioni per rifarli ([`logo/README.md`](logo/README.md)) |
+| [`logo/anteprima.png`](logo/anteprima.png) | Gli otto loghi affiancati |
 | [`reel/lezione-01-latte.mp4`](reel/lezione-01-latte.mp4) | Il primo reel IA, Lezione #1 «Come si monta il latte», con Ugo e Cornelio: pronto da pubblicare |
 | [`reel/lezione-01-copertina.jpg`](reel/lezione-01-copertina.jpg) | La copertina del reel |
 | [`reel/lezione-01/DIDASCALIA.txt`](reel/lezione-01/DIDASCALIA.txt) | La didascalia del reel, da incollare quando lo pubblichi |

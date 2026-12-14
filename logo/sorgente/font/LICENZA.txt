@@ -1,0 +1,4 @@
+I font in questa cartella (Chewy, Outfit e Tilt Neon) sono distribuiti con la licenza
+SIL Open Font License 1.1: https://openfontlicense.org
+Fonte: Google Fonts (fonts.google.com/specimen/Chewy, /Outfit, /Tilt+Neon), gli stessi file usati nel reel.
+Nei loghi le lettere sono convertite in tracciati: gli SVG e i PNG non contengono i font.
