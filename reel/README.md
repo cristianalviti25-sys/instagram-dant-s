@@ -14,6 +14,24 @@ I reel animati di Dantès Cafè: Ugo, il gufo barista del turno di notte, insegn
 
 Il copione completo è nell'Allegato 1 di [`ROADMAP.md`](../ROADMAP.md).
 
+## Versione 2: i 30 copioni con persone vere
+
+Dopo i reel 2-10 i copioni sono stati riscritti: 30 reel da circa 50-60 secondi, con Ugo e Cornelio interpretati da persone vere, un filo logico (problema, tentativo sbagliato, trucco, prova, battuta finale), un gancio nei primi 2 secondi e Dantès nominato alla fine. Si approvano uno per uno; per ogni reel approvato si fanno le voci con ElevenLabs e poi il video.
+
+| File | Cosa contiene |
+|---|---|
+| [`COPIONI-30-REEL.txt`](COPIONI-30-REEL.txt) | I 30 copioni da approvare: gancio, scene e battute con i tempi stimati, scritte a schermo, finale con Dantès, «È vero?» e cose da controllare |
+| [`copioni/copioni-30.src`](copioni/copioni-30.src) | Il sorgente dei copioni: si modifica questo, non il .txt |
+| [`copioni/anteprima-grafica/`](copioni/anteprima-grafica/) | L'anteprima della grafica nello stile dell'immagine di riferimento (titolo del gancio, passaggi del trucco, sottotitoli, firma) e la pagina HTML che la disegna |
+
+Per rigenerare il documento dopo una modifica al sorgente:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 tools/make_copioni.py
+```
+
+Il programma calcola i tempi con 2,35 parole al secondo (la velocità misurata sulle voci ElevenLabs dei reel 2-10), 0,3 secondi tra una battuta e l'altra e 3 secondi di firma, e avvisa se un reel esce da 45-62 secondi. Si ferma con un errore se trova un tono che non sa tradurre per ElevenLabs o un reel che alla fine non nomina Dantès.
+
 ## I reel 2-10
 
 Stesso stile della Lezione #1, con le voci ElevenLabs caricate nello zip `Dantes Reel 2-10 Audio.zip`. Ogni reel ha l'MP4 finito (1080 × 1920, 30 fps, circa -15 LUFS), la copertina senza sottotitoli e la didascalia nella sua cartella.

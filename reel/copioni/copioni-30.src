@@ -1,0 +1,1073 @@
+# Sorgente dei 30 copioni (versione 2). Da qui tools/make_copioni.py
+# genera reel/COPIONI-30-REEL.txt con i tempi calcolati.
+# @@ NN apre un reel. RUB, TIT, TIPO, CHI, DOVE, PERCHE: intestazione.
+# H: cosa si vede nel gancio · HT: scritta del gancio · HB: gancio B
+# L: PERSONAGGIO | tag ElevenLabs (in inglese) | battuta
+# S: secondi di azione senza parole | descrizione della scena
+# F: come S, ma apre il finale con Dantès · T: scritta a schermo
+# V: «È vero?» · C: «Da controllare»
+# @@ INTRO: testo iniziale, copiato e mandato a capo così com'è.
+# {{INDICE}} e {{VOCI}} vengono riempiti dal programma.
+
+@@ INTRO
+COPIONI DEI 30 REEL DI UGO E CORNELIO · VERSIONE 2
+Dantès Cafè · Frattocchie · dicembre 2026 · da approvare reel per reel
+
+COSA CAMBIA RISPETTO ALLA VERSIONE 1
+- Ogni reel dura circa 50-60 secondi.
+- Ugo e Cornelio diventano persone vere.
+- Ogni reel ha un filo logico: un problema, il tentativo sbagliato di Cornelio, il trucco di Ugo, la prova che funziona, la battuta finale.
+- Il gancio si gioca nei primi 2 secondi: una faccia, un'azione già in corso e una scritta grande che apre una domanda. La risposta arriva alla fine, così il video si guarda tutto. Per ogni reel c'è anche un gancio B, da provare se il primo non funziona.
+- Alla fine si nomina sempre Dantès, poi c'è la firma con il logo.
+- Niente più «Domani: …» alla fine dei video.
+- Alcuni temi sono cambiati: il #7 è diventato un processo al cappuccino, il #19 ora è «Ristretto o lungo», i #21-#25 sono storie del turno di notte.
+- Le battute sono corte. I tempi sono calcolati sulla velocità vera delle voci ElevenLabs già usate: 2,35 parole al secondo.
+
+{{INDICE}}
+
+PERSONAGGI
+- UGO, il barista. 55 anni, romano. Barba corta sale e pepe, sopracciglia folte, occhiali da vista alzati sulla testa. Camicia nera, grembiule scuro con il logo Dantès, papillon rosa neon. Calmo, ironico, impassibile: trent'anni di bancone, quasi tutti di notte. Mentre giudica asciuga una tazzina e alza un sopracciglio. Frase tipica: «Cornelio… no.»
+- CORNELIO, l'apprendista. 23 anni, di Frattocchie. Ricci castani, sorriso enorme, guance rosse. Maglietta nera Dantès e grembiule, sempre sporco di crema o di zucchero a velo. Entusiasta, pasticcione, goloso di cornetti alla crema. Nel fine settimana fa il legionario romano nelle rievocazioni sull'Appia Antica: ogni tanto spunta il suo elmo. Frase tipica: «Ugo, ho un'idea!»
+- LA ZIA SFOGLIATELLA (per l'anagrafe Carmela). 70 anni, napoletana, zia di Cornelio. Occhiali rossi, perle, borsetta fucsia, capelli cotonati. Generosa, testarda, teatrale.
+- RAFFAELE. Infermiere del turno di notte, 40 anni, la divisa azzurra sotto il giubbotto.
+- Le comparse (clienti, amici, turisti) sono descritte dentro ogni reel.
+
+{{VOCI}}
+
+DOVE SI GIRA
+- Il bancone di Dantès: lungo e scuro, neon rosa e ciano, la macchina del caffè cromata, la vetrina dei cornetti, l'orologio al neon.
+- Di notte luci basse e neon; di giorno luce calda dalla vetrata.
+- Sede della via Appia: il giardino con le lucine, per gli aperitivi.
+- Sede della Nettunense: la tavola calda; fuori dalla vetrata le pompe, l'autolavaggio e i camion.
+
+GRAFICA (presa dall'immagine che mi hai mandato, nei colori Dantès)
+- Titolo del gancio in alto, su due righe, un po' inclinato verso l'alto: carattere tondo e grassissimo (il Chewy del logo), contorno scuro spesso, ombra 3D e un alone di luce.
+  - Prima riga: sfumatura dal giallo all'ambra Dantès (#FFB547).
+  - Seconda riga: ciano Dantès (#45E6FF), oppure rosa neon (#FF4DB8) nei reel della notte.
+- Sotto il titolo, la frase piccola tipo «POV: …» in bianco maiuscolo, grassetto, con ombra.
+- Effetti di energia nei momenti chiave (il trucco di Ugo, i disastri di Cornelio): scie di velocità ciano e ambra, stelline, saette, schizzi.
+- Atmosfera: luci calde a filamento insieme ai neon Dantès, la lavagna del menu con la cornice al neon viola-rosa (#A77BFF, #FF4DB8), bottiglie e vetrina illuminate da dietro.
+- I passaggi del trucco (① ② ③) hanno lo stesso stile del titolo, più piccoli.
+- Sottotitoli sempre: bianchi, grassetto (Outfit ExtraBold) con il bordo scuro, la parola chiave in ambra o ciano, poche parole alla volta.
+- Niente scritte nelle zone coperte da Instagram: la fascia in basso (nome e descrizione) e la colonna dei pulsanti a destra.
+- Firma finale di 3 secondi: logo Dantès Cafè al neon con la corona e «Aperti H24 · Frattocchie», su fondo scuro (#0B0810).
+- Copertina: il fotogramma del gancio con il titolo grande, come nella tua immagine.
+- L'anteprima di tutto questo è nell'immagine anteprima-grafica.jpg, nella cartella reel/copioni/anteprima-grafica.
+
+COME SI LEGGE
+- A sinistra c'è il tempo stimato (minuti:secondi). Il video vero può cambiare di qualche secondo.
+- R01-03 è il codice della battuta: reel 01, battuta 3. Diventa il nome del file della voce.
+- Tra parentesi c'è il tono: lo traduco nel tag per ElevenLabs.
+- «Scena» è un'azione senza parole. «A schermo» è una scritta grande; i sottotitoli delle battute ci sono sempre.
+
+COME APPROVARE
+- Scrivimi per esempio «ok 1, 2, 7», oppure «3: cambia il finale», oppure «11: togli la battuta R11-05».
+- Per ogni reel approvato genero le voci con ElevenLabs e poi preparo il video.
+- Il 29 (Natale) e il 30 (Befana) hanno una data: se ti piacciono, approvali per primi.
+
+PRODUZIONE
+- Ogni reel è fatto di 8-14 inquadrature da 3-6 secondi. Si possono generare con l'intelligenza artificiale (persone realistiche) oppure girare al bar, con il telefono in verticale.
+- Al massimo 3 persone nella stessa inquadratura. Stesso bancone e stessi vestiti in tutti i reel, così Ugo e Cornelio si riconoscono subito.
+- Io poi monto voci, sottotitoli, scritte, effetti, musica e firma finale.
+- Alcol: sempre «bevi responsabilmente» e «se guidi, non bere». Tabacchi e slot non si vedono mai.
+
+@@ 01
+RUB: Lezioni di bancone #1
+TIT: Il latte che non esplode
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio
+DOVE: il bancone di notte, l'orologio al neon sulle 3
+PERCHE: È il formato «stai sbagliando così», con il prima e il dopo: tra i video dei baristi sono quelli che si salvano e si condividono di più.
+H: Primo piano di Cornelio con la faccia coperta di schiuma. La lattiera trabocca e cola sul bancone, la lancia del vapore fischia ancora.
+HT: STAI MONTANDO IL LATTE COSÌ? 😱
+HB: IL LATTE NON SI MONTA COSÌ ❌
+L: CORNELIO | panicked | Ugo… il latte è esploso.
+S: 1 | Ugo entra in campo asciugando una tazzina. Guarda la faccia di Cornelio, impassibile, e chiude la lancia.
+L: UGO | deadpan | Il latte si monta, Cornelio. Non si fa esplodere.
+T: LEZIONE #1 · IL LATTE
+S: 1 | Regola 1. Ugo versa il latte appena preso dal frigo in una lattiera d'acciaio fredda e si ferma dove parte il beccuccio.
+L: UGO | | Uno: latte e lattiera freddi, e mai fino all'orlo. Deve avere spazio per crescere.
+T: ① FREDDO, E MAI FINO ALL'ORLO
+L: CORNELIO | proudly | Io l'avevo riempita fino all'orlo.
+L: UGO | deadpan | Si vede.
+S: 1 | Regola 2. Un soffio di vapore a vuoto, poi la punta della lancia appena sotto la superficie. Primo piano: il latte sale piano, si sente un sibilo leggero.
+L: UGO | | Due: punta appena sotto la superficie. Senti il sibilo? È l'aria che entra.
+T: ② SIBILO, NON «BLUB BLUB»
+L: CORNELIO | confused | E se fa «blub blub»?
+L: UGO | deadpan | Stai facendo il bagnoschiuma.
+S: 1 | Regola 3. Ugo abbassa un po' la lattiera: il latte gira a vortice e diventa lucido. Appoggia la mano sul fianco della lattiera e dopo un attimo la toglie.
+L: UGO | | Tre: scendi e fallo girare. Quando la lattiera scotta e non la tieni più, sei a sessanta gradi: chiudi.
+T: ③ LA MANO SCOTTA = 60 °C, CHIUDI
+S: 2 | La prova. Ugo versa nel cappuccino e compare un cuore perfetto. Cornelio versa nella sua tazza: viene una forma storta.
+L: CORNELIO | excited | Un cuore anche a me!
+L: UGO | deadpan | È un cornetto, Cornelio.
+L: CORNELIO | happily | Allora mi è venuta fame.
+F: 0 | Ugo porge il cappuccino con il cuore verso la camera. Dietro, Cornelio ha ancora un baffo di schiuma.
+L: UGO | | Se a casa non ti viene, il cappuccino col cuore te lo facciamo noi da Dantès. Anche alle tre di notte.
+V: Sì. Il latte del cappuccino va scaldato a 60-65 °C: oltre perde dolcezza e la schiuma si smonta. La «prova della mano» è un trucco da barista: quando la lattiera diventa troppo calda da tenere, sei intorno ai 60 °C.
+
+@@ 02
+RUB: Lezioni di bancone #2
+TIT: La prova dello zucchero
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio
+DOVE: il bancone, la macchina del caffè in primo piano
+PERCHE: «Come capire in 3 secondi se…» è un gancio fortissimo: il trucco si rifà subito al bar, quindi la gente lo salva e lo manda agli amici.
+H: Super rallenty: un cucchiaino di zucchero cade sulla crema di un espresso e resta sopra, come su un cuscino. Poi Ugo, in primo piano, guarda in camera.
+HT: COME CAPIRE IN 3 SECONDI SE IL CAFFÈ È BUONO ☕
+HB: IL TEST DEL CAFFÈ CHE I BARISTI NON TI DICONO
+L: UGO | | Vuoi sapere se il bar dove sei fa un buon caffè? Guarda lo zucchero.
+S: 1 | Cornelio arriva tutto fiero con una tazzina: il caffè è chiaro, senza crema. Ugo ci versa un cucchiaino di zucchero: «plof», affonda subito.
+L: CORNELIO | proudly | Fatto! Caffè in tre secondi. Record!
+L: UGO | deadpan | Affonda subito: niente crema. Questa è acqua sporca.
+T: ❌ AFFONDA SUBITO = CAFFÈ SCAPPATO
+S: 2 | Ugo lo rifà: macina, dosa, pressa dritto. Sopra la macchina un cronometro al neon conta fino a 25; il caffè scende denso, «a coda di topo».
+L: UGO | | L'espresso vero: sette grammi macinati al momento, pressati dritti. Venticinque secondi: deve scendere lento, come miele.
+T: 7 g · 25 SECONDI · 25 ml
+L: CORNELIO | whining | Venticinque secondi? Io non so aspettare!
+S: 2 | La prova sul caffè giusto: lo zucchero resta sulla crema due o tre secondi, poi scende piano. Poi il cucchiaino apre la crema, e la crema si richiude da sola.
+L: UGO | | Guarda: crema color nocciola. Regge lo zucchero qualche secondo, poi lo lascia scendere piano.
+T: ✅ LO REGGE QUALCHE SECONDO = CREMA GIUSTA
+L: UGO | | Seconda prova: aprila col cucchiaino. Se si richiude da sola, il caffè è fatto bene.
+L: CORNELIO | amazed | Si è richiusa! È magia!
+L: UGO | deadpan | No. È pazienza.
+S: 0 | Ugo si gira verso la camera.
+L: UGO | deadpan | E comunque, Cornelio: questo video dura più di venticinque secondi. E l'hai guardato tutto.
+F: 0 | Ugo alza la tazzina verso la camera.
+L: UGO | | La prova dello zucchero venite a farla da Dantès. A qualsiasi ora: siamo aperti H24.
+V: Sì. Sono i valori dell'espresso italiano certificato (Istituto Nazionale Espresso Italiano): 7 g di caffè, circa 25 secondi, 25 ml in tazza, circa 9 bar. La prova dello zucchero e quella del cucchiaino sono trucchi da bancone, non esami di laboratorio: dicono se la crema è fitta, cioè se il caffè è stato estratto bene.
+
+@@ 03
+RUB: Lezioni di bancone #3
+TIT: Macchiato, latte macchiato o cappuccino?
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio, la Zia Sfogliatella
+DOVE: il bancone di mattina
+PERCHE: Tutti confondono questi nomi. La Zia offesa fa ridere, e la regola «il nome ti dice chi comanda» si ricorda dopo averla sentita una volta.
+H: La Zia Sfogliatella fissa un bicchierone di latte con una macchiolina di caffè sopra, che Cornelio le ha appena servito. Lo alza controluce, come un acquario.
+HT: HA CHIESTO UN MACCHIATO. GUARDA COSA LE È ARRIVATO 😂
+HB: MACCHIATO, LATTE MACCHIATO, CAPPUCCINO: LA DIFFERENZA IN 40 SECONDI
+L: ZIA | outraged | Cornè, io ho chiesto un macchiato. Questo che è, un acquario?
+L: CORNELIO | proudly | È un latte macchiato, zia! Più grande: ci guadagni!
+L: UGO | sighs | Cornelio. Il nome ti dice chi comanda.
+S: 1 | Ugo mette in fila tre cose: una tazzina con un caffè macchiato, un bicchiere alto, una tazza da cappuccino.
+L: UGO | | Caffè macchiato: un caffè, con una macchia di latte. Comanda il caffè.
+T: CAFFÈ MACCHIATO = CAFFÈ + UNA MACCHIA DI LATTE
+S: 2 | Rallenty: Ugo versa piano l'espresso nel bicchiere di latte montato e si formano tre strati: latte, caffè, schiuma.
+L: UGO | | Latte macchiato: latte, con una macchia di caffè. Prima il latte, poi il caffè versato piano: tre strati.
+T: LATTE MACCHIATO = LATTE + UNA MACCHIA DI CAFFÈ
+L: CORNELIO | amazed | Tre piani! Come un palazzo!
+S: 1 | Ugo fa il cappuccino: prima l'espresso nella tazza, poi il latte montato sopra.
+L: UGO | | Il cappuccino invece: prima il caffè, poi il latte montato sopra.
+T: CAPPUCCINO = PRIMA IL CAFFÈ, POI IL LATTE
+L: CORNELIO | excited | Ho capito! Il cornetto macchiato è un cornetto con una macchia di caffè!
+L: UGO | deadpan | Quello si chiama inzuppato.
+S: 1 | Ugo serve alla Zia un macchiato perfetto, in tazzina calda. Lei lo assaggia e chiude gli occhi, soddisfatta.
+L: ZIA | satisfied | Ecco. Macchia piccola, tazzina calda. Così si fa.
+F: 0 | Sullo sfondo Cornelio, di nascosto, si beve il latte macchiato della Zia con la cannuccia.
+L: UGO | | Macchiato, latte macchiato o cappuccino: da Dantès comanda il cliente. Basta che lo dici bene.
+V: Sì. Il caffè macchiato è un espresso con un po' di schiuma di latte; il latte macchiato è latte caldo «macchiato» con un espresso versato piano, che forma gli strati; nel cappuccino va prima il caffè, poi il latte montato.
+
+@@ 04
+RUB: Lezioni di bancone #4
+TIT: Perché le tazzine stanno sopra la macchina
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio, la Zia Sfogliatella
+DOVE: il bancone, la macchina del caffè con le tazzine impilate sopra
+PERCHE: Risponde a una cosa che tutti hanno visto e nessuno si è mai chiesto. In più c'è un trucco da rifare a casa e la regola del bicchiere d'acqua.
+H: Cornelio tira fuori dal freezer una tazzina coperta di brina e ci fa scendere il caffè. Ugo gliela toglie di mano al volo.
+HT: PERCHÉ AL BAR LE TAZZINE STANNO SOPRA LA MACCHINA? ☕🔥
+HB: NON SERVIRE MAI IL CAFFÈ IN UNA TAZZINA FREDDA ❌
+L: CORNELIO | cheerfully | Tazzina dal freezer: così il caffè è più fresco!
+L: UGO | alarmed | Fermo! Il caffè si serve caldo.
+S: 1 | Ugo indica la pila di tazzine sopra la macchina; zoom sulle tazzine tiepide.
+L: UGO | | Hai notato dove teniamo le tazzine? Sopra la macchina: è lo scaldatazze.
+T: LO SCALDATAZZE 🔥
+L: UGO | | Venticinque millilitri di caffè: se la tazzina è fredda gli ruba il calore, e la crema dura meno.
+S: 1 | Le idee di Cornelio: il phon puntato sulle tazzine; poi una tazzina sotto ogni ascella.
+L: CORNELIO | excited | Ugo, ho un'idea! Le scaldo col phon!
+L: UGO | deadpan | No.
+L: CORNELIO | excited | Sotto le ascelle?
+L: UGO | disgusted | Ancora più no.
+S: 1 | Ugo sciacqua una tazzina con l'acqua calda, la asciuga e ci fa scendere il caffè.
+L: UGO | | A casa: sciacquala con l'acqua calda e versaci subito il caffè.
+T: A CASA: SCIACQUALA CON L'ACQUA CALDA
+S: 0 | Arriva la Zia Sfogliatella, si siede al bancone e guarda il caffè.
+L: ZIA | | E il bicchiere d'acqua?
+L: UGO | | Prima del caffè, signora: pulisce la bocca, così il caffè lo senti tutto.
+L: CORNELIO | proudly | Io lo bevo dopo, per togliermi il sapore del caffè!
+L: ZIA | shocked | E allora che lo prendi a fare?
+F: 0 | Ugo serve alla Zia il caffè nella tazzina calda; lei la stringe tra le mani, soddisfatta.
+L: UGO | | Da Dantès le tazzine stanno sempre al caldo. Anche alle quattro di mattina.
+V: Sì. Sopra le macchine da bar c'è uno scaldatazze: una tazzina spessa e calda non toglie calore ai 25 ml di caffè, che così resta caldo più a lungo, con la sua crema. L'acqua si beve prima del caffè, per pulire il palato.
+
+@@ 05
+RUB: Lezioni di bancone #5
+TIT: Il bombolone senza la doccia di zucchero
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio, la Zia Sfogliatella
+DOVE: il bancone di mattina, la vetrina dei bomboloni
+PERCHE: La nuvola di zucchero a velo l'abbiamo fatta tutti. Tre regole facilissime, e alla fine la Zia rovina la camicia nera di Ugo.
+H: Cornelio dà un morso enorme a un bombolone e tira su il fiato: nuvola di zucchero a velo. Tossisce; ha la faccia e la maglietta nera tutte bianche.
+HT: COME SI MANGIA UN BOMBOLONE (SENZA DIVENTARE BABBO NATALE) 🎅
+HB: STAI MANGIANDO IL BOMBOLONE NEL MODO SBAGLIATO
+L: ZIA | laughs | Cornè, ma sei diventato Babbo Natale?
+L: CORNELIO | coughing | Lo zucchero… mi ha attaccato!
+L: UGO | deadpan | Lo zucchero non attacca. Sei tu che respiri. Tre regole.
+T: LEZIONE #5 · IL BOMBOLONE
+S: 1 | Ugo prende un bombolone con il tovagliolo e lo mostra in camera.
+L: UGO | | Uno: mai tirare su il fiato mentre mordi. Se respiri, lo zucchero ti va dritto in gola.
+T: ① NON RESPIRARE MENTRE MORDI
+S: 1 | Ugo si china in avanti sopra il piattino: lo zucchero cade lì.
+L: UGO | | Due: tovagliolo sotto, e testa avanti sopra il piattino. Lo zucchero cade lì, non sulla maglietta.
+T: ② TESTA AVANTI, SOPRA IL PIATTINO
+S: 1 | Primo piano del buchino sul fianco del bombolone. Poi Cornelio morde dalla parte opposta: la crema schizza fuori dal buco e gli finisce sulla maglietta.
+L: UGO | | Tre: cerca il buchino da dove l'hanno riempito, e mordi da lì. Se mordi dall'altra parte, la crema scappa dal buco.
+T: ③ MORDI DAL BUCHINO
+S: 2 | Cornelio ci riprova seguendo le regole: trattiene il fiato e si mangia tutto il bombolone senza respirare. Diventa paonazzo.
+L: UGO | deadpan | Cornelio. Tra un morso e l'altro, respirare si può.
+L: CORNELIO | gasping | Ah! E me lo dici adesso?
+S: 1 | La Zia mangia il suo bombolone in modo perfetto, elegantissima. Poi esclama, e soffia una nuvola di zucchero sulla camicia nera di Ugo.
+L: ZIA | delighted | Buonissimo!
+L: UGO | deadpan | …Zia.
+F: 0 | Ugo, impolverato di zucchero, guarda in camera senza muovere un muscolo.
+L: UGO | | I bomboloni li trovi da Dantès. Lo zucchero a velo in faccia è in omaggio.
+V: Sono regole pratiche, non scientifiche. Quella del buchino funziona perché il bombolone si riempie da un foro sul fianco: se mordi dall'altra parte, spingi la crema verso il foro.
+
+@@ 06
+RUB: Tipi da bar #1
+TIT: L'ordine impossibile
+TIPO: Risata, con un trucco da barista
+CHI: Ugo, Cornelio, il cliente pignolo (50 anni, giacca, occhiali), sua moglie
+DOVE: il bancone alle 7 di mattina
+PERCHE: «Ogni bar ha questo cliente»: i video dei baristi sui clienti impossibili fanno milioni di visualizzazioni. Qui c'è un doppio colpo di scena.
+H: Primo piano del cliente pignolo, serissimo, gli occhiali sulla punta del naso. Cornelio scrive l'ordine sul palmo della mano.
+HT: L'ORDINE PIÙ ASSURDO DELLA MATTINA 😵
+HB: OGNI BAR HA QUESTO CLIENTE. IL TUO?
+L: PIGNOLO | precise | Un macchiato. Caldo, ma non bollente. Al vetro.
+L: PIGNOLO | precise | Vetro sciacquato con acqua calda, ma asciutto. Latte di soia, schiumato a parte. Zucchero di canna, già girato.
+S: 0 | Cornelio scrive sulla mano, poi sul braccio, poi sul braccio di Ugo.
+L: PIGNOLO | precise | E la schiuma: tre cucchiaini. Non due. Tre.
+L: CORNELIO | confused | Quindi… un cappuccino?
+L: PIGNOLO | | No.
+S: 1 | Ugo prende in mano la situazione e ripete l'ordine ad alta voce, contando sulle dita.
+L: UGO | calm | Ripeto, così non sbaglio: macchiato al vetro, caldo non bollente. Soia a parte, tre cucchiaini. Canna, girato.
+T: TRUCCO DA BARISTA: RIPETI SEMPRE L'ORDINE AD ALTA VOCE
+L: PIGNOLO | impressed | Esatto.
+S: 5 | Montaggio veloce senza parole, con i suoni del bar: il vetro sciacquato, la soia montata, tre cucchiaini di schiuma contati, lo zucchero girato. Il bicchierino perfetto arriva sul bancone.
+S: 1 | Il pignolo assaggia, annuisce piano, e sposta il bicchierino di lato.
+L: PIGNOLO | satisfied | Perfetto. È per mia moglie. Io prendo un caffè normale.
+L: CORNELIO | devastated | Normale?!
+S: 1 | Entra la moglie e gli dà un bacio sulla guancia.
+L: MOGLIE | cheerfully | Amore, oggi lo prendo normale anch'io.
+S: 1 | Silenzio. Ugo e Cornelio si guardano. Ugo fa scivolare il macchiato impossibile davanti a Cornelio.
+L: UGO | deadpan | Due caffè normali. E il macchiato impossibile… lo bevi tu.
+L: CORNELIO | amazed | …È buonissimo.
+F: 0 | Ugo guarda in camera, asciugando una tazzina.
+L: UGO | | Da Dantès il caffè si fa come lo vuoi tu. Anche se poi cambi idea.
+
+@@ 07
+RUB: Tipi da bar #2
+TIT: Il processo al cappuccino delle 22
+TIPO: Risata, con le regole vere
+CHI: Ugo (il giudice), Cornelio (il cancelliere), la Zia Sfogliatella (l'accusa), Marco (l'imputato, 30 anni)
+DOVE: il bancone di sera, l'orologio al neon sulle 22:07
+PERCHE: Il «cappuccino dopo pranzo» è uno dei temi su cui italiani e stranieri litigano di più online. Ugo che giudica in silenzio diventa un processo vero e proprio, e alla fine si vota nei commenti.
+H: Ugo, serissimo, batte il pressino sul bancone come un martelletto da giudice. L'orologio al neon segna 22:07. Marco, l'imputato, ha i polsi legati con un tovagliolo.
+HT: HA ORDINATO UN CAPPUCCINO ALLE 22. È STATO PROCESSATO ⚖️
+HB: IL CAPPUCCINO DOPO CENA È REATO?
+L: UGO | solemn | Silenzio in aula! Si apre il processo.
+L: CORNELIO | solemn | L'imputato, alle ventidue, dopo una pizza, ha ordinato… un cappuccino.
+S: 0 | La Zia trattiene il fiato, mano sul cuore. Colpo di musica drammatica.
+L: ZIA | dramatically | Vostro onore, il latte sopra la pizza! È un crimine contro lo stomaco!
+L: MARCO | defensive | Avevo freddo! E mi piace!
+L: UGO | solemn | I fatti.
+T: I FATTI ⚖️
+L: UGO | | Primo: nessuna legge vieta il cappuccino dopo le undici. È un'abitudine.
+L: UGO | | Secondo: il cappuccino è una colazione. Latte e caffè sono quasi un pasto: dopo mangiato, si prende il caffè.
+L: UGO | | Terzo: nel resto del mondo lo bevono a tutte le ore. E stanno benissimo.
+L: ZIA | outraged | Obiezione!
+L: UGO | deadpan | Respinta.
+S: 1 | Ugo batte il pressino sul bancone.
+L: UGO | solemn | La corte assolve l'imputato. Pena: domattina, cappuccino e cornetto. Come si deve.
+L: CORNELIO | excited | Allora un cappuccino pure a me!
+L: UGO | stern | Tu no. Tu sei di turno.
+F: 0 | Ugo si toglie l'aria da giudice e guarda in camera.
+L: UGO | | Da Dantès il cappuccino si ordina a qualsiasi ora: siamo aperti H24. E voi: colpevole o innocente?
+T: COLPEVOLE O INNOCENTE? SCRIVETELO NEI COMMENTI 👇
+V: Sì. Non esiste nessuna regola scritta: in Italia il cappuccino si beve soprattutto a colazione per abitudine, perché latte e caffè insieme sono considerati quasi un pasto.
+
+@@ 08
+RUB: Tipi da bar #3
+TIT: Il cliente delle 3 di notte
+TIPO: Storia che fa sorridere (e commuove un po')
+CHI: Ugo, Cornelio, Raffaele (infermiere, 40 anni, divisa azzurra sotto il giubbotto)
+DOVE: il bancone alle 3 di notte, fuori è buio
+PERCHE: È una storia breve che si manda a chi lavora di notte: e i video mandati in privato sono uno dei segnali che Instagram premia di più.
+H: L'orologio al neon segna le 3:00. La porta si apre, entra un filo di nebbia e una sagoma controluce. Cornelio si nasconde dietro il bancone e alza due grissini incrociati, come contro un vampiro.
+HT: CHI ENTRA AL BAR ALLE 3 DI NOTTE? 🌙
+HB: ALLE 3 DI NOTTE È ENTRATO LUI…
+L: CORNELIO | whispers | Ugo… a quest'ora entrano solo i vampiri.
+L: UGO | deadpan | Metti giù i grissini.
+S: 1 | La sagoma entra nella luce: è Raffaele, stanchissimo, la divisa da infermiere sotto il giubbotto.
+L: RAFFAELE | tired | Buonanotte… cioè, buongiorno. Un caffè, per favore.
+S: 0 | Prima che finisca la frase, Ugo gli ha già messo la tazzina davanti.
+L: RAFFAELE | warm | Grazie, Ugo. Grazie che siete aperti.
+L: CORNELIO | whispers | Come facevi a saperlo?
+L: UGO | softly | Tutte le notti, alle tre e cinque. Finisce il turno in ospedale: dodici ore in piedi.
+L: CORNELIO | confused | E col caffè poi dorme?
+L: RAFFAELE | laughs | Dopo dodici ore, dormirei pure sopra la macchina del caffè.
+S: 1 | Cornelio lo guarda, colpito. Prende dalla vetrina un cornetto caldo e glielo mette sul piattino.
+L: CORNELIO | softly | Questo glielo offro io. Per chi lavora quando gli altri dormono.
+L: RAFFAELE | touched | Ragazzo… grazie.
+L: UGO | deadpan | Bel gesto. Lo paghi tu, però.
+L: CORNELIO | resigned | …Lo sapevo.
+S: 1 | Raffaele esce salutando. La porta si chiude sul buio.
+L: CORNELIO | curious | E i vampiri?
+L: UGO | | Non esistono. Esistono gli infermieri, i camionisti, i fornai. Quelli che tengono accesa la notte.
+F: 0 | Ugo accende l'insegna al neon della vetrata.
+L: UGO | | Per loro, da Dantès la luce è sempre accesa. Aperti H24, a Frattocchie.
+T: QUANDO GLI ALTRI CHIUDONO, NOI ACCENDIAMO LE LUCI
+
+@@ 09
+RUB: Tipi da bar #4
+TIT: La guerra dell'«offro io»
+TIPO: Risata, con il caffè sospeso
+CHI: Ugo, Cornelio, la Zia Sfogliatella, il signor Peppe (80 anni)
+DOVE: il bancone e la cassa, di mattina
+PERCHE: L'«offro io» e la mossa del «vado in bagno» li ha fatti ogni italiano. Il finale con il caffè sospeso torna all'inizio: si riguarda.
+H: Due mani sbattono sul bancone sopra lo stesso scontrino. La Zia e Cornelio, naso contro naso.
+HT: LA GUERRA DELL'«OFFRO IO» ⚔️ (L'ABBIAMO FATTA TUTTI)
+HB: LA MOSSA SEGRETA PER PAGARE AL BAR 🤫
+L: CORNELIO+ZIA | shouting | Offro io!
+L: ZIA | firm | Cornè, metti via il portafoglio. Sei mio nipote.
+L: CORNELIO | firm | Zia, giù le mani dalla borsetta!
+S: 2 | Montaggio veloce: la Zia infila 20 euro nella tasca del grembiule di Cornelio; lui glieli rimette nella borsetta; lei glieli rimette in tasca.
+T: MOSSA 1: I SOLDI IN TASCA 💶
+L: ZIA | innocent | Vado un attimo in bagno.
+S: 1 | La Zia fa l'occhiolino alla camera e, invece del bagno, va dritta alla cassa.
+T: MOSSA 2: «VADO IN BAGNO» 🚻
+L: ZIA | whispers | Ugo, pago io. Lui non lo deve sapere.
+L: UGO | deadpan | Signora, è già pagato.
+L: ZIA | shocked | E da chi?!
+S: 0 | Ugo indica Cornelio, che sventola lo scontrino.
+L: CORNELIO | smug | Ho pagato appena sono entrato. Mossa tre.
+T: MOSSA 3: PAGARE PRIMA 😎
+S: 0 | La Zia sbatte due euro sul bancone.
+L: ZIA | indignant | E allora questi li tieni tu!
+L: UGO | | Facciamo così: con questi lascio un caffè sospeso.
+L: ZIA | proudly | È un'usanza di Napoli: paghi un caffè per chi arriva dopo, e magari non può permetterselo.
+T: CAFFÈ SOSPESO ☕ = UN CAFFÈ PAGATO PER CHI ARRIVA DOPO
+S: 1 | Entra il signor Peppe, 80 anni, che conta le monetine sul palmo.
+L: UGO | | Signor Peppe, il caffè oggi è già pagato.
+L: PEPPE | surprised | Ah sì? E da chi?
+L: CORNELIO+ZIA | shouting | Da me!
+L: PEPPE | laughs | Calma, calma. Allora stavolta offro io a voi.
+L: UGO | sighs | Si ricomincia.
+F: 0 | Ugo guarda in camera mentre, dietro di lui, Zia, Cornelio e il signor Peppe si contendono lo scontrino.
+L: UGO | | Da Dantès un caffè sospeso lo potete lasciare quando volete. Chi arriva dopo ringrazia.
+V: Il caffè sospeso è un'usanza napoletana: si paga un caffè in più, che il bar offre a chi arriva dopo e non può permetterselo. Dal 2010-2011 il 10 dicembre è la Giornata del caffè sospeso.
+C: Da Dantès si può lasciare davvero un caffè sospeso? Se no, il finale diventa: «Da Dantès, intanto, offre chi arriva primo alla cassa.»
+
+@@ 10
+RUB: Tipi da bar #5
+TIT: 5 amici, 5 ordini, niente penna
+TIPO: Risata, con un trucco da barista
+CHI: Ugo, Cornelio, cinque amici (riconoscibili da cappello, occhiali, barba, giacca rossa, chiavi della macchina)
+DOVE: il bancone all'ora dell'aperitivo
+PERCHE: «Come fa il barista a ricordare tutto?» incuriosisce chiunque. Il trucco del senso orario è quello vero dei camerieri, e il finale ricorda che chi guida non beve.
+H: Cinque amici arrivano al bancone tutti insieme e parlano tutti nello stesso momento. Cornelio, col blocchetto in mano, trema.
+HT: 5 AMICI, 5 ORDINI. IL BARISTA NON SCRIVE NIENTE 🤯
+HB: COME FA IL BARISTA A RICORDARE TUTTO?
+L: AMICI | shouting | Uno spritz! Per me una birra! Io un succo! Prosecco! Analcolico!
+L: CORNELIO | panicked | Piano! Uno alla volta! Ugo, passami una penna!
+L: UGO | calm | Niente penna. Guarda.
+S: 1 | Ugo indica il gruppo con il dito e gira in senso orario, partendo da quello che ha il portafoglio in mano.
+L: UGO | | Parti da chi paga e gira in senso orario. Ogni drink lo attacchi a una cosa che vedi.
+T: TRUCCO: PARTI DA CHI PAGA E GIRA IN SENSO ORARIO 🔁
+S: 1 | Primi piani veloci, con un'etichetta accanto a ogni amico.
+L: UGO | | Cappello: spritz. Occhiali: birra piccola. Barba: succo senza ghiaccio. Giacca rossa: prosecco. Chiavi della macchina: analcolico.
+S: 2 | Ugo serve i cinque drink nell'ordine giusto, in cinque secondi. Gli amici applaudono.
+L: CORNELIO | amazed | Ma come fai?
+L: UGO | | Trent'anni di bancone. E le chiavi della macchina le guardo sempre per prime.
+L: CAPPELLO | cheerfully | Anzi, sapete che c'è? Facciamo tutti spritz!
+S: 1 | Cornelio sviene su una pila di tovaglioli.
+L: UGO | calm | Quattro spritz. E un analcolico.
+L: CHIAVI | pleading | Dai, Ugo, uno solo…
+L: UGO | firm | Chi guida non cambia idea. Però il tuo è il più bello del tavolo.
+S: 0 | Ugo appoggia sul bancone un analcolico rosso, con la scorza d'arancia: gli altri lo guardano con invidia.
+F: 0 | Cornelio si rialza dalla pila di tovaglioli, ancora frastornato.
+L: CORNELIO | | L'aperitivo da Dantès ordinatelo come volete. Tanto Ugo si ricorda tutto.
+T: BEVI RESPONSABILMENTE · SE GUIDI, NON BERE
+V: Sì. Partire da un punto fisso e girare in senso orario è il metodo che usano camerieri e baristi per non sbagliare chi ha ordinato cosa.
+
+@@ 11
+RUB: Mercoledì romano #1
+TIT: Carbonara con la panna? Ugo sviene
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio, un cliente (40 anni, camicia a quadri)
+DOVE: la tavola calda di Dantès sulla Nettunense, a pranzo
+PERCHE: «La carbonara con la panna» è uno dei temi che fanno più commenti in Italia: chi è d'accordo, chi si arrabbia, chi tagga l'amico. Qui alla risata si aggiunge il trucco vero per avere la cremina senza panna.
+H: Il cliente, tranquillo, dice «con la panna». Ugo cade all'indietro al rallentatore su una pila di tovaglioli, con un coro d'opera.
+HT: HA CHIESTO LA CARBONARA CON LA PANNA 💀
+HB: LA CARBONARA CREMOSA SENZA PANNA: IL TRUCCO
+L: CLIENTE | | Per me una carbonara. Con la panna, che è più cremosa.
+S: 2 | Ugo sviene all'indietro, al rallentatore, su una pila di tovaglioli. Coro d'opera.
+L: CORNELIO | panicked | Ugo! Presto, il pecorino!
+S: 1 | Cornelio gli sventola sotto il naso un pezzo di pecorino. Ugo rinviene di colpo e si rimette in piedi.
+L: UGO | weakly | La cremina della carbonara non viene dalla panna. Viene dalla tecnica.
+T: MERCOLEDÌ ROMANO 🍝 · LA CARBONARA
+S: 0 | Il guanciale a listarelle sfrigola in padella, senza olio.
+L: UGO | | Uno: guanciale, non pancetta. Senza olio, finché è croccante. Il grasso non si butta: è oro.
+T: ① GUANCIALE, SENZA OLIO
+L: UGO | | Due: in una ciotola tuorli, pecorino romano e tanto pepe. Una crema densa.
+T: ② TUORLI + PECORINO + PEPE
+L: UGO | | Tre, il segreto: fuoco spento. Pasta nel guanciale, poi le uova e un goccio d'acqua di cottura.
+T: ③ FUOCO SPENTO
+S: 2 | Intanto Cornelio, alla padella accanto, versa le uova a fuoco alto: si rapprendono subito. Solleva con orgoglio un blocco compatto di spaghetti.
+L: CORNELIO | proudly | Fatto! È venuta bella compatta!
+L: UGO | deadpan | Quella è una frittata di spaghetti. Buona. Ma non è carbonara.
+S: 1 | La carbonara di Ugo, lucida e cremosa, arrotolata sulla forchetta in primo piano. Il cliente assaggia.
+L: CLIENTE | amazed | È cremosissima! Ma la panna dov'è?
+L: UGO | | Non c'è. C'è il fuoco spento.
+F: 0 | Ugo serve il piatto e guarda in camera. Dietro, Cornelio mangia la frittata di spaghetti direttamente dalla padella.
+L: UGO | | La carbonara così la trovi alla tavola calda di Dantès, sulla Nettunense. Senza panna. Giuro.
+V: Sì. Nella carbonara romana non c'è la panna: la crema la fanno i tuorli con il pecorino, l'acqua di cottura e il grasso del guanciale. Le uova si rapprendono intorno ai 65-70 °C: per questo si mescolano a fuoco spento, con il calore della pasta.
+
+@@ 12
+RUB: Mercoledì romano #2
+TIT: La cacio e pepe che ha vinto un premio
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio
+DOVE: la cucina della tavola calda, sulla Nettunense
+PERCHE: È una notizia vera che sorprende: dei fisici hanno vinto un premio studiando la cacio e pepe. In più risolve il problema dei grumi, che è capitato a tutti.
+H: Primo piano di una padella piena di grumi bianchi di formaggio, che Cornelio tira su con la forchetta come una gomma da masticare.
+HT: HANNO VINTO UN PREMIO SCIENTIFICO… CON LA CACIO E PEPE 🧪🧀
+HB: PERCHÉ LA TUA CACIO E PEPE FA I GRUMI?
+L: CORNELIO | sad | Ugo, la cacio e pepe mi è venuta… a palline.
+L: UGO | | Degli scienziati ci hanno vinto un premio. Hanno studiato proprio i tuoi grumi.
+T: PREMIO IG NOBEL PER LA FISICA 2025 🏆
+L: CORNELIO | proudly | Allora sono famoso!
+L: UGO | | Il pecorino, sopra i sessantacinque gradi, fa i grumi. Lo salva l'amido.
+S: 2 | Cornelio si mette gli occhialini da laboratorio e infila un termometro nella padella. Il numero sale.
+L: CORNELIO | dramatically | Sessantatré… sessantaquattro… sessantacinque… Grumo!
+T: 65 °C = GRUMO 🧀
+L: UGO | | Il trucco. Uno: pasta in poca acqua, così si riempie di amido.
+T: ① POCA ACQUA = TANTO AMIDO
+L: UGO | | Due: in una ciotola pecorino e un mestolo d'acqua di cottura tiepida. Mescoli: viene una crema.
+T: ② LA CREMA NELLA CIOTOLA
+L: UGO | | Tre: pepe tostato in padella, la pasta, e fuori dal fuoco la crema. Giri forte.
+T: ③ FUORI DAL FUOCO
+S: 1 | Ugo manteca: la pasta diventa lucida, con una crema liscia. Cornelio assaggia e sgrana gli occhi.
+L: CORNELIO | amazed | È una crema! Ugo, sei uno scienziato!
+L: UGO | deadpan | No. Sono romano. Gli scienziati ci sono arrivati dopo.
+F: 0 | Ugo impiatta la cacio e pepe e guarda in camera.
+L: UGO | | Se a casa ti viene a palline, la cacio e pepe te la facciamo noi da Dantès. Senza laurea in fisica.
+V: Sì. Nel 2025 un gruppo di fisici italiani ha vinto l'Ig Nobel per la fisica (il premio per le ricerche che prima fanno ridere e poi fanno pensare) con uno studio sulla cacio e pepe, pubblicato su Physics of Fluids. Il formaggio fa i grumi verso i 65 °C; nella loro ricetta l'amido è il 2-3% del peso del formaggio. L'acqua di cottura piena di amido fa lo stesso lavoro, in modo meno preciso.
+
+@@ 13
+RUB: Mercoledì romano #3
+TIT: Amatriciana: la guerra della cipolla
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio, la Zia Sfogliatella
+DOVE: la cucina della tavola calda, sulla Nettunense
+PERCHE: «Cipolla sì o no» divide l'Italia: è la domanda perfetta per far scrivere nei commenti. La Zia che si tuffa al rallentatore fa ridere, e il trucco del guanciale croccante è utile davvero.
+H: Cornelio alza una cipolla sopra la padella. Ugo e la Zia urlano «No!» e la Zia si tuffa al rallentatore per fermargli il braccio.
+HT: CIPOLLA NELL'AMATRICIANA: SÌ O NO? 🧅⚔️
+HB: L'ERRORE CHE AD AMATRICE NON TI PERDONANO
+L: UGO+ZIA | shouting | Nooo!
+L: CORNELIO | confused | Che c'è? Nonna la cipolla la metteva!
+L: ZIA | outraged | Nonna era di Napoli, Cornè!
+L: UGO | | Ad Amatrice la ricetta è scritta, ed è pure tutelata dall'Europa.
+T: AMATRICIANA TRADIZIONALE · SPECIALITÀ TUTELATA DALL'UE 🇪🇺
+L: UGO | | Guanciale, pecorino, pomodoro, vino bianco, pepe o peperoncino. La cipolla no. L'aglio nemmeno.
+T: ✅ GUANCIALE · PECORINO · POMODORO · VINO BIANCO · PEPE O PEPERONCINO · ❌ CIPOLLA · ❌ AGLIO
+L: CORNELIO | whispers | E la pancetta?
+L: UGO | deadpan | Guanciale. Sempre guanciale. E adesso il trucco.
+S: 1 | Il guanciale a listarelle rosola piano; una spruzzata di vino bianco sfrigola.
+L: UGO | | Guanciale a listarelle, rosolato piano, sfumato col vino. Poi lo togli dalla padella: così resta croccante.
+T: TRUCCO: TOGLI IL GUANCIALE E RIMETTILO ALLA FINE
+L: UGO | | Nel suo grasso cuoci il pomodoro. Alla fine pasta, guanciale e pecorino, fuori dal fuoco.
+S: 1 | La Zia assaggia, chiude gli occhi e si porta una mano al cuore.
+L: ZIA | moved | Questa sì. Questa è amatriciana.
+S: 2 | Cornelio, di nascosto in un angolo, affetta una cipolla e piange.
+L: CORNELIO | crying | Non piango per la cipolla. Piango perché avevo ragione.
+L: UGO+ZIA | deadpan | No.
+F: 0 | Ugo porta il piatto verso la camera.
+L: UGO | | L'amatriciana senza cipolla la trovi da Dantès, alla tavola calda sulla Nettunense. E voi, la cipolla la mettete?
+T: CIPOLLA SÌ O NO? SCRIVETELO NEI COMMENTI 👇
+V: Sì. Dal 2020 l'«Amatriciana tradizionale» è una STG (Specialità Tradizionale Garantita) registrata dall'Unione Europea: guanciale, pecorino, pomodoro e vino bianco, con pepe e/o peperoncino. Aglio, cipolla e pancetta non sono ammessi.
+
+@@ 14
+RUB: Mercoledì romano #4
+TIT: Come si ordina al bar come un romano
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio, Emily (turista inglese, 28 anni, zaino e cartina)
+DOVE: il bancone di mattina
+PERCHE: Le regole del bar italiano spiegate ai turisti girano tantissimo online, e gli italiani le condividono per ridere. Emily che alla fine parla romano è la sorpresa che fa riguardare il video.
+H: Emily, sorridente, chiede «a latte». Cornelio le mette davanti, tutto fiero, un bicchierone di latte freddo. Lei lo fissa.
+HT: SE IN ITALIA ORDINI «UN LATTE», SUCCEDE QUESTO 🥛😂
+HB: 5 REGOLE PER ORDINARE AL BAR COME UN ROMANO
+L: EMILY | English | A latte, please!
+L: CORNELIO | proudly | Ecco! Latte!
+L: EMILY | English | …Just milk?
+L: UGO | | Cinque regole, e nessuno capisce che sei turista.
+T: MERCOLEDÌ ROMANO · COME SI ORDINA AL BAR
+L: UGO | | Uno: «latte» è il latte. Se lo vuoi col caffè, chiedi un caffellatte, o un cappuccino.
+T: ① LATTE = SOLO LATTE 🥛
+L: UGO | | Due: non dire «espresso». Da noi si dice «un caffè». Che altro caffè vuoi che sia?
+T: ② ESPRESSO = «UN CAFFÈ»
+L: UGO | | Tre: ristretto è più corto, lungo ha più acqua, al vetro è nel bicchierino.
+T: ③ RISTRETTO · LUNGO · AL VETRO
+L: UGO | | Quattro: in tanti bar prima si paga alla cassa, poi si dà lo scontrino al bancone.
+T: ④ PRIMA LO SCONTRINO 🧾
+L: UGO | | Cinque: il caffè si beve al bancone, in piedi. Tre sorsi, e via.
+T: ⑤ AL BANCONE, IN TRE SORSI
+S: 1 | Emily esce. Rientra subito, occhiali da sole in testa, e si appoggia al bancone come una di casa.
+L: EMILY | Roman accent | Ao! Un caffè ar vetro e un cornetto, grazie!
+L: CORNELIO | shocked | È più romana de me!
+S: 1 | Cornelio si gira verso Ugo, tutto fiero, e prova a fare il turista.
+L: CORNELIO | excited | Uàn latte, plis!
+S: 1 | Ugo, senza dire niente, gli mette davanti un bicchiere di latte freddo.
+L: UGO | deadpan | Ecco. Latte.
+F: 0 | Emily e Cornelio brindano: lei con il caffè al vetro, lui con il bicchiere di latte.
+L: UGO | | Da Dantès capiamo tutte le lingue. Pure il romano.
+V: Sì. In Italia «latte» è solo latte, e al bar l'espresso si chiama «un caffè». In molti bar si paga prima alla cassa e si consegna lo scontrino al bancone; il caffè si beve in piedi, e al tavolo spesso costa di più.
+
+@@ 15
+RUB: Mercoledì romano #5
+TIT: La pizza rossa a ogni ora
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio, un operaio, una studentessa, un impiegato, una nonna con il nipotino, un ragazzo
+DOVE: il bancone e la vetrina della pizza rossa, a ore diverse
+PERCHE: È un'abitudine romana che fa sorridere chi la vive e stupisce chi non è di Roma. Il trucco della padella con il coperchio è utilissimo e si salva.
+H: Ore 7:00. Un operaio addenta la pizza rossa tra un sorso di caffè e l'altro. Primo piano della faccia sconvolta di Cornelio.
+HT: A ROMA LA PIZZA ROSSA SI MANGIA… A COLAZIONE? 🍕☕
+HB: IL TRUCCO PER SCALDARE LA PIZZA SENZA FARLA DIVENTARE GOMMA
+L: CORNELIO | shocked | Pizza rossa? Alle sette di mattina?!
+L: OPERAIO | chewing | E quando la devo mangiare? Alle sette attacco a lavorare.
+L: UGO | | A Roma la pizza rossa ha un orario solo: sempre.
+S: 1 | Ore 10:30. Una studentessa con lo zaino addenta la sua fetta.
+T: 🕥 10:30 · MERENDA
+L: STUDENTESSA | cheerfully | Merenda, tra una lezione e l'altra.
+S: 0 | Ore 13:00. Un impiegato con la cravatta piega la fetta in due.
+T: 🕐 13:00 · PRANZO
+L: IMPIEGATO | hurried | Pranzo in cinque minuti.
+S: 0 | Ore 17:00. Una nonna con il nipotino, che ha i baffi di pomodoro.
+T: 🕔 17:00 · DOPO SCUOLA
+L: NONNA | warm | Per il nipote, dopo la scuola.
+S: 0 | Ore 2:00. Un ragazzo in camicia, dopo la serata, alza due dita.
+T: 🕑 2:00 · DOPO LA SERATA
+L: RAGAZZO | excited | Due rosse! Alle due di notte!
+S: 1 | Cornelio mette una fetta nel microonde. La tira fuori: si allunga come un elastico.
+L: CORNELIO | proudly | Quella che avanza la scaldo al microonde!
+L: UGO | deadpan | Quella è una gomma da masticare al pomodoro.
+S: 1 | Ugo mette una padella sul fuoco e ci appoggia una fetta.
+L: UGO | | Il trucco: padella calda, la pizza dentro, coperchio sopra. Due minuti a fuoco medio. Sotto torna croccante, sopra resta morbida.
+T: TRUCCO: PADELLA + COPERCHIO, MAI IL MICROONDE
+S: 1 | Cornelio morde: si sente il «crunch».
+L: CORNELIO | amazed | Croccante! Come appena sfornata!
+F: 0 | Ugo mette una teglia di pizza rossa in vetrina. L'orologio al neon gira velocissimo.
+L: UGO | | La pizza rossa la trovi da Dantès: a colazione, a pranzo, a merenda… e alle tre di notte. Siamo aperti H24.
+V: Sì. A Roma la pizza rossa si mangia a tutte le ore, anche a colazione. In padella con il coperchio il fondo torna croccante e il vapore ammorbidisce la parte sopra; il microonde invece la rende gommosa.
+C: La pizza rossa c'è anche di notte? E in tutte e due le sedi?
+
+@@ 16
+RUB: Miti da sfatare #1
+TIT: Il caffè dopo pranzo fa digerire?
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio
+DOVE: il bancone dopo pranzo
+PERCHE: Lo dicono tutti e quasi nessuno sa se è vero: la risposta incuriosisce. Cornelio dopo tre caffè è la parte che fa ridere.
+H: Cornelio, dopo tre piatti, si allenta la cintura appoggiato al bancone e chiede tre caffè con le dita.
+HT: IL CAFFÈ FA DIGERIRE? 🤔 LA VERITÀ
+HB: PERCHÉ DOPO PRANZO PRENDI IL CAFFÈ?
+L: CORNELIO | tired | Ugo, tre caffè. Devo digerire carbonara, amatriciana e tiramisù.
+L: UGO | deadpan | Tre caffè? Per digerire? Sfatiamo un mito.
+T: MITI DA SFATARE · IL CAFFÈ DIGESTIVO
+L: UGO | | Il caffè non digerisce al posto tuo. Però sveglia lo stomaco: più succhi gastrici e più bile.
+L: UGO | | Per questo ti senti meno pesante. È una spinta, non una magia.
+T: ✅ AIUTA UN PO' · ❌ NON È UN DIGESTIVO
+L: CORNELIO | excited | Allora con tre caffè la spinta è tripla!
+S: 3 | Montaggio accelerato: Cornelio, agitatissimo, pulisce tutto a velocità doppia, impila le tazzine in ordine di colore, conta i cornetti.
+L: CORNELIO | hyper | Ho pulito tutto! Tazzine in ordine di colore! Ho contato i cornetti: centoventi!
+L: UGO | deadpan | Ne avevamo cento.
+L: UGO | | Uno basta. E con bruciore o reflusso, il caffè può peggiorarli.
+T: UN CAFFÈ BASTA ☕ (NON TRE)
+L: UGO | | Il vero trucco per digerire? Dieci minuti a piedi. Valgono più di tre tazzine.
+T: TRUCCO: 10 MINUTI A PIEDI 🚶
+S: 1 | Cornelio si toglie il grembiule e scatta verso la porta.
+L: CORNELIO | shouting | Allora passeggio! Fino a Napoli!
+F: 0 | La porta si chiude. Ugo asciuga una tazzina e guarda in camera.
+L: UGO | | Il caffè dopo pranzo da Dantès: uno, fatto bene. Se ne volete tre, ve li diamo in tre giorni.
+V: In parte. Il caffè stimola i succhi gastrici, la bile e il movimento dell'intestino, quindi aiuta un po', ma non è un digestivo. Con bruciore o reflusso può peggiorare i sintomi. Una breve passeggiata dopo mangiato aiuta la digestione.
+
+@@ 17
+RUB: Miti da sfatare #2
+TIT: Il decaffeinato non è caffè?
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio
+DOVE: il bancone alle 3 di notte
+PERCHE: Il formato «scherzo al collega» funziona benissimo, e qui lo scherzo si ribalta due volte. Dentro c'è la risposta vera su come si fa il decaffeinato.
+H: L'orologio al neon segna le 3:00. Cornelio, chinato dietro la macchina, scambia di nascosto la tazzina di Ugo e sussurra in camera.
+HT: HO DATO IL DECAFFEINATO AL BARISTA, SENZA DIRGLIELO 😈
+HB: IL DECAFFEINATO È CAFFÈ? LA RISPOSTA TI SORPRENDE
+L: CORNELIO | whispers | Sono le tre. Ho dato il decaffeinato a Ugo. Vediamo se si addormenta.
+S: 2 | Ugo beve il caffè. Poi pulisce il bancone canticchiando, pieno di energia. Cornelio lo spia da dietro la vetrina.
+L: CORNELIO | confused | Ma… non si addormenta?
+L: UGO | deadpan | Volevi darmi il decaffeinato.
+L: CORNELIO | busted | E come?!
+L: UGO | deadpan | Ti ho visto. Sei in un video.
+L: CORNELIO | defensive | Tanto il decaffeinato non è caffè! È acqua marrone!
+L: UGO | | Sbagliato. È caffè: stesso chicco, stessa tostatura. La caffeina la tolgono dal chicco ancora verde, prima di tostarlo.
+T: STESSO CHICCO ☕ MENO CAFFEINA
+L: UGO | | Ne resta pochissima: al massimo lo zero virgola uno per cento.
+T: DECAFFEINATO: MASSIMO 0,1% DI CAFFEINA
+S: 1 | Cornelio prende la sua tazzina e la beve tutta d'un fiato.
+L: CORNELIO | yawning | Va be'. Io intanto mi sveglio col mio caffè.
+S: 2 | Passano pochi secondi. A Cornelio si chiudono gli occhi; si appoggia alla macchina.
+L: CORNELIO | sleepy | Strano… ho ancora più sonno.
+L: UGO | deadpan | Ho cambiato le tazzine. Il decaffeinato l'hai bevuto tu.
+F: 0 | Cornelio si addormenta in piedi. Ugo gli mette addosso un tovagliolo come una coperta e guarda in camera.
+L: UGO | | Da Dantès il decaffeinato si fa con la stessa cura del caffè. Per chi alle tre di notte vuole dormire.
+V: Sì. La caffeina si toglie dai chicchi ancora verdi, prima della tostatura. Nel caffè decaffeinato ne resta al massimo lo 0,1%: in una tazzina pochi milligrammi, contro i 50-120 di un espresso normale. Il sonno di Cornelio è solo la battuta: il decaffeinato non fa addormentare.
+
+@@ 18
+RUB: Miti da sfatare #3
+TIT: Cornetto, brioche o croissant?
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio, Ambrogio (milanese, 35 anni, completo e auricolare), Camille (francese, 30 anni, basco)
+DOVE: il bancone di mattina, la vetrina dei cornetti
+PERCHE: La guerra dei nomi tra Nord e Sud fa commentare tutti: ognuno vuole dire come lo chiamano a casa sua. Il trucco per riconoscere un cornetto fatto bene è utile e veloce.
+H: Ambrogio chiede «una brioche». Cornelio, sicuro di sé, gli serve una brioche siciliana col tuppo. Ambrogio la guarda come un oggetto misterioso.
+HT: CORNETTO O BRIOCHE? NORD E SUD NON SI CAPISCONO 🥐
+HB: CORNETTO E CROISSANT NON SONO LA STESSA COSA
+L: AMBROGIO | Milanese accent | Una brioche e un caffè, grazie.
+L: CORNELIO | proudly | Ecco la brioche!
+L: AMBROGIO | confused | Ma no, la brioche! Quella lì!
+L: CORNELIO | offended | Quello è un cornetto!
+L: CAMILLE | French accent | Excusez-moi… c'est un croissant.
+S: 1 | Musica da western. Ambrogio, Cornelio e Camille si fissano a turno, con le mani sopra la vetrina come pistoleri.
+L: UGO | | Fermi tutti. Avete ragione tutti e tre. Più o meno.
+T: MITI DA SFATARE · CORNETTO, BRIOCHE O CROISSANT?
+L: UGO | | Il croissant è francese: tanto burro e niente uova nell'impasto. Si sbriciola.
+T: 🇫🇷 CROISSANT: TANTO BURRO, NIENTE UOVA
+L: UGO | | Il cornetto è italiano: con le uova, più morbido e più dolce. A Milano lo chiamano brioche.
+T: 🇮🇹 CORNETTO = «BRIOCHE» A MILANO
+L: UGO | | E in Sicilia la brioche è questa: tonda, col tuppo, da inzuppare nella granita.
+T: SICILIA: LA BRIOCHE COL TUPPO
+S: 1 | Ugo apre un cornetto in due davanti alla camera: dentro si vedono gli strati.
+L: UGO | | Per riconoscerne uno buono: aprilo. Dentro deve avere gli strati, come un alveare. Compatto come un panino? No.
+T: TRUCCO: DENTRO A STRATI, COME UN ALVEARE 🐝
+S: 2 | Mentre tutti ascoltano, Cornelio si mangia di nascosto il cornetto, la brioche e il croissant.
+L: AMBROGIO | confused | E allora come si chiama?
+L: CORNELIO | chewing | Io li chiamo… finiti.
+F: 0 | I tre guardano la vetrina vuota. Ugo tira fuori una teglia appena sfornata.
+L: UGO | | Cornetto, brioche o croissant: da Dantès chiamalo come vuoi, basta che lo prendi caldo.
+T: VOI COME LO CHIAMATE? SCRIVETELO NEI COMMENTI 👇
+V: Sì. Il croissant francese è una sfoglia con tanto burro, di solito senza uova nell'impasto; il cornetto italiano ha le uova, più zucchero ed è più morbido. A Milano il cornetto si chiama «brioche»; in Sicilia la brioche col tuppo si mangia con la granita. Gli strati ad alveare dentro sono il segno di una buona sfogliatura.
+
+@@ 19
+RUB: Miti da sfatare #4
+TIT: Ristretto o lungo: quale ti sveglia di più?
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio, la Zia Sfogliatella
+DOVE: il bancone di sera
+PERCHE: È un quiz: chi guarda risponde nella sua testa e resta fino alla fine per sapere se ha indovinato. La risposta sorprende quasi tutti.
+H: Due tazzine sul bancone, con i numeri al neon 1 e 2 sopra. La mano della Zia esita tra le due.
+HT: QUALE TI SVEGLIA DI PIÙ? 1️⃣ O 2️⃣ (RISPOSTA ALLA FINE)
+HB: IL RISTRETTO È PIÙ FORTE? NO.
+L: ZIA | firm | Cornè, un ristretto. Ma ristretto ristretto, che stanotte devo stare sveglia.
+L: CORNELIO | proudly | Giusto, zia! Più è corto, più è forte!
+L: UGO | deadpan | Sicuro?
+L: UGO | | Gioco: quale ha più caffeina? Uno, il ristretto. Due, il lungo. Avete tre secondi.
+T: 1️⃣ RISTRETTO · 2️⃣ LUNGO
+S: 3 | Ticchettio dell'orologio. La Zia e Cornelio ci pensano; a schermo il conto alla rovescia 3, 2, 1.
+L: CORNELIO | shouting | Uno! Il ristretto! Si sente che è più forte!
+L: UGO | | Si sente di più, ma ha meno caffeina. Più acqua passa nel caffè, più caffeina si porta via.
+T: ✅ IL LUNGO HA PIÙ CAFFEINA
+L: ZIA | shocked | Quindi per cinquant'anni ho bevuto il caffè sbagliato?!
+L: UGO | | Dipende. Lei il ristretto lo prende per il gusto o per stare sveglia?
+L: ZIA | proudly | Per il gusto. Sveglia ci sto da sola.
+L: CORNELIO | excited | Allora a me un lungo lunghissimo!
+S: 1 | Ugo gli mette davanti una tazzona piena fino all'orlo.
+L: UGO | deadpan | Ecco. In America questo lo chiamano caffè.
+F: 0 | La Zia si gusta il suo ristretto; Cornelio cerca di sollevare la tazzona con due mani.
+L: UGO | | Ristretto o lungo, da Dantès lo facciamo come serve a te. Anche alle tre di notte.
+V: Sì, a parità di miscela e di dose: nel lungo passa più acqua e si estrae più caffeina, anche se il gusto è meno intenso. Conta anche la miscela: la robusta ha circa il doppio della caffeina dell'arabica.
+
+@@ 20
+RUB: Miti da sfatare #5
+TIT: Il latte vegetale si monta?
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio
+DOVE: il bancone di mattina, la lancia del vapore
+PERCHE: È una domanda frequentissima, al bar e a casa. La classifica si ricorda subito, e Cornelio che diventa vegano con il cornetto alla crema in mano chiude con una risata.
+H: Il latte di mandorla nella lattiera fa bolle enormi, che si sgonfiano in un attimo. Cornelio le guarda con gli occhi lucidi.
+HT: IL LATTE VEGETALE SI MONTA? 🌱 SÌ, MA NON TUTTO
+HB: QUALE LATTE VEGETALE FA LA SCHIUMA MIGLIORE?
+L: CORNELIO | heartbroken | Ugo… il latte di mandorla non mi vuole bene.
+L: UGO | | Non è colpa tua. È una questione di proteine.
+T: MITI DA SFATARE · IL LATTE VEGETALE
+L: UGO | | La schiuma la tengono su le proteine e un po' di grassi. Il latte di mucca ne ha tanti. Quelli vegetali, dipende.
+S: 1 | Ugo mette in fila tre lattiere con le etichette: soia, avena, mandorla.
+L: UGO | | Soia: tante proteine, monta bene. Avena «barista»: la più cremosa, perfetta per disegnare. Mandorla e riso: bolle grandi che spariscono.
+T: ✅ SOIA E AVENA «BARISTA» · ❌ MANDORLA E RISO
+L: UGO | | Il trucco: cerca la scritta «barista» sulla confezione. Fredde di frigo, e non scaldarle troppo.
+T: TRUCCO: CERCA LA SCRITTA «BARISTA» 🔍
+S: 1 | Cornelio torna con una bottiglietta presa dal bagno.
+L: CORNELIO | excited | Ugo, ho un'idea! Monto il latte detergente!
+L: UGO | deadpan | Quello è per il viso, Cornelio.
+S: 2 | Ugo monta la bevanda all'avena e versa: sul cappuccino compare un cuore perfetto.
+L: CORNELIO | moved | Un cuore! Da oggi sono vegano!
+L: UGO | deadpan | Con il cornetto alla crema in mano?
+S: 1 | Cornelio nasconde il cornetto dietro la schiena.
+F: 0 | Ugo porge il cappuccino all'avena verso la camera.
+L: UGO | | Il cappuccino con il latte vegetale, fatto bene? Chiedilo al bancone di Dantès.
+V: Sì. La schiuma sta su grazie alle proteine e ai grassi. Le bevande di soia e quelle di avena in versione «barista» montano bene; mandorla e riso, con poche proteine, fanno bolle grandi che si smontano presto. Meglio partire da fredde e non scaldarle oltre i 60 °C circa.
+C: Al bancone avete bevande vegetali (soia, avena)? Se no, il finale diventa: «Da Dantès il cappuccino è con il latte vero. Il cuore, invece, lo fa Ugo.»
+
+@@ 21
+RUB: Turno di notte #1
+TIT: 5 frasi che senti solo in un bar aperto alle 3
+TIPO: Risata, con un finale che scalda
+CHI: Ugo, Cornelio, una ragazza elegante con i tacchi in mano, un uomo in giacca, uno studente, un signore spettinato, un camionista
+DOVE: il bancone di notte, l'orologio al neon
+PERCHE: È un elenco in cui ci si riconosce: chi lavora o esce di notte lo manda subito agli amici. L'ultima frase è dolce e lascia un bel ricordo del bar.
+H: L'orologio al neon segna le 3:00. La porta si spalanca. Cornelio si gira verso la camera e sussurra.
+HT: 5 FRASI CHE SENTI SOLO IN UN BAR APERTO ALLE 3 DI NOTTE 🌙
+HB: POV: LAVORI IN UN BAR APERTO H24
+L: CORNELIO | whispers | Bar aperto H24, turno di notte. Ecco le frasi che senti solo qui.
+S: 0 | Ore 3:05. Entra una ragazza elegante, con i tacchi in mano.
+T: 1. «SIETE APERTI? DAVVERO?»
+L: RAGAZZA | surprised | Siete aperti? …Davvero?
+L: UGO | deadpan | Sempre. Ventiquattr'ore su ventiquattro.
+S: 0 | Ore 3:20. Un uomo in giacca, agitatissimo.
+T: 2. «AVETE QUALCOSA CHE SEMBRI UN REGALO?»
+L: UOMO | panicked | Avete qualcosa che sembri un regalo? Oggi è il mio anniversario. Cioè, ieri.
+S: 1 | Ugo gli porge una scatola di cornetti con un fiocco rosa.
+L: UGO | | Dodici cornetti, fiocco rosa. Funzionano sempre.
+S: 0 | Ore 3:45. Uno studente con le occhiaie e un libro sotto il braccio.
+T: 3. «DOMANI HO L'ESAME»
+L: STUDENTE | tired | Un caffè doppio. Domani ho l'esame.
+L: UGO | deadpan | Domani? Sono le quattro. È già oggi.
+S: 1 | Lo studente si accascia sul libro.
+S: 0 | Ore 4:10. Un signore spettinato, con lo sguardo perso.
+T: 4. «SCUSATE, CHE GIORNO È?»
+L: SIGNORE | confused | Scusate… che giorno è?
+L: CORNELIO | proudly | Martedì!
+L: UGO | deadpan | Mercoledì.
+L: CORNELIO | shocked | Già?!
+S: 0 | Ore 4:40. Un camionista con il cappellino e le chiavi del camion in mano.
+T: 5. «GRAZIE CHE CI SIETE» ❤️
+L: CAMIONISTA | warm | Un caffè e via, che ho ancora trecento chilometri. Grazie che ci siete.
+S: 1 | Il camionista esce. Cornelio e Ugo restano un attimo in silenzio.
+L: CORNELIO | softly | Questa è la mia preferita.
+L: UGO | softly | Anche la mia. Non dirlo a nessuno.
+F: 0 | Ugo accende l'insegna al neon della vetrata.
+L: UGO | | Da Dantès, quando gli altri chiudono, noi accendiamo le luci. Aperti H24, a Frattocchie.
+T: E VOI? LA FRASE PIÙ STRANA SENTITA DI NOTTE? 👇
+
+@@ 22
+RUB: Turno di notte #2
+TIT: Alle 5 di mattina: colazione o cena?
+TIPO: Risata, con un trucco per chi lavora di notte
+CHI: Ugo, Cornelio, Bruno (vigilante, 50 anni, a fine turno), Ciro (muratore, 45 anni, a inizio turno)
+DOVE: il bancone alle 5 di mattina, fuori è ancora buio
+PERCHE: È un dibattito senza una risposta giusta: tutti vogliono dire la loro nei commenti. Chi fa i turni si riconosce e lo manda ai colleghi.
+H: Ore 5:00. Nella vetrina è rimasto un solo cornetto. Le mani di Bruno e di Ciro ci arrivano nello stesso momento.
+HT: ALLE 5 DI MATTINA IL CORNETTO È COLAZIONE O CENA? 🥐🌙☀️
+HB: LA DOMANDA CHE DIVIDE IL BANCONE ALLE 5
+L: BRUNO | tired | Un cornetto e una camomilla. Per me è la cena: ho staccato adesso.
+L: CIRO | energetic | Un cornetto e un caffè doppio. Per me è la colazione: attacco adesso.
+L: BRUNO | firm | Io non ho ancora dormito: è ancora ieri.
+L: CIRO | firm | Io ho dormito: è già oggi.
+S: 1 | Cornelio, con lo scontrino in mano, guarda prima l'uno e poi l'altro.
+L: CORNELIO | confused | Ugo… sullo scontrino scrivo colazione o cena?
+L: UGO | | Alle cinque ci sono due fusi orari: chi stacca e chi attacca.
+T: 🌙 CHI STACCA · ☀️ CHI ATTACCA
+L: UGO | | Se fai la notte, il caffè prendilo a inizio turno. Alla fine no, se no non dormi.
+T: TRUCCO: SE FAI LA NOTTE, IL CAFFÈ A INIZIO TURNO ☕
+L: BRUNO | | Infatti: camomilla.
+S: 2 | Ugo sforna una teglia di cornetti caldi. Vapore e profumo: Bruno e Ciro si girano insieme.
+L: UGO | | Calma, sono appena usciti. Uno per la cena, uno per la colazione.
+S: 1 | Cornelio ne prende un terzo e lo addenta.
+L: CORNELIO | chewing | E questo è mio. Ho attaccato alle dieci: è pranzo.
+L: UGO | deadpan | Tre fusi orari.
+F: 0 | Bruno e Ciro brindano: camomilla contro caffè doppio.
+L: UGO | | Colazione o cena, da Dantès il cornetto caldo c'è a tutte le ore. Voi che dite?
+T: COLAZIONE O CENA? SCRIVETELO NEI COMMENTI 👇
+V: Il consiglio è giusto: la caffeina resta in circolo per diverse ore, quindi chi lavora di notte fa meglio a prenderla a inizio turno e non verso la fine, per riuscire a dormire dopo.
+
+@@ 23
+RUB: Turno di notte #3
+TIT: Il barista che indovina l'ordine
+TIPO: Risata, con un trucco da barista
+CHI: Ugo, Cornelio, tre clienti (una donna in tuta, un uomo in giacca, un ragazzo con gli occhiali da sole), la Zia Sfogliatella
+DOVE: il bancone, dalla mattina presto alla notte
+PERCHE: «Il barista che legge nel pensiero» incuriosisce, e la spiegazione è vera: chi lavora al bancone osserva. Il finale con la Zia imprevedibile fa ridere.
+H: Ugo con gli occhi chiusi e due dita sulla tempia, come un mago. Cornelio gli sventola davanti un cornetto: è la posta della scommessa.
+HT: IL BARISTA CHE LEGGE NEL PENSIERO 🔮☕
+HB: IL BARISTA SA COSA ORDINI PRIMA DI TE. ECCO COME
+L: CORNELIO | challenging | Scommettiamo un cornetto? Non indovini cosa ordina il prossimo.
+L: UGO | deadpan | Cappuccino senza cacao e cornetto vuoto.
+S: 0 | Entra una donna in tuta, con la borsa della palestra.
+L: CLIENTE 1 | cheerfully | Buongiorno! Cappuccino senza cacao e cornetto vuoto.
+L: CORNELIO | shocked | Fortuna! Il prossimo!
+S: 1 | Entra un uomo in giacca con le chiavi in mano. Fuori, la macchina con il motore acceso.
+L: UGO | deadpan | Ristretto. Lo beve in piedi e scappa.
+L: CLIENTE 2 | hurried | Un ristretto al volo, grazie!
+S: 0 | Lo beve in un sorso, posa la tazzina ed è già fuori.
+S: 1 | Alle quattro di notte entra un ragazzo con gli occhiali da sole.
+L: UGO | | Occhiali da sole alle quattro: acqua frizzante e caffè doppio.
+L: CLIENTE 3 | hoarse | Acqua frizzante… e un caffè doppio.
+T: 3 SU 3 🔮
+L: CORNELIO | panicked | Come fai?!
+L: UGO | | Non leggo nel pensiero. Guardo tre cose: l'orario, le mani e la fretta.
+T: TRUCCO: ORARIO · MANI · FRETTA
+L: UGO | | E quasi tutti prendono sempre la stessa cosa: due volte che vieni, me lo ricordo.
+S: 1 | Entra la Zia Sfogliatella.
+L: CORNELIO | eager | Questa la indovino io! Zia: macchiato caldo!
+L: ZIA | firm | Una spremuta, un tè verde e un cornetto al pistacchio.
+L: UGO | softly | Lei no. Lei è imprevedibile.
+F: 0 | Cornelio, sconfitto, consegna il cornetto della scommessa a Ugo. Ugo lo passa alla Zia.
+L: UGO | | Da Dantès «il solito» te lo ricordiamo noi. Tu devi solo entrare.
+
+@@ 24
+RUB: Turno di notte #4
+TIT: Il primo turno di notte di Cornelio
+TIPO: Risata, con le regole di chi fa la notte
+CHI: Ugo, Cornelio, un cliente, la collega del mattino
+DOVE: il bancone dalle 22 alle 6, l'orologio al neon
+PERCHE: «8 ore in 50 secondi» si guarda fino alla fine per vedere come va a finire. La batteria che scende la capisce chiunque, e chi fa i turni si riconosce.
+H: Ore 22:00. Cornelio entra carichissimo, con il grembiule già allacciato. Accanto a lui, a schermo, una batteria al 100%.
+HT: IL MIO PRIMO TURNO DI NOTTE: 8 ORE IN 50 SECONDI 🔋
+HB: COSA TI SUCCEDE DOPO 8 ORE DI NOTTE DIETRO UN BANCONE
+L: CORNELIO | excited | Primo turno di notte! Sarà facilissimo!
+L: UGO | deadpan | Vedremo.
+S: 0 | Ore 22:30, batteria al 95%. Cornelio fa il giocoliere con le tazzine.
+T: 🔋 95% · 22:30
+L: CORNELIO | cheerfully | Tazzina a destra, tazzina a sinistra!
+S: 0 | Ore 1:00, batteria al 60%. Arriva un gruppo di ragazzi dopo la serata.
+T: 🔋 60% · 1:00
+L: CORNELIO | excited | Dieci cornetti, arrivano!
+S: 0 | Ore 2:30, batteria al 35%. Cornelio parla con la macchina del caffè.
+T: 🪫 35% · 2:30
+L: CORNELIO | tired | Tu mi capisci. Tu non dormi mai.
+S: 0 | Ore 3:30, batteria al 15%. Cornelio dorme in piedi, appoggiato alla scopa. Entra un cliente.
+T: 🪫 15% · 3:30
+L: CLIENTE | | Un caffè, per favore.
+L: CORNELIO | mumbling | Un caffè… vuoto… alla crema… col latte… di mamma…
+L: UGO | | Un caffè normale, signore. Lui è in pausa.
+S: 1 | Ugo si gira verso la camera, fresco come una rosa.
+L: UGO | | Regole della notte. Uno: il caffè forte all'inizio, non alla fine. Due: mangia leggero. Tre: alle tre non sederti mai. Se ti siedi, è finita.
+T: REGOLE DELLA NOTTE: ☕ CAFFÈ ALL'INIZIO · 🥗 LEGGERO · 🚶 NON SEDERTI
+S: 1 | Ore 5:00, batteria al 5%. Dalla vetrata entra la prima luce.
+T: 🪫 5% · 5:00
+L: CORNELIO | croaky | Ugo… il sole. Esiste ancora.
+S: 0 | Ore 6:00, batteria al 2%. Entra la collega del mattino, sorridente.
+T: 🪫 2% · 6:00
+L: COLLEGA | cheerfully | Buongiorno! Com'è andata la prima notte?
+L: CORNELIO | tired | Facilissima.
+S: 1 | Cornelio crolla a faccia in giù su una pila di pacchi di tovaglioli. La batteria va a zero.
+F: 0 | Ugo, ancora perfetto, si toglie il grembiule. Cornelio russa sui tovaglioli.
+L: UGO | | Trent'anni di notti. Il mio segreto? Il cornetto delle tre, da Dantès. Aperti H24.
+V: Sono i consigli che si danno a chi fa i turni di notte: la caffeina nella prima parte del turno, pasti leggeri, restare in movimento nelle ore più difficili, tra le 3 e le 5.
+
+@@ 25
+RUB: Turno di notte #5
+TIT: Il camionista dei due caffè
+TIPO: Storia che fa sorridere (e commuove un po')
+CHI: Ugo, Cornelio, Sandro (camionista, 60 anni, cappellino), Rita (sua moglie, 58 anni)
+DOVE: la sede della Nettunense di notte: le pompe, l'autolavaggio, i camion nel piazzale
+PERCHE: C'è un mistero fin dal primo secondo e la risposta arriva solo alla fine: si guarda tutto. È una storia tenera, di quelle che si mandano a qualcuno.
+H: Ore 3:40. Sandro, cappellino e giubbotto, al bancone. Beve il suo caffè; il secondo lo fa versare in un bicchiere da portare via.
+HT: DA 10 ANNI ORDINA DUE CAFFÈ E NE BEVE UNO. STANOTTE ABBIAMO SCOPERTO PERCHÉ 🚛
+HB: IL MISTERO DEL CAFFÈ DA PORTARE VIA
+L: SANDRO | warm | Ugo, il solito: due caffè. Uno qui, e uno da portare via.
+L: CORNELIO | whispers | Ugo… a chi lo porta?
+L: UGO | softly | Dieci anni, tutte le notti. Non gliel'ho mai chiesto.
+S: 1 | Le fantasie di Cornelio, in tre scenette: un fantasma nella cabina del camion; un gatto al volante; un agente segreto con gli occhiali scuri.
+L: CORNELIO | dramatically | Un fantasma? Un gatto che guida? Un agente segreto?
+L: CORNELIO | firm | Io lo seguo.
+S: 2 | Cornelio segue Sandro nel piazzale, nascondendosi dietro le pompe. Sandro bussa sulla cabina del camion: la tendina si apre e compare Rita, in pigiama e con i bigodini.
+L: RITA | annoyed | Era ora! Dieci anni che me lo porti freddo!
+L: SANDRO | defensive | Amore, io lo prendo caldo! Sei tu che ti svegli dopo mezz'ora!
+S: 0 | Rita si accorge di Cornelio, nascosto male dietro una pompa.
+L: RITA | | E tu chi sei?
+L: CORNELIO | busted | Io… sono il caffè. Cioè, il barista.
+L: RITA | | Ragazzo, di' al barista: il mio lo voglio col coperchio.
+S: 1 | Stacco al bancone: Ugo ha già in mano un bicchiere da asporto con il coperchio.
+L: UGO | | Lo sapevo da dieci anni. Aspettavo che lo chiedesse lei.
+T: TRUCCO: BICCHIERE CALDO + COPERCHIO SUBITO ☕
+L: CORNELIO | moved | Quindi era una storia d'amore.
+L: UGO | | Tutti i caffè delle tre lo sono.
+F: 0 | Il camion riparte nella notte. Rita saluta dal finestrino con il bicchiere col coperchio.
+L: UGO | | Per chi viaggia di notte, sulla Nettunense c'è sempre una luce accesa: Dantès.
+C: Avete i bicchieri da asporto con il coperchio per il caffè?
+
+@@ 26
+RUB: Aperitivo Academy #1
+TIT: Lo spritz perfetto e il mito del ghiaccio
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio, Davide (cliente furbetto, 30 anni)
+DOVE: il giardino con le lucine, sulla via Appia, all'ora dell'aperitivo
+PERCHE: Il video di una barista che spiegava perché «senza ghiaccio» non vuol dire più alcol ha fatto più di 7 milioni di visualizzazioni. Qui c'è la risposta, più la ricetta 3-2-1 che tutti vogliono salvare.
+H: Davide, con aria furba, ordina «senza ghiaccio». Ugo si blocca con la paletta del ghiaccio a mezz'aria e alza lentamente lo sguardo.
+HT: «SENZA GHIACCIO, COSÌ C'È PIÙ ALCOL»? NO. TI SPIEGO 🧊
+HB: LO SPRITZ PERFETTO IN 3 NUMERI: 3-2-1
+L: DAVIDE | sly | Uno spritz senza ghiaccio. Così c'è più roba.
+L: UGO | deadpan | Più roba?
+T: APERITIVO ACADEMY 🍊 · LO SPRITZ
+L: UGO | | Senza ghiaccio l'alcol è lo stesso: hai solo un drink caldo, o un bicchiere mezzo vuoto.
+L: UGO | | E il ghiaccio, tanto: tanti cubetti tengono freddo e si sciolgono piano. Pochi si sciolgono subito, e annacquano.
+T: TANTO GHIACCIO = MENO ACQUA 🧊
+L: DAVIDE | shocked | Quindi mi sono fregato da solo per anni?
+L: UGO | | La ricetta: tre, due, uno.
+S: 1 | Primo piano: il calice si riempie di ghiaccio.
+L: UGO | | Calice pieno di ghiaccio. Tre parti di prosecco, due di bitter, una di soda. Fetta d'arancia e una girata.
+T: 3 PROSECCO · 2 BITTER · 1 SODA
+S: 1 | Cornelio, al tavolo accanto, ha fatto il suo spritz: tanta soda e un dito di prosecco. Davide lo assaggia.
+L: CORNELIO | proudly | Il mio l'ho fatto uno, due, tre. È più ordinato!
+L: DAVIDE | disgusted | Sa di… acqua frizzante triste.
+L: UGO | deadpan | È lo spritz al contrario. Lo serviamo solo ai nemici.
+L: UGO | | E uno basta. Chi guida, invece, prende l'analcolico.
+T: BEVI RESPONSABILMENTE · SE GUIDI, NON BERE
+F: 0 | Ugo porge lo spritz perfetto verso la camera; dietro, le lucine del giardino.
+L: UGO | | Lo spritz tre-due-uno lo trovi da Dantès, nel giardino con le lucine sull'Appia.
+V: Sì. Il ghiaccio non toglie alcol: la dose è la stessa, cambia solo quanto è freddo e quanto è pieno il bicchiere; più ghiaccio vuol dire un drink più freddo e meno annacquato. La ricetta ufficiale IBA dello spritz è 90 ml di prosecco, 60 ml di bitter all'arancia e uno spruzzo di soda: circa 3-2-1. Nelle battute non si nominano marche.
+
+@@ 27
+RUB: Aperitivo Academy #2
+TIT: Il drink di chi guida
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio (stasera guida lui), Luca e Sara (i suoi amici)
+DOVE: il giardino con le lucine, sulla via Appia, all'ora dell'aperitivo
+PERCHE: Ribalta il messaggio «chi guida non beve»: invece della predica, il drink di chi guida diventa quello che tutti invidiano. Il trucco degli oli della buccia d'arancia è quello vero dei barman.
+H: Cornelio, con le chiavi della macchina in mano, fissa il suo bicchiere d'acqua del rubinetto mentre gli amici brindano. Sospira.
+HT: STASERA GUIDI TU? IL DRINK CHE TUTTI TI INVIDIERANNO 🚗🍹
+HB: IL TRUCCO DEI BARMAN PER UN ANALCOLICO «DA GRANDI»
+L: CORNELIO | sad | Stasera guido io. A me tocca l'acqua del rubinetto.
+L: UGO | | Chi guida non beve acqua triste. Guarda.
+T: APERITIVO ACADEMY · L'ANALCOLICO
+S: 1 | Ugo prende un bicchiere dal freezer e lo riempie di ghiaccio.
+L: UGO | | Uno: il bicchiere. Bello, freddo, pieno di ghiaccio. L'occhio beve per primo.
+T: ① BICCHIERE BELLO E FREDDO
+L: UGO | | Due: una base amara. Un bitter analcolico, o pompelmo rosa e acqua tonica. L'amaro lo fa sembrare un drink da grandi.
+T: ② UNA BASE AMARA
+S: 2 | Controluce: Ugo schiaccia una scorza d'arancia sopra il bicchiere e si vede lo spruzzo degli oli.
+L: UGO | | Tre, il trucco dei barman: schiacci la buccia d'arancia sopra il bicchiere. Escono gli oli, e il drink profuma.
+T: ③ GLI OLI DELLA BUCCIA D'ARANCIA ✨
+L: UGO | | Rametto di rosmarino. Fatto.
+S: 1 | Luca si sporge verso il bicchiere di Cornelio.
+L: LUCA | jealous | Ma che è quello? Lo voglio anch'io!
+S: 1 | Cornelio si mette l'elmo da legionario e protegge il bicchiere.
+L: CORNELIO | heroic | Fermo! Questo è il drink di chi guida! Indietro!
+L: SARA | | Ugo, ne fai altri due uguali?
+L: UGO | deadpan | Volentieri. Allora guidate voi?
+S: 1 | Silenzio. Luca e Sara si guardano.
+L: LUCA | quickly | Guido io!
+L: SARA | quickly | No, guido io!
+F: 0 | Cornelio, con l'elmo in testa, alza il suo analcolico verso la camera.
+L: CORNELIO | | Da Dantès chi guida beve bene lo stesso. Chiedete l'analcolico di Ugo!
+T: SE GUIDI, NON BERE 🚗
+C: Al bancone ci sono bitter analcolici, pompelmo rosa e acqua tonica?
+
+@@ 28
+RUB: Aperitivo Academy #3
+TIT: Il tagliere: il nostro contro quello di Cornelio
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio, una coppia di clienti
+DOVE: il giardino con le lucine, sulla via Appia, all'ora dell'aperitivo
+PERCHE: Il confronto «il nostro contro il suo» si capisce in un secondo, e le regole per un tagliere da ristorante sono facili da rifare a casa: si salvano.
+H: Due taglieri uno accanto all'altro. A sinistra quello di Ugo, ordinato e colorato. A destra quello di Cornelio: una forma intera di pecorino con un coltello piantato sopra e un salame intero.
+HT: IL TAGLIERE: IL NOSTRO 😍 VS QUELLO DI CORNELIO 😱
+HB: LA REGOLA DEL 3 PER UN TAGLIERE DA RISTORANTE
+L: CORNELIO | proudly | Ecco il tagliere per due!
+L: UGO | deadpan | Cornelio. È una forma intera di pecorino.
+L: CORNELIO | cheerfully | Così non finisce!
+T: APERITIVO ACADEMY 🧀 · IL TAGLIERE
+S: 1 | Ugo sposta il pecorino e comincia un tagliere nuovo.
+L: UGO | | Regola del tre: tre salumi, tre formaggi, tre cose croccanti. Grissini, olive, frutta secca.
+T: ① LA REGOLA DEL 3
+L: UGO | | I formaggi in senso orario, dal più delicato al più forte. Si mangiano in quell'ordine, così il forte non copre il delicato.
+T: ② DAL DELICATO AL FORTE, IN SENSO ORARIO 🔁
+L: UGO | | I salumi non si stendono: si piegano, a ventaglio o a rosa. Il tagliere sembra pieno, e si prendono con due dita.
+T: ③ SALUMI PIEGATI, NON STESI
+L: UGO | | E il segreto: i formaggi fuori dal frigo mezz'ora prima. Freddi non sanno di niente.
+T: ④ FORMAGGI FUORI DAL FRIGO 30 MINUTI PRIMA
+S: 2 | Cornelio piega il salame a fisarmonica e lo «suona», con tanto di musica.
+L: CORNELIO | proudly | A fisarmonica!
+L: UGO | deadpan | Quella non si suona.
+S: 1 | Ugo porta il tagliere alla coppia. Metà è già sparita: Cornelio ha le guance piene.
+L: CLIENTE | confused | Bello! Ma… non era per due?
+L: CORNELIO | chewing | Lo era. L'ho assaggiato. Per sicurezza.
+F: 0 | Ugo sostituisce il tagliere con uno intero e guarda in camera.
+L: UGO | | Il tagliere dell'aperitivo lo trovi da Dantès. Il mio, eh. Non il suo.
+C: Il tagliere c'è in tutte e due le sedi o solo sull'Appia?
+
+@@ 29
+RUB: Speciale Natale
+TIT: Il cappuccino con l'albero
+TIPO: Trucco del mestiere + risata
+CHI: Ugo, Cornelio, la Zia Sfogliatella
+DOVE: il bancone addobbato per Natale, l'albero all'ingresso
+PERCHE: A dicembre i video di Natale si condividono di più. Il disastro delle luci fa ridere in un secondo, e il trucco della mascherina per il cacao si rifà a casa.
+H: Cornelio, avvolto dalle luci di Natale dalla testa ai piedi, è incastrato nell'albero all'ingresso. Le lucine lampeggiano.
+HT: COME (NON) SI ADDOBBA UN BAR A NATALE 🎄😵
+HB: IL CAPPUCCINO CON L'ALBERO DI NATALE: IL TRUCCO
+L: CORNELIO | panicked | Ugo… le luci mi hanno addobbato.
+L: UGO | deadpan | Ti stanno bene. Lampeggi pure a tempo.
+S: 1 | Ugo stacca la spina e lo libera.
+L: UGO | | Ti insegno un addobbo che non si attacca addosso: il cappuccino con l'albero.
+T: SPECIALE NATALE 🎄 · IL CAPPUCCINO CON L'ALBERO
+L: UGO | | Uno: ritagli un albero da un cartoncino. È la tua mascherina.
+T: ① UNA MASCHERINA DI CARTONCINO
+L: UGO | | Due: la schiuma deve essere ferma e liscia. Se è piena di bolle, il cacao affonda.
+T: ② SCHIUMA LISCIA
+L: UGO | | Tre: mascherina sopra la tazza, cacao col colino, e la togli dritta, verso l'alto. Senza tremare.
+T: ③ CACAO COL COLINO, POI TOGLI DRITTO ⬆️
+S: 1 | Sulla schiuma compare un albero di Natale perfetto, di cacao.
+L: CORNELIO | excited | Ugo, ho un'idea! La mascherina gigante!
+S: 2 | Cornelio solleva un cartone enorme a forma di albero e spolvera il cacao con la paletta. Nuvola marrone. Quando si dirada, la Zia ha la faccia tutta color cacao.
+L: ZIA | firm | Cornè.
+L: CORNELIO | nervous | …Zia, sei diventata una renna.
+L: ZIA | sneezes | Etciù!
+S: 1 | Lo starnuto della Zia spara il cacao addosso a Ugo.
+L: UGO | deadpan | Buon Natale.
+S: 1 | La Zia guarda Cornelio, che ha ancora una lucina accesa sulla testa.
+L: ZIA | proudly | Comunque l'albero più bello del bar è lui.
+F: 0 | Ugo, con il cacao sulla faccia, porge il cappuccino con l'albero verso la camera.
+L: UGO | | Da Dantès Natale è H24: siamo aperti anche il 25. Il cappuccino con l'albero ve lo facciamo noi.
+C: Siete aperti il 25 dicembre? Se no, il finale diventa: «Il cappuccino con l'albero ve lo facciamo noi da Dantès, per tutte le feste.»
+
+@@ 30
+RUB: Speciale Befana
+TIT: La Befana dei cornetti
+TIPO: Risata, con una curiosità
+CHI: Ugo, Cornelio e la Zia Sfogliatella vestiti da Befana, i clienti del mattino
+DOVE: il bancone la mattina del 6 gennaio
+PERCHE: Il 6 gennaio la Befana è ovunque e il video si aggancia alla festa del giorno. Richiama anche le figuracce di Cornelio dei reel precedenti: chi segue la pagina le riconosce.
+H: 6 gennaio, ore 6:00. Cornelio arriva «in volo» a cavallo di una scopa, con scialle, gonna, fazzoletto in testa e un sacco pieno di cornetti.
+HT: QUEST'ANNO LA BEFANA PORTA I CORNETTI 🧹🥐
+HB: IL CARBONE DELLA BEFANA È FATTO DI… COSA?
+L: CORNELIO | cheerfully | La Befana vien di notte… con i cornetti caldi caldi!
+L: UGO | deadpan | Cornelio. Si vedono le scarpe da ginnastica.
+L: CORNELIO | whispers | Sst! Sono la Befana del bar. Ai buoni porto i cornetti!
+S: 2 | I clienti applaudono e prendono i cornetti dal sacco. Poi la porta si apre: entra la Zia, vestita da Befana anche lei.
+L: ZIA | dramatically | La Befana di questa famiglia sono io!
+L: CORNELIO+ZIA | shouting | Porto io!
+L: UGO | sighs | Pure a gennaio.
+S: 1 | La Zia tira fuori dalla borsetta un pezzo di carbone nero.
+L: ZIA | firm | E a te, Cornè, il carbone. Quest'anno hai fatto esplodere il latte, la carbonara a frittata e lo spritz al contrario.
+S: 2 | Flash veloci delle figuracce di Cornelio: la faccia piena di schiuma, la frittata di spaghetti, lo spritz al contrario.
+L: CORNELIO | sad | Il carbone…
+S: 1 | Cornelio lo morde, triste. Poi spalanca gli occhi.
+L: CORNELIO | amazed | Ma è buono!
+L: UGO | | Certo. Il carbone della Befana è zucchero: zucchero, un po' d'albume e colorante nero.
+T: CARBONE DOLCE = ZUCCHERO + ALBUME + COLORANTE 🖤
+L: CORNELIO | excited | Allora l'anno prossimo faccio il cattivo apposta!
+L: UGO+ZIA | deadpan | No.
+F: 0 | Ugo guarda in camera; dietro di lui, le due Befane si contendono la scopa.
+L: UGO | | La Befana passa una volta l'anno. I cornetti da Dantès, tutti i giorni, a tutte le ore.
+V: Sì. Il carbone dolce della Befana si fa con zucchero, un po' di albume e colorante alimentare nero: per questo è dolce e si sbriciola.

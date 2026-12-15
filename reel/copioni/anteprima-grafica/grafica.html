@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Anteprima grafica dei reel Dantès · versione 2</title>
+<style>
+@font-face { font-family: "Chewy"; src: url(../../shared/fonts/chewy-latin.woff2) format("woff2"); }
+@font-face { font-family: "Outfit"; src: url(../../shared/fonts/outfit-latin.woff2) format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Outfit"; src: url(../../shared/fonts/outfit-latin-ext.woff2) format("woff2"); font-weight: 100 900;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F; }
+@font-face { font-family: "Tilt Neon"; src: url(../../shared/fonts/tilt-neon-latin.woff2) format("woff2"); }
+
+:root {
+  --fondo: #0B0810; --rosa: #FF4DB8; --rosa-tenue: #F3A6D3; --ciano: #45E6FF;
+  --ambra: #FFB547; --viola: #A77BFF; --crema: #FFF6EC; --contorno: #1A0D14;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #141018; font-family: "Outfit", sans-serif; color: var(--crema); }
+
+/* Tavola: tre fotogrammi 9:16 affiancati, a metà grandezza. */
+#tavola { width: 1780px; padding: 36px 40px 44px; background: #141018; }
+#tavola h1 { margin: 0 0 4px; font: 800 40px "Outfit"; letter-spacing: .5px; }
+#tavola h1 b { color: var(--ambra); }
+#tavola p.sotto { margin: 0 0 26px; font: 500 22px "Outfit"; color: var(--rosa-tenue); }
+.fila { display: flex; gap: 40px; }
+.colonna { width: 540px; }
+.etichetta { font: 800 24px "Outfit"; letter-spacing: 1px; margin-bottom: 12px; }
+.etichetta span { color: var(--ciano); margin-right: 8px; }
+.nota { font: 500 18px/1.35 "Outfit"; color: rgba(255,246,236,.72); margin-top: 12px; }
+.mini { width: 540px; height: 960px; border-radius: 22px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,.6); }
+.frame { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--fondo); zoom: .5; }
+
+/* ---------- Ambiente del bar (sfondo comune) ---------- */
+.bar { position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 70% 38% at 50% 58%, rgba(255,140,60,.16), transparent 70%),
+    linear-gradient(180deg, #2a161b 0%, #1b0f15 42%, #0B0810 100%); }
+.mattoni { position: absolute; inset: 0 0 45% 0; opacity: .22;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(0,0,0,.85) 0 5px, transparent 5px 66px),
+    repeating-linear-gradient(90deg, rgba(0,0,0,.6) 0 5px, transparent 5px 150px);
+  -webkit-mask-image: linear-gradient(180deg, #000 10%, transparent 100%); }
+.mensola { position: absolute; right: -20px; width: 330px; height: 14px; border-radius: 4px;
+  background: linear-gradient(#6b4630, #2c1a12); box-shadow: 0 -40px 70px rgba(255,181,71,.22); }
+.bokeh { position: absolute; border-radius: 50%; filter: blur(3px); }
+.lampadina { position: absolute; top: 0; width: 4px; background: linear-gradient(#000, #4a3324); }
+.lampadina::after { content: ""; position: absolute; left: 50%; bottom: -78px; width: 58px; height: 82px;
+  transform: translateX(-50%); border-radius: 46% 46% 50% 50%;
+  background: radial-gradient(circle at 50% 62%, #fff8da 0 16%, #ffd27a 34%, rgba(255,170,70,.6) 58%, rgba(255,140,40,0) 72%);
+  box-shadow: 0 0 70px 34px rgba(255,170,70,.30), 0 0 190px 90px rgba(255,150,60,.14); }
+.lavagna { position: absolute; left: -70px; top: 720px; width: 360px; height: 470px; border-radius: 26px;
+  background: rgba(18,10,22,.9); border: 7px solid var(--rosa);
+  box-shadow: 0 0 14px var(--rosa), 0 0 60px rgba(255,77,184,.55), inset 0 0 26px rgba(167,123,255,.45); }
+.lavagna b { display: block; margin: 40px 0 0 100px; font: 400 66px "Tilt Neon"; color: var(--ciano);
+  text-shadow: 0 0 10px var(--ciano), 0 0 30px rgba(69,230,255,.7); }
+.lavagna i { display: block; margin: 18px 0 0 100px; font: 400 34px/1.6 "Tilt Neon"; font-style: normal;
+  color: var(--rosa-tenue); text-shadow: 0 0 10px rgba(243,166,211,.6); }
+.bancone { position: absolute; left: 0; right: 0; bottom: 0; height: 330px;
+  background: linear-gradient(180deg, #3a2418 0, #24160f 18px, #120a08 100%);
+  box-shadow: 0 -2px 0 rgba(255,181,71,.35), 0 -30px 80px rgba(0,0,0,.5); }
+.vignetta { position: absolute; inset: 0;
+  background: radial-gradient(ellipse 80% 64% at 50% 44%, rgba(11,8,16,0) 55%, rgba(11,8,16,.7) 100%); }
+
+/* Dove andrà il video con le persone vere */
+.video { position: absolute; left: 150px; right: 150px; top: 820px; height: 560px; border-radius: 44px;
+  border: 4px dashed rgba(255,246,236,.30); display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center;
+  font: 700 46px "Outfit"; color: rgba(255,246,236,.62); background: rgba(11,8,16,.25); }
+.video small { display: block; margin-top: 14px; font: 500 34px/1.3 "Outfit"; padding: 0 40px; color: rgba(255,246,236,.5); }
+
+/* ---------- Titolo del gancio, come nell'immagine di riferimento ---------- */
+.titolo { position: absolute; left: 0; right: 0; text-align: center; transform: rotate(-4deg);
+  filter: drop-shadow(0 0 28px rgba(255,181,71,.42)); }
+.riga { position: relative; font-family: "Chewy"; line-height: 1; letter-spacing: 2px; }
+.riga span { position: absolute; left: 0; right: 0; top: 0; white-space: nowrap; }
+.riga .dietro { color: var(--contorno); -webkit-text-stroke: 30px var(--contorno);
+  text-shadow: 0 16px 0 var(--contorno), 0 30px 34px rgba(0,0,0,.6); }
+.riga .davanti { color: transparent; -webkit-background-clip: text; background-clip: text; }
+.riga .luce { color: transparent; -webkit-background-clip: text; background-clip: text;
+  background-image: linear-gradient(180deg, rgba(255,255,255,.75) 0%, rgba(255,255,255,0) 38%); }
+.oro .davanti { background-image: linear-gradient(180deg, #FFF7B8 0%, #FFE04F 34%, #FFB547 64%, #FF8A1F 100%); }
+.ciano .davanti { background-image: linear-gradient(180deg, #E8FFFF 0%, #93F4FF 30%, #45E6FF 62%, #12A9DB 100%); }
+.rosa .davanti { background-image: linear-gradient(180deg, #FFE3F4 0%, #FF9BD6 32%, #FF4DB8 66%, #D61F8C 100%); }
+.emoji { position: absolute; font-family: "Noto Color Emoji"; filter: drop-shadow(0 8px 0 var(--contorno)); }
+
+.pov { position: absolute; left: 0; right: 0; text-align: center; transform: rotate(-4deg);
+  font: 800 54px "Outfit"; letter-spacing: 1px; color: #fff; text-transform: uppercase;
+  text-shadow: 3px 3px 0 #000, -3px 3px 0 #000, 3px -3px 0 #000, -3px -3px 0 #000, 0 6px 14px rgba(0,0,0,.9); }
+
+/* Etichetta della rubrica, in neon */
+.rubrica { position: absolute; left: 0; right: 0; text-align: center; font: 400 52px "Tilt Neon";
+  color: #fff; text-shadow: 0 0 8px var(--rosa), 0 0 24px var(--rosa), 0 0 60px rgba(255,77,184,.7); letter-spacing: 3px; }
+
+/* Passo del trucco */
+.passo { position: absolute; left: 0; right: 0; display: flex; align-items: center; justify-content: center; gap: 26px;
+  transform: rotate(-3deg); }
+.numero { width: 150px; height: 150px; flex: none; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font: 400 110px/1 "Chewy"; color: var(--contorno); background: radial-gradient(circle at 40% 30%, #FFF3B0, #FFB547 60%, #FF8A1F);
+  border: 10px solid var(--contorno); box-shadow: 0 10px 0 var(--contorno), 0 0 40px rgba(255,181,71,.6); padding-top: 6px; }
+
+/* Sottotitoli */
+.sottotitolo { position: absolute; left: 90px; right: 160px; text-align: center; font: 800 76px/1.08 "Outfit";
+  text-transform: uppercase; color: #fff; letter-spacing: .5px;
+  text-shadow: 4px 4px 0 #000, -4px 4px 0 #000, 4px -4px 0 #000, -4px -4px 0 #000, 0 4px 0 #000, 0 -4px 0 #000, 4px 0 0 #000, -4px 0 0 #000, 0 10px 18px rgba(0,0,0,.8); }
+.sottotitolo em { font-style: normal; margin-left: 26px; color: var(--ambra); display: inline-block; transform: scale(1.12) rotate(-2deg); }
+
+/* Zone di Instagram, solo come guida */
+.zona { position: absolute; border: 3px dashed rgba(69,230,255,.35); color: rgba(69,230,255,.6);
+  font: 600 26px "Outfit"; display: flex; align-items: flex-end; justify-content: center; padding: 12px; }
+
+/* Firma finale */
+.firma-sfondo { position: absolute; inset: 0;
+  background: radial-gradient(circle at 50% 40%, rgba(255,77,184,.20), transparent 46%),
+              radial-gradient(circle at 50% 46%, rgba(69,230,255,.10), transparent 60%), var(--fondo); }
+.logo { position: absolute; left: 50%; top: 300px; width: 820px; transform: translateX(-50%);
+  filter: drop-shadow(0 0 40px rgba(255,77,184,.35)); }
+.indirizzi { position: absolute; left: 0; right: 0; top: 1400px; text-align: center; font: 500 40px/1.5 "Outfit"; color: var(--rosa-tenue); }
+</style>
+</head>
+<body>
+<div id="tavola">
+  <h1>Anteprima della grafica dei reel · <b>versione 2</b></h1>
+  <p class="sotto">Stile preso dalla tua immagine (titolo tondo, contorno spesso, sfumature, scie e stelline), con i colori e il logo Dantès. Il riquadro tratteggiato è il posto del video con Ugo e Cornelio.</p>
+  <div class="fila">
+
+    <!-- 1 · GANCIO -->
+    <div class="colonna">
+      <div class="etichetta"><span>1</span>IL GANCIO (primi 2 secondi)</div>
+      <div class="mini"><div class="frame con-bar" id="f1">
+        <div class="video">QUI IL VIDEO<small>Cornelio con la faccia piena di schiuma, la lattiera che trabocca</small></div>
+        <svg class="effetti" width="1080" height="1920" style="position:absolute;inset:0" data-centro="540,1130"></svg>
+        <div class="titolo" style="top:230px">
+          <div class="riga oro" style="font-size:150px;height:156px"><span class="dietro">STAI MONTANDO</span><span class="davanti">STAI MONTANDO</span><span class="luce">STAI MONTANDO</span></div>
+          <div class="riga ciano" style="font-size:150px;height:156px"><span class="dietro">IL LATTE COSÌ?</span><span class="davanti">IL LATTE COSÌ?</span><span class="luce">IL LATTE COSÌ?</span></div>
+          <div class="emoji" style="font-size:112px;right:34px;top:-128px;transform:rotate(14deg)">😱</div>
+        </div>
+        <div class="pov" style="top:610px">POV: il tuo primo turno di notte</div>
+      </div></div>
+      <div class="nota">Titolo su due righe, un po' inclinato: prima riga oro-ambra, seconda ciano (o rosa neon nei reel della notte). Sotto, la frase «POV» in bianco.</div>
+    </div>
+
+    <!-- 2 · TRUCCO + SOTTOTITOLI -->
+    <div class="colonna">
+      <div class="etichetta"><span>2</span>IL TRUCCO E I SOTTOTITOLI</div>
+      <div class="mini"><div class="frame con-bar" id="f2">
+        <div class="video">QUI IL VIDEO<small>Ugo versa il latte freddo nella lattiera e si ferma al beccuccio</small></div>
+        <svg class="effetti leggeri" width="1080" height="1920" style="position:absolute;inset:0" data-centro="540,470"></svg>
+        <div class="rubrica" style="top:205px">LEZIONE #1 · IL LATTE</div>
+        <div class="passo" style="top:330px">
+          <div class="numero">1</div>
+          <div class="titolo" style="position:relative;transform:none;text-align:left;width:640px">
+            <div class="riga oro" style="font-size:92px;height:98px"><span class="dietro">FREDDO, E MAI</span><span class="davanti">FREDDO, E MAI</span><span class="luce">FREDDO, E MAI</span></div>
+            <div class="riga ciano" style="font-size:92px;height:98px"><span class="dietro">FINO ALL'ORLO</span><span class="davanti">FINO ALL'ORLO</span><span class="luce">FINO ALL'ORLO</span></div>
+          </div>
+        </div>
+        <div class="sottotitolo" style="top:1250px">Deve avere spazio<br>per&nbsp;<em>crescere</em></div>
+        <div class="zona" style="left:0;right:0;bottom:0;height:400px">qui Instagram mette nome e descrizione</div>
+        <div class="zona" style="right:0;top:900px;width:130px;height:620px;border-bottom:none;writing-mode:vertical-rl;align-items:center">pulsanti</div>
+      </div></div>
+      <div class="nota">I passaggi del trucco hanno lo stesso stile del titolo, più piccoli. Sottotitoli bianchi col bordo nero, parola chiave in ambra. Le zone azzurre restano libere.</div>
+    </div>
+
+    <!-- 3 · FIRMA -->
+    <div class="colonna">
+      <div class="etichetta"><span>3</span>LA FIRMA FINALE (3 secondi)</div>
+      <div class="mini"><div class="frame" id="f3">
+        <div class="firma-sfondo"></div>
+        <svg class="effetti stelle" width="1080" height="1920" style="position:absolute;inset:0" data-centro="540,760"></svg>
+        <img class="logo" src="../../../logo-ufficiale/a-colori-trasparente/dantes-logo-neon-trasparente-4096.png" alt="Dantès Cafè">
+        <div class="titolo" style="top:1180px;transform:rotate(-3deg)">
+          <div class="riga oro" style="font-size:118px;height:124px"><span class="dietro">APERTI H24</span><span class="davanti">APERTI H24</span><span class="luce">APERTI H24</span></div>
+        </div>
+        <div class="indirizzi">Frattocchie<br>Via Appia Nuova km 19,700 · Via Nettunense km 1</div>
+      </div></div>
+      <div class="nota">Dopo la battuta finale con «Dantès»: logo al neon con la corona e «Aperti H24 · Frattocchie».</div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+// Sfondo del bar, uguale nei fotogrammi che lo usano.
+const BAR = `
+  <div class="bar"></div><div class="mattoni"></div>
+  <div class="mensola" style="top:640px"></div><div class="mensola" style="top:900px"></div>
+  ${[[820,560,90,'255,181,71',.55],[930,600,60,'255,77,184',.5],[1010,540,70,'69,230,255',.45],[870,820,80,'255,181,71',.45],
+     [990,860,56,'167,123,255',.5],[760,880,48,'255,77,184',.4],[120,1500,70,'255,181,71',.25],[980,1480,90,'69,230,255',.2],
+     [300,560,40,'255,181,71',.35],[640,610,34,'255,181,71',.3]]
+    .map(([x,y,r,c,a]) => `<div class="bokeh" style="left:${x-r}px;top:${y-r}px;width:${2*r}px;height:${2*r}px;background:radial-gradient(circle, rgba(${c},${a}) 0 40%, rgba(${c},0) 70%)"></div>`).join('')}
+  <div class="lampadina" style="left:150px;height:170px"></div>
+  <div class="lampadina" style="left:520px;height:90px"></div>
+  <div class="lampadina" style="left:900px;height:200px"></div>
+  <div class="lavagna"><b>MENÙ</b><i>Cornetti<br>Cappuccino<br>Pizza rossa<br>Tagliere</i></div>
+  <div class="bancone"></div>
+  <div class="vignetta"></div>`;
+document.querySelectorAll('.con-bar').forEach(f => f.insertAdjacentHTML('afterbegin', BAR));
+
+// Scie di velocità, stelline, saette e gocce intorno al punto dell'azione.
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; }
+function stella(g, x, y, s, colore) {
+  const d = `M0,-1 C0.12,-0.12 0.12,-0.12 1,0 C0.12,0.12 0.12,0.12 0,1 C-0.12,0.12 -0.12,0.12 -1,0 C-0.12,-0.12 -0.12,-0.12 0,-1Z`;
+  el('path', { d, fill: '#fff', transform: `translate(${x},${y}) scale(${s})`, filter: `url(#alone-${colore})` }, g);
+}
+document.querySelectorAll('svg.effetti').forEach((svg, i) => {
+  const [cx, cy] = svg.dataset.centro.split(',').map(Number);
+  const defs = el('defs', {}, svg);
+  for (const [nome, c] of [['ciano', '#45E6FF'], ['ambra', '#FFB547'], ['rosa', '#FF4DB8']]) {
+    const f = el('filter', { id: `alone-${nome}`, x: '-200%', y: '-200%', width: '500%', height: '500%' }, defs);
+    el('feGaussianBlur', { in: 'SourceAlpha', stdDeviation: 6, result: 'b' }, f);
+    el('feFlood', { 'flood-color': c, result: 'c' }, f);
+    el('feComposite', { in: 'c', in2: 'b', operator: 'in', result: 'g' }, f);
+    const m = el('feMerge', {}, f); el('feMergeNode', { in: 'g' }, m); el('feMergeNode', { in: 'g' }, m); el('feMergeNode', { in: 'SourceGraphic' }, m);
+  }
+  const g = el('g', {}, svg);
+  const leggeri = svg.classList.contains('leggeri'), soloStelle = svg.classList.contains('stelle');
+  if (!soloStelle && !leggeri) {
+    const scie = leggeri ? 6 : 14;
+    for (let k = 0; k < scie; k++) {
+      const ang = (k / scie) * Math.PI * 2 + 0.3 * Math.sin(k * 7.1);
+      const r1 = (leggeri ? 330 : 250) + 30 * Math.sin(k * 3.3), r2 = r1 + (leggeri ? 90 : 110) + 30 * Math.cos(k * 2.1);
+      const w = leggeri ? 7 : 10;
+      const x1 = cx + Math.cos(ang) * r1, y1 = cy + Math.sin(ang) * r1 * 1.15;
+      const x2 = cx + Math.cos(ang) * r2, y2 = cy + Math.sin(ang) * r2 * 1.15;
+      const nx = -Math.sin(ang) * w, ny = Math.cos(ang) * w;
+      const colore = k % 2 ? 'ciano' : 'ambra';
+      el('path', { d: `M${x1},${y1} L${x2 + nx},${y2 + ny} L${x2 - nx},${y2 - ny} Z`, fill: k % 2 ? '#C9FBFF' : '#FFE9B0',
+        filter: `url(#alone-${colore})`, opacity: .95 }, g);
+    }
+  }
+  const punti = soloStelle
+    ? [[150, 320, 26, 'rosa'], [930, 380, 34, 'ciano'], [880, 1060, 22, 'ambra'], [190, 1000, 30, 'ciano'], [980, 760, 16, 'rosa'], [110, 700, 14, 'ambra']]
+    : leggeri
+      ? [[120, 300, 22, 'ambra'], [960, 560, 26, 'ciano'], [150, 640, 16, 'rosa']]
+      : [[cx - 190, cy - 390, 34, 'ciano'], [cx + 360, cy - 360, 28, 'ambra'], [cx + 420, cy + 120, 24, 'rosa'],
+         [cx - 170, cy + 300, 20, 'ambra'], [cx - 110, cy - 460, 16, 'rosa'], [cx + 220, cy + 360, 18, 'ciano']];
+  for (const [x, y, s, c] of punti) stella(g, x, y, s, c);
+  if (!leggeri && !soloStelle) {
+    // Due saette e qualche goccia di latte.
+    for (const [x, y, rot, sc] of [[cx - 150, cy - 300, -20, 1.1], [cx + 300, cy - 250, 25, .9]]) {
+      el('path', { d: 'M0,-60 L22,-8 L6,-6 L26,52 L-18,-2 L-2,-4 Z', fill: '#FFD54A', stroke: '#1A0D14', 'stroke-width': 4,
+        'stroke-linejoin': 'round', transform: `translate(${x},${y}) rotate(${rot}) scale(${sc})`, filter: 'url(#alone-ambra)' }, g);
+    }
+    for (const [x, y, r] of [[cx - 300, cy - 230, 12], [cx - 270, cy - 280, 8], [cx + 290, cy - 250, 10], [cx + 330, cy - 200, 7], [cx + 250, cy + 280, 9]]) {
+      el('ellipse', { cx: x, cy: y, rx: r, ry: r * 1.3, fill: '#FFF6EC', opacity: .95, filter: 'url(#alone-ciano)' }, g);
+    }
+  }
+});
+</script>
+</body>
+</html>
