@@ -1,0 +1,1291 @@
+BATTUTE PER ELEVENLABS · VERSIONE 2
+Modello eleven_v4. Una generazione per battuta; il tono è il tag tra parentesi quadre.
+Totale: 389 battute, 21861 caratteri (Eleven v4 conta un credito per carattere, per ogni versione generata).
+File generato da tools/voci_elevenlabs.py: si modifica copioni/copioni-30.src.
+
+
+REEL 29 · Speciale Natale · Il cappuccino con l'albero
+14 battute · 772 caratteri
+
+R29-01  Cornelio · Antonio Farina - Expressive and Warm
+[panicked] Ugo… le luci mi hanno addobbato.
+
+R29-02  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Ti stanno bene. Lampeggi pure a tempo.
+
+R29-03  Ugo · Chris Basetta - Deep, Low and Engaging
+Ti insegno un addobbo che non si attacca addosso: il cappuccino con l'albero.
+
+R29-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Uno: ritagli un albero da un cartoncino. È la tua mascherina.
+
+R29-05  Ugo · Chris Basetta - Deep, Low and Engaging
+Due: la schiuma deve essere ferma e liscia. Se è piena di bolle, il cacao affonda.
+
+R29-06  Ugo · Chris Basetta - Deep, Low and Engaging
+Tre: mascherina sopra la tazza, cacao col colino, e la togli dritta, verso l'alto. Senza tremare.
+
+R29-07  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Ugo, ho un'idea! La mascherina gigante!
+
+R29-08  Zia · Elettra - Mature actress
+[firm] Cornè.
+
+R29-09  Cornelio · Antonio Farina - Expressive and Warm
+[nervous] …Zia, sei diventata una renna.
+
+R29-10  Zia · Elettra - Mature actress
+[sneezes] Etciù!
+
+R29-11  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Buon Natale.
+
+R29-12  Zia · Elettra - Mature actress
+[proudly] Comunque l'albero più bello del bar è lui.
+
+R29-13  Ugo · Chris Basetta - Deep, Low and Engaging
+Da Dantès Natale è H24: siamo aperti anche il 25. Il cappuccino con l'albero ve lo facciamo noi.
+
+R29-ALT1  Ugo · Chris Basetta - Deep, Low and Engaging
+Il cappuccino con l'albero ve lo facciamo noi da Dantès, per tutte le feste.
+
+
+REEL 30 · Speciale Befana · La Befana dei cornetti
+15 battute · 719 caratteri
+
+R30-01  Cornelio · Antonio Farina - Expressive and Warm
+[cheerfully] La Befana vien di notte… con i cornetti caldi caldi!
+
+R30-02  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Cornelio. Si vedono le scarpe da ginnastica.
+
+R30-03  Cornelio · Antonio Farina - Expressive and Warm
+[whispers] Sst! Sono la Befana del bar. Ai buoni porto i cornetti!
+
+R30-04  Zia · Elettra - Mature actress
+[dramatically] La Befana di questa famiglia sono io!
+
+R30-05  Cornelio · Antonio Farina - Expressive and Warm (insieme: CORNELIO+ZIA)
+[shouting] Porto io!
+
+R30-05  Zia · Elettra - Mature actress (insieme: CORNELIO+ZIA)
+[shouting] Porto io!
+
+R30-06  Ugo · Chris Basetta - Deep, Low and Engaging
+[sighs] Pure a gennaio.
+
+R30-07  Zia · Elettra - Mature actress
+[firm] E a te, Cornè, il carbone. Quest'anno hai fatto esplodere il latte, la carbonara a frittata e lo spritz al contrario.
+
+R30-08  Cornelio · Antonio Farina - Expressive and Warm
+[sad] Il carbone…
+
+R30-09  Cornelio · Antonio Farina - Expressive and Warm
+[amazed] Ma è buono!
+
+R30-10  Ugo · Chris Basetta - Deep, Low and Engaging
+Certo. Il carbone della Befana è zucchero: zucchero, un po' d'albume e colorante nero.
+
+R30-11  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Allora l'anno prossimo faccio il cattivo apposta!
+
+R30-12  Ugo · Chris Basetta - Deep, Low and Engaging (insieme: UGO+ZIA)
+[deadpan] No.
+
+R30-12  Zia · Elettra - Mature actress (insieme: UGO+ZIA)
+[deadpan] No.
+
+R30-13  Ugo · Chris Basetta - Deep, Low and Engaging
+La Befana passa una volta l'anno. I cornetti da Dantès, tutti i giorni, a tutte le ore.
+
+
+REEL 01 · Lezioni di bancone #1 · Il latte che non esplode
+13 battute · 686 caratteri
+
+R01-01  Cornelio · Antonio Farina - Expressive and Warm
+[panicked] Ugo… il latte è esploso.
+
+R01-02  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Il latte si monta, Cornelio. Non si fa esplodere.
+
+R01-03  Ugo · Chris Basetta - Deep, Low and Engaging
+Uno: latte e lattiera freddi, e mai fino all'orlo. Deve avere spazio per crescere.
+
+R01-04  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] Io l'avevo riempita fino all'orlo.
+
+R01-05  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Si vede.
+
+R01-06  Ugo · Chris Basetta - Deep, Low and Engaging
+Due: punta appena sotto la superficie. Senti il sibilo? È l'aria che entra.
+
+R01-07  Cornelio · Antonio Farina - Expressive and Warm
+[confused] E se fa «blub blub»?
+
+R01-08  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Stai facendo il bagnoschiuma.
+
+R01-09  Ugo · Chris Basetta - Deep, Low and Engaging
+Tre: scendi e fallo girare. Quando la lattiera scotta e non la tieni più, sei a sessanta gradi: chiudi.
+
+R01-10  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Un cuore anche a me!
+
+R01-11  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] È un cornetto, Cornelio.
+
+R01-12  Cornelio · Antonio Farina - Expressive and Warm
+[happily] Allora mi è venuta fame.
+
+R01-13  Ugo · Chris Basetta - Deep, Low and Engaging
+Se a casa non ti viene, il cappuccino col cuore te lo facciamo noi da Dantès. Anche alle tre di notte.
+
+
+REEL 02 · Lezioni di bancone #2 · La prova dello zucchero
+11 battute · 768 caratteri
+
+R02-01  Ugo · Chris Basetta - Deep, Low and Engaging
+Vuoi sapere se il bar dove sei fa un buon caffè? Guarda lo zucchero.
+
+R02-02  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] Fatto! Caffè in tre secondi. Record!
+
+R02-03  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Affonda subito: niente crema. Questa è acqua sporca.
+
+R02-04  Ugo · Chris Basetta - Deep, Low and Engaging
+L'espresso vero: sette grammi macinati al momento, pressati dritti. Venticinque secondi: deve scendere lento, come miele.
+
+R02-05  Cornelio · Antonio Farina - Expressive and Warm
+[whining] Venticinque secondi? Io non so aspettare!
+
+R02-06  Ugo · Chris Basetta - Deep, Low and Engaging
+Guarda: crema color nocciola. Regge lo zucchero qualche secondo, poi lo lascia scendere piano.
+
+R02-07  Ugo · Chris Basetta - Deep, Low and Engaging
+Seconda prova: aprila col cucchiaino. Se si richiude da sola, il caffè è fatto bene.
+
+R02-08  Cornelio · Antonio Farina - Expressive and Warm
+[amazed] Si è richiusa! È magia!
+
+R02-09  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] No. È pazienza.
+
+R02-10  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] E comunque, Cornelio: questo video dura più di venticinque secondi. E l'hai guardato tutto.
+
+R02-11  Ugo · Chris Basetta - Deep, Low and Engaging
+La prova dello zucchero venite a farla da Dantès. A qualsiasi ora: siamo aperti H24.
+
+
+REEL 03 · Lezioni di bancone #3 · Macchiato, latte macchiato o cappuccino?
+11 battute · 729 caratteri
+
+R03-01  Zia · Elettra - Mature actress
+[outraged] Cornè, io ho chiesto un macchiato. Questo che è, un acquario?
+
+R03-02  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] È un latte macchiato, zia! Più grande: ci guadagni!
+
+R03-03  Ugo · Chris Basetta - Deep, Low and Engaging
+[sighs] Cornelio. Il nome ti dice chi comanda.
+
+R03-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Caffè macchiato: un caffè, con una macchia di latte. Comanda il caffè.
+
+R03-05  Ugo · Chris Basetta - Deep, Low and Engaging
+Latte macchiato: latte, con una macchia di caffè. Prima il latte, poi il caffè versato piano: tre strati.
+
+R03-06  Cornelio · Antonio Farina - Expressive and Warm
+[amazed] Tre piani! Come un palazzo!
+
+R03-07  Ugo · Chris Basetta - Deep, Low and Engaging
+Il cappuccino invece: prima il caffè, poi il latte montato sopra.
+
+R03-08  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Ho capito! Il cornetto macchiato è un cornetto con una macchia di caffè!
+
+R03-09  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Quello si chiama inzuppato.
+
+R03-10  Zia · Elettra - Mature actress
+[satisfied] Ecco. Macchia piccola, tazzina calda. Così si fa.
+
+R03-11  Ugo · Chris Basetta - Deep, Low and Engaging
+Macchiato, latte macchiato o cappuccino: da Dantès comanda il cliente. Basta che lo dici bene.
+
+
+REEL 04 · Lezioni di bancone #4 · Perché le tazzine stanno sopra la macchina
+14 battute · 718 caratteri
+
+R04-01  Cornelio · Antonio Farina - Expressive and Warm
+[cheerfully] Tazzina dal freezer: così il caffè è più fresco!
+
+R04-02  Ugo · Chris Basetta - Deep, Low and Engaging
+[alarmed] Fermo! Il caffè si serve caldo.
+
+R04-03  Ugo · Chris Basetta - Deep, Low and Engaging
+Hai notato dove teniamo le tazzine? Sopra la macchina: è lo scaldatazze.
+
+R04-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Venticinque millilitri di caffè: se la tazzina è fredda gli ruba il calore, e la crema dura meno.
+
+R04-05  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Ugo, ho un'idea! Le scaldo col phon!
+
+R04-06  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] No.
+
+R04-07  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Sotto le ascelle?
+
+R04-08  Ugo · Chris Basetta - Deep, Low and Engaging
+[disgusted] Ancora più no.
+
+R04-09  Ugo · Chris Basetta - Deep, Low and Engaging
+A casa: sciacquala con l'acqua calda e versaci subito il caffè.
+
+R04-10  Zia · Elettra - Mature actress
+E il bicchiere d'acqua?
+
+R04-11  Ugo · Chris Basetta - Deep, Low and Engaging
+Prima del caffè, signora: pulisce la bocca, così il caffè lo senti tutto.
+
+R04-12  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] Io lo bevo dopo, per togliermi il sapore del caffè!
+
+R04-13  Zia · Elettra - Mature actress
+[shocked] E allora che lo prendi a fare?
+
+R04-14  Ugo · Chris Basetta - Deep, Low and Engaging
+Da Dantès le tazzine stanno sempre al caldo. Anche alle quattro di mattina.
+
+
+REEL 05 · Lezioni di bancone #5 · Il bombolone senza la doccia di zucchero
+11 battute · 659 caratteri
+
+R05-01  Zia · Elettra - Mature actress
+[laughs] Cornè, ma sei diventato Babbo Natale?
+
+R05-02  Cornelio · Antonio Farina - Expressive and Warm
+[coughing] Lo zucchero… mi ha attaccato!
+
+R05-03  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Lo zucchero non attacca. Sei tu che respiri. Tre regole.
+
+R05-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Uno: mai tirare su il fiato mentre mordi. Se respiri, lo zucchero ti va dritto in gola.
+
+R05-05  Ugo · Chris Basetta - Deep, Low and Engaging
+Due: tovagliolo sotto, e testa avanti sopra il piattino. Lo zucchero cade lì, non sulla maglietta.
+
+R05-06  Ugo · Chris Basetta - Deep, Low and Engaging
+Tre: cerca il buchino da dove l'hanno riempito, e mordi da lì. Se mordi dall'altra parte, la crema scappa dal buco.
+
+R05-07  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Cornelio. Tra un morso e l'altro, respirare si può.
+
+R05-08  Cornelio · Antonio Farina - Expressive and Warm
+[gasping] Ah! E me lo dici adesso?
+
+R05-09  Zia · Elettra - Mature actress
+[delighted] Buonissimo!
+
+R05-10  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] …Zia.
+
+R05-11  Ugo · Chris Basetta - Deep, Low and Engaging
+I bomboloni li trovi da Dantès. Lo zucchero a velo in faccia è in omaggio.
+
+
+REEL 06 · Tipi da bar #1 · L'ordine impossibile
+13 battute · 700 caratteri · voci da scegliere: MOGLIE, PIGNOLO
+
+R06-01  Pignolo · da scegliere
+[precise] Un macchiato. Caldo, ma non bollente. Al vetro.
+
+R06-02  Pignolo · da scegliere
+[precise] Vetro sciacquato con acqua calda, ma asciutto. Latte di soia, schiumato a parte. Zucchero di canna, già girato.
+
+R06-03  Pignolo · da scegliere
+[precise] E la schiuma: tre cucchiaini. Non due. Tre.
+
+R06-04  Cornelio · Antonio Farina - Expressive and Warm
+[confused] Quindi… un cappuccino?
+
+R06-05  Pignolo · da scegliere
+No.
+
+R06-06  Ugo · Chris Basetta - Deep, Low and Engaging
+[calm] Ripeto, così non sbaglio: macchiato al vetro, caldo non bollente. Soia a parte, tre cucchiaini. Canna, girato.
+
+R06-07  Pignolo · da scegliere
+[impressed] Esatto.
+
+R06-08  Pignolo · da scegliere
+[satisfied] Perfetto. È per mia moglie. Io prendo un caffè normale.
+
+R06-09  Cornelio · Antonio Farina - Expressive and Warm
+[devastated] Normale?!
+
+R06-10  Moglie · da scegliere
+[cheerfully] Amore, oggi lo prendo normale anch'io.
+
+R06-11  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Due caffè normali. E il macchiato impossibile… lo bevi tu.
+
+R06-12  Cornelio · Antonio Farina - Expressive and Warm
+[amazed] …È buonissimo.
+
+R06-13  Ugo · Chris Basetta - Deep, Low and Engaging
+Da Dantès il caffè si fa come lo vuoi tu. Anche se poi cambi idea.
+
+
+REEL 07 · Tipi da bar #2 · Il processo al cappuccino delle 22
+14 battute · 819 caratteri · voci da scegliere: MARCO
+
+R07-01  Ugo · Chris Basetta - Deep, Low and Engaging
+[solemn] Silenzio in aula! Si apre il processo.
+
+R07-02  Cornelio · Antonio Farina - Expressive and Warm
+[solemn] L'imputato, alle ventidue, dopo una pizza, ha ordinato… un cappuccino.
+
+R07-03  Zia · Elettra - Mature actress
+[dramatically] Vostro onore, il latte sopra la pizza! È un crimine contro lo stomaco!
+
+R07-04  Marco · da scegliere
+[defensive] Avevo freddo! E mi piace!
+
+R07-05  Ugo · Chris Basetta - Deep, Low and Engaging
+[solemn] I fatti.
+
+R07-06  Ugo · Chris Basetta - Deep, Low and Engaging
+Primo: nessuna legge vieta il cappuccino dopo le undici. È un'abitudine.
+
+R07-07  Ugo · Chris Basetta - Deep, Low and Engaging
+Secondo: il cappuccino è una colazione. Latte e caffè sono quasi un pasto: dopo mangiato, si prende il caffè.
+
+R07-08  Ugo · Chris Basetta - Deep, Low and Engaging
+Terzo: nel resto del mondo lo bevono a tutte le ore. E stanno benissimo.
+
+R07-09  Zia · Elettra - Mature actress
+[outraged] Obiezione!
+
+R07-10  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Respinta.
+
+R07-11  Ugo · Chris Basetta - Deep, Low and Engaging
+[solemn] La corte assolve l'imputato. Pena: domattina, cappuccino e cornetto. Come si deve.
+
+R07-12  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Allora un cappuccino pure a me!
+
+R07-13  Ugo · Chris Basetta - Deep, Low and Engaging
+[stern] Tu no. Tu sei di turno.
+
+R07-14  Ugo · Chris Basetta - Deep, Low and Engaging
+Da Dantès il cappuccino si ordina a qualsiasi ora: siamo aperti H24. E voi: colpevole o innocente?
+
+
+REEL 08 · Tipi da bar #3 · Il cliente delle 3 di notte
+15 battute · 764 caratteri
+
+R08-01  Cornelio · Antonio Farina - Expressive and Warm
+[whispers] Ugo… a quest'ora entrano solo i vampiri.
+
+R08-02  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Metti giù i grissini.
+
+R08-03  Raffaele · Raf - Warm, Conversational
+[tired] Buonanotte… cioè, buongiorno. Un caffè, per favore.
+
+R08-04  Raffaele · Raf - Warm, Conversational
+[warm] Grazie, Ugo. Grazie che siete aperti.
+
+R08-05  Cornelio · Antonio Farina - Expressive and Warm
+[whispers] Come facevi a saperlo?
+
+R08-06  Ugo · Chris Basetta - Deep, Low and Engaging
+[softly] Tutte le notti, alle tre e cinque. Finisce il turno in ospedale: dodici ore in piedi.
+
+R08-07  Cornelio · Antonio Farina - Expressive and Warm
+[confused] E col caffè poi dorme?
+
+R08-08  Raffaele · Raf - Warm, Conversational
+[laughs] Dopo dodici ore, dormirei pure sopra la macchina del caffè.
+
+R08-09  Cornelio · Antonio Farina - Expressive and Warm
+[softly] Questo glielo offro io. Per chi lavora quando gli altri dormono.
+
+R08-10  Raffaele · Raf - Warm, Conversational
+[touched] Ragazzo… grazie.
+
+R08-11  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Bel gesto. Lo paghi tu, però.
+
+R08-12  Cornelio · Antonio Farina - Expressive and Warm
+[resigned] …Lo sapevo.
+
+R08-13  Cornelio · Antonio Farina - Expressive and Warm
+[curious] E i vampiri?
+
+R08-14  Ugo · Chris Basetta - Deep, Low and Engaging
+Non esistono. Esistono gli infermieri, i camionisti, i fornai. Quelli che tengono accesa la notte.
+
+R08-15  Ugo · Chris Basetta - Deep, Low and Engaging
+Per loro, da Dantès la luce è sempre accesa. Aperti H24, a Frattocchie.
+
+
+REEL 09 · Tipi da bar #4 · La guerra dell'«offro io»
+19 battute · 773 caratteri · voci da scegliere: PEPPE
+
+R09-01  Cornelio · Antonio Farina - Expressive and Warm (insieme: CORNELIO+ZIA)
+[shouting] Offro io!
+
+R09-01  Zia · Elettra - Mature actress (insieme: CORNELIO+ZIA)
+[shouting] Offro io!
+
+R09-02  Zia · Elettra - Mature actress
+[firm] Cornè, metti via il portafoglio. Sei mio nipote.
+
+R09-03  Cornelio · Antonio Farina - Expressive and Warm
+[firm] Zia, giù le mani dalla borsetta!
+
+R09-04  Zia · Elettra - Mature actress
+[innocent] Vado un attimo in bagno.
+
+R09-05  Zia · Elettra - Mature actress
+[whispers] Ugo, pago io. Lui non lo deve sapere.
+
+R09-06  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Signora, è già pagato.
+
+R09-07  Zia · Elettra - Mature actress
+[shocked] E da chi?!
+
+R09-08  Cornelio · Antonio Farina - Expressive and Warm
+[smug] Ho pagato appena sono entrato. Mossa tre.
+
+R09-09  Zia · Elettra - Mature actress
+[indignant] E allora questi li tieni tu!
+
+R09-10  Ugo · Chris Basetta - Deep, Low and Engaging
+Facciamo così: con questi lascio un caffè sospeso.
+
+R09-11  Zia · Elettra - Mature actress
+[proudly] È un'usanza di Napoli: paghi un caffè per chi arriva dopo, e magari non può permetterselo.
+
+R09-12  Ugo · Chris Basetta - Deep, Low and Engaging
+Signor Peppe, il caffè oggi è già pagato.
+
+R09-13  Peppe · da scegliere
+[surprised] Ah sì? E da chi?
+
+R09-14  Cornelio · Antonio Farina - Expressive and Warm (insieme: CORNELIO+ZIA)
+[shouting] Da me!
+
+R09-14  Zia · Elettra - Mature actress (insieme: CORNELIO+ZIA)
+[shouting] Da me!
+
+R09-15  Peppe · da scegliere
+[laughs] Calma, calma. Allora stavolta offro io a voi.
+
+R09-16  Ugo · Chris Basetta - Deep, Low and Engaging
+[sighs] Si ricomincia.
+
+R09-17  Ugo · Chris Basetta - Deep, Low and Engaging
+Da Dantès un caffè sospeso lo potete lasciare quando volete. Chi arriva dopo ringrazia.
+
+
+REEL 10 · Tipi da bar #5 · 5 amici, 5 ordini, niente penna
+12 battute · 744 caratteri · voci da scegliere: AMICI, CAPPELLO, CHIAVI
+
+R10-01  Amici · da scegliere
+[shouting] Uno spritz! Per me una birra! Io un succo! Prosecco! Analcolico!
+
+R10-02  Cornelio · Antonio Farina - Expressive and Warm
+[panicked] Piano! Uno alla volta! Ugo, passami una penna!
+
+R10-03  Ugo · Chris Basetta - Deep, Low and Engaging
+[calm] Niente penna. Guarda.
+
+R10-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Parti da chi paga e gira in senso orario. Ogni drink lo attacchi a una cosa che vedi.
+
+R10-05  Ugo · Chris Basetta - Deep, Low and Engaging
+Cappello: spritz. Occhiali: birra piccola. Barba: succo senza ghiaccio. Giacca rossa: prosecco. Chiavi della macchina: analcolico.
+
+R10-06  Cornelio · Antonio Farina - Expressive and Warm
+[amazed] Ma come fai?
+
+R10-07  Ugo · Chris Basetta - Deep, Low and Engaging
+Trent'anni di bancone. E le chiavi della macchina le guardo sempre per prime.
+
+R10-08  Cappello · da scegliere
+[cheerfully] Anzi, sapete che c'è? Facciamo tutti spritz!
+
+R10-09  Ugo · Chris Basetta - Deep, Low and Engaging
+[calm] Quattro spritz. E un analcolico.
+
+R10-10  Chiavi · da scegliere
+[pleading] Dai, Ugo, uno solo…
+
+R10-11  Ugo · Chris Basetta - Deep, Low and Engaging
+[firm] Chi guida non cambia idea. Però il tuo è il più bello del tavolo.
+
+R10-12  Cornelio · Antonio Farina - Expressive and Warm
+L'aperitivo da Dantès ordinatelo come volete. Tanto Ugo si ricorda tutto.
+
+
+REEL 11 · Mercoledì romano #1 · Carbonara con la panna? Ugo sviene
+11 battute · 708 caratteri · voci da scegliere: CLIENTE
+
+R11-01  Cliente · da scegliere
+Per me una carbonara. Con la panna, che è più cremosa.
+
+R11-02  Cornelio · Antonio Farina - Expressive and Warm
+[panicked] Ugo! Presto, il pecorino!
+
+R11-03  Ugo · Chris Basetta - Deep, Low and Engaging
+[weakly] La cremina della carbonara non viene dalla panna. Viene dalla tecnica.
+
+R11-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Uno: guanciale, non pancetta. Senza olio, finché è croccante. Il grasso non si butta: è oro.
+
+R11-05  Ugo · Chris Basetta - Deep, Low and Engaging
+Due: in una ciotola tuorli, pecorino romano e tanto pepe. Una crema densa.
+
+R11-06  Ugo · Chris Basetta - Deep, Low and Engaging
+Tre, il segreto: fuoco spento. Pasta nel guanciale, poi le uova e un goccio d'acqua di cottura.
+
+R11-07  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] Fatto! È venuta bella compatta!
+
+R11-08  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Quella è una frittata di spaghetti. Buona. Ma non è carbonara.
+
+R11-09  Cliente · da scegliere
+[amazed] È cremosissima! Ma la panna dov'è?
+
+R11-10  Ugo · Chris Basetta - Deep, Low and Engaging
+Non c'è. C'è il fuoco spento.
+
+R11-11  Ugo · Chris Basetta - Deep, Low and Engaging
+La carbonara così la trovi alla tavola calda di Dantès, sulla Nettunense. Senza panna. Giuro.
+
+
+REEL 12 · Mercoledì romano #2 · La cacio e pepe che ha vinto un premio
+11 battute · 742 caratteri
+
+R12-01  Cornelio · Antonio Farina - Expressive and Warm
+[sad] Ugo, la cacio e pepe mi è venuta… a palline.
+
+R12-02  Ugo · Chris Basetta - Deep, Low and Engaging
+Degli scienziati ci hanno vinto un premio. Hanno studiato proprio i tuoi grumi.
+
+R12-03  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] Allora sono famoso!
+
+R12-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Il pecorino, sopra i sessantacinque gradi, fa i grumi. Lo salva l'amido.
+
+R12-05  Cornelio · Antonio Farina - Expressive and Warm
+[dramatically] Sessantatré… sessantaquattro… sessantacinque… Grumo!
+
+R12-06  Ugo · Chris Basetta - Deep, Low and Engaging
+Il trucco. Uno: pasta in poca acqua, così si riempie di amido.
+
+R12-07  Ugo · Chris Basetta - Deep, Low and Engaging
+Due: in una ciotola pecorino e un mestolo d'acqua di cottura tiepida. Mescoli: viene una crema.
+
+R12-08  Ugo · Chris Basetta - Deep, Low and Engaging
+Tre: pepe tostato in padella, la pasta, e fuori dal fuoco la crema. Giri forte.
+
+R12-09  Cornelio · Antonio Farina - Expressive and Warm
+[amazed] È una crema! Ugo, sei uno scienziato!
+
+R12-10  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] No. Sono romano. Gli scienziati ci sono arrivati dopo.
+
+R12-11  Ugo · Chris Basetta - Deep, Low and Engaging
+Se a casa ti viene a palline, la cacio e pepe te la facciamo noi da Dantès. Senza laurea in fisica.
+
+
+REEL 13 · Mercoledì romano #3 · Amatriciana: la guerra della cipolla
+15 battute · 800 caratteri
+
+R13-01  Ugo · Chris Basetta - Deep, Low and Engaging (insieme: UGO+ZIA)
+[shouting] Nooo!
+
+R13-01  Zia · Elettra - Mature actress (insieme: UGO+ZIA)
+[shouting] Nooo!
+
+R13-02  Cornelio · Antonio Farina - Expressive and Warm
+[confused] Che c'è? Nonna la cipolla la metteva!
+
+R13-03  Zia · Elettra - Mature actress
+[outraged] Nonna era di Napoli, Cornè!
+
+R13-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Ad Amatrice la ricetta è scritta, ed è pure tutelata dall'Europa.
+
+R13-05  Ugo · Chris Basetta - Deep, Low and Engaging
+Guanciale, pecorino, pomodoro, vino bianco, pepe o peperoncino. La cipolla no. L'aglio nemmeno.
+
+R13-06  Cornelio · Antonio Farina - Expressive and Warm
+[whispers] E la pancetta?
+
+R13-07  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Guanciale. Sempre guanciale. E adesso il trucco.
+
+R13-08  Ugo · Chris Basetta - Deep, Low and Engaging
+Guanciale a listarelle, rosolato piano, sfumato col vino. Poi lo togli dalla padella: così resta croccante.
+
+R13-09  Ugo · Chris Basetta - Deep, Low and Engaging
+Nel suo grasso cuoci il pomodoro. Alla fine pasta, guanciale e pecorino, fuori dal fuoco.
+
+R13-10  Zia · Elettra - Mature actress
+[moved] Questa sì. Questa è amatriciana.
+
+R13-11  Cornelio · Antonio Farina - Expressive and Warm
+[crying] Non piango per la cipolla. Piango perché avevo ragione.
+
+R13-12  Ugo · Chris Basetta - Deep, Low and Engaging (insieme: UGO+ZIA)
+[deadpan] No.
+
+R13-12  Zia · Elettra - Mature actress (insieme: UGO+ZIA)
+[deadpan] No.
+
+R13-13  Ugo · Chris Basetta - Deep, Low and Engaging
+L'amatriciana senza cipolla la trovi da Dantès, alla tavola calda sulla Nettunense. E voi, la cipolla la mettete?
+
+
+REEL 14 · Mercoledì romano #4 · Come si ordina al bar come un romano
+14 battute · 680 caratteri · voci da scegliere: EMILY
+
+R14-01  Emily · da scegliere
+A latte, please!
+
+R14-02  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] Ecco! Latte!
+
+R14-03  Emily · da scegliere
+…Just milk?
+
+R14-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Cinque regole, e nessuno capisce che sei turista.
+
+R14-05  Ugo · Chris Basetta - Deep, Low and Engaging
+Uno: «latte» è il latte. Se lo vuoi col caffè, chiedi un caffellatte, o un cappuccino.
+
+R14-06  Ugo · Chris Basetta - Deep, Low and Engaging
+Due: non dire «espresso». Da noi si dice «un caffè». Che altro caffè vuoi che sia?
+
+R14-07  Ugo · Chris Basetta - Deep, Low and Engaging
+Tre: ristretto è più corto, lungo ha più acqua, al vetro è nel bicchierino.
+
+R14-08  Ugo · Chris Basetta - Deep, Low and Engaging
+Quattro: in tanti bar prima si paga alla cassa, poi si dà lo scontrino al bancone.
+
+R14-09  Ugo · Chris Basetta - Deep, Low and Engaging
+Cinque: il caffè si beve al bancone, in piedi. Tre sorsi, e via.
+
+R14-10  Emily · da scegliere
+[strong Roman accent] Ao! Un caffè ar vetro e un cornetto, grazie!
+
+R14-11  Cornelio · Antonio Farina - Expressive and Warm
+[shocked] È più romana de me!
+
+R14-12  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Uàn latte, plis!
+
+R14-13  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Ecco. Latte.
+
+R14-14  Ugo · Chris Basetta - Deep, Low and Engaging
+Da Dantès capiamo tutte le lingue. Pure il romano.
+
+
+REEL 15 · Mercoledì romano #5 · La pizza rossa a ogni ora
+12 battute · 701 caratteri · voci da scegliere: IMPIEGATO, NONNA, OPERAIO, RAGAZZO, STUDENTESSA
+
+R15-01  Cornelio · Antonio Farina - Expressive and Warm
+[shocked] Pizza rossa? Alle sette di mattina?!
+
+R15-02  Operaio · da scegliere
+[chewing] E quando la devo mangiare? Alle sette attacco a lavorare.
+
+R15-03  Ugo · Chris Basetta - Deep, Low and Engaging
+A Roma la pizza rossa ha un orario solo: sempre.
+
+R15-04  Studentessa · da scegliere
+[cheerfully] Merenda, tra una lezione e l'altra.
+
+R15-05  Impiegato · da scegliere
+[hurried] Pranzo in cinque minuti.
+
+R15-06  Nonna · da scegliere
+[warm] Per il nipote, dopo la scuola.
+
+R15-07  Ragazzo · da scegliere
+[excited] Due rosse! Alle due di notte!
+
+R15-08  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] Quella che avanza la scaldo al microonde!
+
+R15-09  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Quella è una gomma da masticare al pomodoro.
+
+R15-10  Ugo · Chris Basetta - Deep, Low and Engaging
+Il trucco: padella calda, la pizza dentro, coperchio sopra. Due minuti a fuoco medio. Sotto torna croccante, sopra resta morbida.
+
+R15-11  Cornelio · Antonio Farina - Expressive and Warm
+[amazed] Croccante! Come appena sfornata!
+
+R15-12  Ugo · Chris Basetta - Deep, Low and Engaging
+La pizza rossa la trovi da Dantès: a colazione, a pranzo, a merenda… e alle tre di notte. Siamo aperti H24.
+
+
+REEL 16 · Miti da sfatare #1 · Il caffè dopo pranzo fa digerire?
+11 battute · 721 caratteri
+
+R16-01  Cornelio · Antonio Farina - Expressive and Warm
+[tired] Ugo, tre caffè. Devo digerire carbonara, amatriciana e tiramisù.
+
+R16-02  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Tre caffè? Per digerire? Sfatiamo un mito.
+
+R16-03  Ugo · Chris Basetta - Deep, Low and Engaging
+Il caffè non digerisce al posto tuo. Però sveglia lo stomaco: più succhi gastrici e più bile.
+
+R16-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Per questo ti senti meno pesante. È una spinta, non una magia.
+
+R16-05  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Allora con tre caffè la spinta è tripla!
+
+R16-06  Cornelio · Antonio Farina - Expressive and Warm
+[hyper] Ho pulito tutto! Tazzine in ordine di colore! Ho contato i cornetti: centoventi!
+
+R16-07  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Ne avevamo cento.
+
+R16-08  Ugo · Chris Basetta - Deep, Low and Engaging
+Uno basta. E con bruciore o reflusso, il caffè può peggiorarli.
+
+R16-09  Ugo · Chris Basetta - Deep, Low and Engaging
+Il vero trucco per digerire? Dieci minuti a piedi. Valgono più di tre tazzine.
+
+R16-10  Cornelio · Antonio Farina - Expressive and Warm
+[shouting] Allora passeggio! Fino a Napoli!
+
+R16-11  Ugo · Chris Basetta - Deep, Low and Engaging
+Il caffè dopo pranzo da Dantès: uno, fatto bene. Se ne volete tre, ve li diamo in tre giorni.
+
+
+REEL 17 · Miti da sfatare #2 · Il decaffeinato non è caffè?
+12 battute · 711 caratteri
+
+R17-01  Cornelio · Antonio Farina - Expressive and Warm
+[whispers] Sono le tre. Ho dato il decaffeinato a Ugo. Vediamo se si addormenta.
+
+R17-02  Cornelio · Antonio Farina - Expressive and Warm
+[confused] Ma… non si addormenta?
+
+R17-03  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Volevi darmi il decaffeinato.
+
+R17-04  Cornelio · Antonio Farina - Expressive and Warm
+[busted] E come?!
+
+R17-05  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Ti ho visto. Sei in un video.
+
+R17-06  Cornelio · Antonio Farina - Expressive and Warm
+[defensive] Tanto il decaffeinato non è caffè! È acqua marrone!
+
+R17-07  Ugo · Chris Basetta - Deep, Low and Engaging
+Sbagliato. È caffè: stesso chicco, stessa tostatura. La caffeina la tolgono dal chicco ancora verde, prima di tostarlo.
+
+R17-08  Ugo · Chris Basetta - Deep, Low and Engaging
+Ne resta pochissima: al massimo lo zero virgola uno per cento.
+
+R17-09  Cornelio · Antonio Farina - Expressive and Warm
+[yawning] Va be'. Io intanto mi sveglio col mio caffè.
+
+R17-10  Cornelio · Antonio Farina - Expressive and Warm
+[sleepy] Strano… ho ancora più sonno.
+
+R17-11  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Ho cambiato le tazzine. Il decaffeinato l'hai bevuto tu.
+
+R17-12  Ugo · Chris Basetta - Deep, Low and Engaging
+Da Dantès il decaffeinato si fa con la stessa cura del caffè. Per chi alle tre di notte vuole dormire.
+
+
+REEL 18 · Miti da sfatare #3 · Cornetto, brioche o croissant?
+13 battute · 772 caratteri · voci da scegliere: AMBROGIO, CAMILLE
+
+R18-01  Ambrogio · da scegliere
+[strong Milanese accent] Una brioche e un caffè, grazie.
+
+R18-02  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] Ecco la brioche!
+
+R18-03  Ambrogio · da scegliere
+[confused] Ma no, la brioche! Quella lì!
+
+R18-04  Cornelio · Antonio Farina - Expressive and Warm
+[offended] Quello è un cornetto!
+
+R18-05  Camille · da scegliere
+[strong French accent] Excusez-moi… c'est un croissant.
+
+R18-06  Ugo · Chris Basetta - Deep, Low and Engaging
+Fermi tutti. Avete ragione tutti e tre. Più o meno.
+
+R18-07  Ugo · Chris Basetta - Deep, Low and Engaging
+Il croissant è francese: tanto burro e niente uova nell'impasto. Si sbriciola.
+
+R18-08  Ugo · Chris Basetta - Deep, Low and Engaging
+Il cornetto è italiano: con le uova, più morbido e più dolce. A Milano lo chiamano brioche.
+
+R18-09  Ugo · Chris Basetta - Deep, Low and Engaging
+E in Sicilia la brioche è questa: tonda, col tuppo, da inzuppare nella granita.
+
+R18-10  Ugo · Chris Basetta - Deep, Low and Engaging
+Per riconoscerne uno buono: aprilo. Dentro deve avere gli strati, come un alveare. Compatto come un panino? No.
+
+R18-11  Ambrogio · da scegliere
+[confused] E allora come si chiama?
+
+R18-12  Cornelio · Antonio Farina - Expressive and Warm
+[chewing] Io li chiamo… finiti.
+
+R18-13  Ugo · Chris Basetta - Deep, Low and Engaging
+Cornetto, brioche o croissant: da Dantès chiamalo come vuoi, basta che lo prendi caldo.
+
+
+REEL 19 · Miti da sfatare #4 · Ristretto o lungo: quale ti sveglia di più?
+12 battute · 735 caratteri
+
+R19-01  Zia · Elettra - Mature actress
+[firm] Cornè, un ristretto. Ma ristretto ristretto, che stanotte devo stare sveglia.
+
+R19-02  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] Giusto, zia! Più è corto, più è forte!
+
+R19-03  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Sicuro?
+
+R19-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Gioco: quale ha più caffeina? Uno, il ristretto. Due, il lungo. Avete tre secondi.
+
+R19-05  Cornelio · Antonio Farina - Expressive and Warm
+[shouting] Uno! Il ristretto! Si sente che è più forte!
+
+R19-06  Ugo · Chris Basetta - Deep, Low and Engaging
+Si sente di più, ma ha meno caffeina. Più acqua passa nel caffè, più caffeina si porta via.
+
+R19-07  Zia · Elettra - Mature actress
+[shocked] Quindi per cinquant'anni ho bevuto il caffè sbagliato?!
+
+R19-08  Ugo · Chris Basetta - Deep, Low and Engaging
+Dipende. Lei il ristretto lo prende per il gusto o per stare sveglia?
+
+R19-09  Zia · Elettra - Mature actress
+[proudly] Per il gusto. Sveglia ci sto da sola.
+
+R19-10  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Allora a me un lungo lunghissimo!
+
+R19-11  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Ecco. In America questo lo chiamano caffè.
+
+R19-12  Ugo · Chris Basetta - Deep, Low and Engaging
+Ristretto o lungo, da Dantès lo facciamo come serve a te. Anche alle tre di notte.
+
+
+REEL 20 · Miti da sfatare #5 · Il latte vegetale si monta?
+10 battute · 704 caratteri
+
+R20-01  Cornelio · Antonio Farina - Expressive and Warm
+[heartbroken] Ugo… il latte di mandorla non mi vuole bene.
+
+R20-02  Ugo · Chris Basetta - Deep, Low and Engaging
+Non è colpa tua. È una questione di proteine.
+
+R20-03  Ugo · Chris Basetta - Deep, Low and Engaging
+La schiuma la tengono su le proteine e un po' di grassi. Il latte di mucca ne ha tanti. Quelli vegetali, dipende.
+
+R20-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Soia: tante proteine, monta bene. Avena «barista»: la più cremosa, perfetta per disegnare. Mandorla e riso: bolle grandi che spariscono.
+
+R20-05  Ugo · Chris Basetta - Deep, Low and Engaging
+Il trucco: cerca la scritta «barista» sulla confezione. Fredde di frigo, e non scaldarle troppo.
+
+R20-06  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Ugo, ho un'idea! Monto il latte detergente!
+
+R20-07  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Quello è per il viso, Cornelio.
+
+R20-08  Cornelio · Antonio Farina - Expressive and Warm
+[moved] Un cuore! Da oggi sono vegano!
+
+R20-09  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Con il cornetto alla crema in mano?
+
+R20-10  Ugo · Chris Basetta - Deep, Low and Engaging
+Il cappuccino con il latte vegetale, fatto bene? Chiedilo al bancone di Dantès.
+
+
+REEL 21 · Turno di notte #1 · 5 frasi che senti solo in un bar aperto alle 3
+15 battute · 715 caratteri · voci da scegliere: CAMIONISTA, RAGAZZA, SIGNORE, STUDENTE, UOMO
+
+R21-01  Cornelio · Antonio Farina - Expressive and Warm
+[whispers] Bar aperto H24, turno di notte. Ecco le frasi che senti solo qui.
+
+R21-02  Ragazza · da scegliere
+[surprised] Siete aperti? …Davvero?
+
+R21-03  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Sempre. Ventiquattr'ore su ventiquattro.
+
+R21-04  Uomo · da scegliere
+[panicked] Avete qualcosa che sembri un regalo? Oggi è il mio anniversario. Cioè, ieri.
+
+R21-05  Ugo · Chris Basetta - Deep, Low and Engaging
+Dodici cornetti, fiocco rosa. Funzionano sempre.
+
+R21-06  Studente · da scegliere
+[tired] Un caffè doppio. Domani ho l'esame.
+
+R21-07  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Domani? Sono le quattro. È già oggi.
+
+R21-08  Signore · da scegliere
+[confused] Scusate… che giorno è?
+
+R21-09  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] Martedì!
+
+R21-10  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Mercoledì.
+
+R21-11  Cornelio · Antonio Farina - Expressive and Warm
+[shocked] Già?!
+
+R21-12  Camionista · da scegliere
+[warm] Un caffè e via, che ho ancora trecento chilometri. Grazie che ci siete.
+
+R21-13  Cornelio · Antonio Farina - Expressive and Warm
+[softly] Questa è la mia preferita.
+
+R21-14  Ugo · Chris Basetta - Deep, Low and Engaging
+[softly] Anche la mia. Non dirlo a nessuno.
+
+R21-15  Ugo · Chris Basetta - Deep, Low and Engaging
+Da Dantès, quando gli altri chiudono, noi accendiamo le luci. Aperti H24, a Frattocchie.
+
+
+REEL 22 · Turno di notte #2 · Alle 5 di mattina: colazione o cena?
+12 battute · 681 caratteri · voci da scegliere: BRUNO, CIRO
+
+R22-01  Bruno · da scegliere
+[tired] Un cornetto e una camomilla. Per me è la cena: ho staccato adesso.
+
+R22-02  Ciro · da scegliere
+[energetic] Un cornetto e un caffè doppio. Per me è la colazione: attacco adesso.
+
+R22-03  Bruno · da scegliere
+[firm] Io non ho ancora dormito: è ancora ieri.
+
+R22-04  Ciro · da scegliere
+[firm] Io ho dormito: è già oggi.
+
+R22-05  Cornelio · Antonio Farina - Expressive and Warm
+[confused] Ugo… sullo scontrino scrivo colazione o cena?
+
+R22-06  Ugo · Chris Basetta - Deep, Low and Engaging
+Alle cinque ci sono due fusi orari: chi stacca e chi attacca.
+
+R22-07  Ugo · Chris Basetta - Deep, Low and Engaging
+Se fai la notte, il caffè prendilo a inizio turno. Alla fine no, se no non dormi.
+
+R22-08  Bruno · da scegliere
+Infatti: camomilla.
+
+R22-09  Ugo · Chris Basetta - Deep, Low and Engaging
+Calma, sono appena usciti. Uno per la cena, uno per la colazione.
+
+R22-10  Cornelio · Antonio Farina - Expressive and Warm
+[chewing] E questo è mio. Ho attaccato alle dieci: è pranzo.
+
+R22-11  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Tre fusi orari.
+
+R22-12  Ugo · Chris Basetta - Deep, Low and Engaging
+Colazione o cena, da Dantès il cornetto caldo c'è a tutte le ore. Voi che dite?
+
+
+REEL 23 · Turno di notte #3 · Il barista che indovina l'ordine
+15 battute · 803 caratteri · voci da scegliere: CLIENTE 1, CLIENTE 2, CLIENTE 3
+
+R23-01  Cornelio · Antonio Farina - Expressive and Warm
+[challenging] Scommettiamo un cornetto? Non indovini cosa ordina il prossimo.
+
+R23-02  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Cappuccino senza cacao e cornetto vuoto.
+
+R23-03  Cliente 1 · da scegliere
+[cheerfully] Buongiorno! Cappuccino senza cacao e cornetto vuoto.
+
+R23-04  Cornelio · Antonio Farina - Expressive and Warm
+[shocked] Fortuna! Il prossimo!
+
+R23-05  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Ristretto. Lo beve in piedi e scappa.
+
+R23-06  Cliente 2 · da scegliere
+[hurried] Un ristretto al volo, grazie!
+
+R23-07  Ugo · Chris Basetta - Deep, Low and Engaging
+Occhiali da sole alle quattro: acqua frizzante e caffè doppio.
+
+R23-08  Cliente 3 · da scegliere
+[hoarse] Acqua frizzante… e un caffè doppio.
+
+R23-09  Cornelio · Antonio Farina - Expressive and Warm
+[panicked] Come fai?!
+
+R23-10  Ugo · Chris Basetta - Deep, Low and Engaging
+Non leggo nel pensiero. Guardo tre cose: l'orario, le mani e la fretta.
+
+R23-11  Ugo · Chris Basetta - Deep, Low and Engaging
+E quasi tutti prendono sempre la stessa cosa: due volte che vieni, me lo ricordo.
+
+R23-12  Cornelio · Antonio Farina - Expressive and Warm
+[eager] Questa la indovino io! Zia: macchiato caldo!
+
+R23-13  Zia · Elettra - Mature actress
+[firm] Una spremuta, un tè verde e un cornetto al pistacchio.
+
+R23-14  Ugo · Chris Basetta - Deep, Low and Engaging
+[softly] Lei no. Lei è imprevedibile.
+
+R23-15  Ugo · Chris Basetta - Deep, Low and Engaging
+Da Dantès «il solito» te lo ricordiamo noi. Tu devi solo entrare.
+
+
+REEL 24 · Turno di notte #4 · Il primo turno di notte di Cornelio
+13 battute · 648 caratteri · voci da scegliere: CLIENTE, COLLEGA
+
+R24-01  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Primo turno di notte! Sarà facilissimo!
+
+R24-02  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Vedremo.
+
+R24-03  Cornelio · Antonio Farina - Expressive and Warm
+[cheerfully] Tazzina a destra, tazzina a sinistra!
+
+R24-04  Cornelio · Antonio Farina - Expressive and Warm
+[excited] Dieci cornetti, arrivano!
+
+R24-05  Cornelio · Antonio Farina - Expressive and Warm
+[tired] Tu mi capisci. Tu non dormi mai.
+
+R24-06  Cliente · da scegliere
+Un caffè, per favore.
+
+R24-07  Cornelio · Antonio Farina - Expressive and Warm
+[mumbling] Un caffè… vuoto… alla crema… col latte… di mamma…
+
+R24-08  Ugo · Chris Basetta - Deep, Low and Engaging
+Un caffè normale, signore. Lui è in pausa.
+
+R24-09  Ugo · Chris Basetta - Deep, Low and Engaging
+Regole della notte. Uno: il caffè forte all'inizio, non alla fine. Due: mangia leggero. Tre: alle tre non sederti mai. Se ti siedi, è finita.
+
+R24-10  Cornelio · Antonio Farina - Expressive and Warm
+[croaky] Ugo… il sole. Esiste ancora.
+
+R24-11  Collega · da scegliere
+[cheerfully] Buongiorno! Com'è andata la prima notte?
+
+R24-12  Cornelio · Antonio Farina - Expressive and Warm
+[tired] Facilissima.
+
+R24-13  Ugo · Chris Basetta - Deep, Low and Engaging
+Trent'anni di notti. Il mio segreto? Il cornetto delle tre, da Dantès. Aperti H24.
+
+
+REEL 25 · Turno di notte #5 · Il camionista dei due caffè
+14 battute · 687 caratteri · voci da scegliere: RITA, SANDRO
+
+R25-01  Sandro · da scegliere
+[warm] Ugo, il solito: due caffè. Uno qui, e uno da portare via.
+
+R25-02  Cornelio · Antonio Farina - Expressive and Warm
+[whispers] Ugo… a chi lo porta?
+
+R25-03  Ugo · Chris Basetta - Deep, Low and Engaging
+[softly] Dieci anni, tutte le notti. Non gliel'ho mai chiesto.
+
+R25-04  Cornelio · Antonio Farina - Expressive and Warm
+[dramatically] Un fantasma? Un gatto che guida? Un agente segreto?
+
+R25-05  Cornelio · Antonio Farina - Expressive and Warm
+[firm] Io lo seguo.
+
+R25-06  Rita · da scegliere
+[annoyed] Era ora! Dieci anni che me lo porti freddo!
+
+R25-07  Sandro · da scegliere
+[defensive] Amore, io lo prendo caldo! Sei tu che ti svegli dopo mezz'ora!
+
+R25-08  Rita · da scegliere
+E tu chi sei?
+
+R25-09  Cornelio · Antonio Farina - Expressive and Warm
+[busted] Io… sono il caffè. Cioè, il barista.
+
+R25-10  Rita · da scegliere
+Ragazzo, di' al barista: il mio lo voglio col coperchio.
+
+R25-11  Ugo · Chris Basetta - Deep, Low and Engaging
+Lo sapevo da dieci anni. Aspettavo che lo chiedesse lei.
+
+R25-12  Cornelio · Antonio Farina - Expressive and Warm
+[moved] Quindi era una storia d'amore.
+
+R25-13  Ugo · Chris Basetta - Deep, Low and Engaging
+Tutti i caffè delle tre lo sono.
+
+R25-14  Ugo · Chris Basetta - Deep, Low and Engaging
+Per chi viaggia di notte, sulla Nettunense c'è sempre una luce accesa: Dantès.
+
+
+REEL 26 · Aperitivo Academy #1 · Lo spritz perfetto e il mito del ghiaccio
+12 battute · 748 caratteri · voci da scegliere: DAVIDE
+
+R26-01  Davide · da scegliere
+[sly] Uno spritz senza ghiaccio. Così c'è più roba.
+
+R26-02  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Più roba?
+
+R26-03  Ugo · Chris Basetta - Deep, Low and Engaging
+Senza ghiaccio l'alcol è lo stesso: hai solo un drink caldo, o un bicchiere mezzo vuoto.
+
+R26-04  Ugo · Chris Basetta - Deep, Low and Engaging
+E il ghiaccio, tanto: tanti cubetti tengono freddo e si sciolgono piano. Pochi si sciolgono subito, e annacquano.
+
+R26-05  Davide · da scegliere
+[shocked] Quindi mi sono fregato da solo per anni?
+
+R26-06  Ugo · Chris Basetta - Deep, Low and Engaging
+La ricetta: tre, due, uno.
+
+R26-07  Ugo · Chris Basetta - Deep, Low and Engaging
+Calice pieno di ghiaccio. Tre parti di prosecco, due di bitter, una di soda. Fetta d'arancia e una girata.
+
+R26-08  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] Il mio l'ho fatto uno, due, tre. È più ordinato!
+
+R26-09  Davide · da scegliere
+[disgusted] Sa di… acqua frizzante triste.
+
+R26-10  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] È lo spritz al contrario. Lo serviamo solo ai nemici.
+
+R26-11  Ugo · Chris Basetta - Deep, Low and Engaging
+E uno basta. Chi guida, invece, prende l'analcolico.
+
+R26-12  Ugo · Chris Basetta - Deep, Low and Engaging
+Lo spritz tre-due-uno lo trovi da Dantès, nel giardino con le lucine sull'Appia.
+
+
+REEL 27 · Aperitivo Academy #2 · Il drink di chi guida
+13 battute · 714 caratteri · voci da scegliere: LUCA, SARA
+
+R27-01  Cornelio · Antonio Farina - Expressive and Warm
+[sad] Stasera guido io. A me tocca l'acqua del rubinetto.
+
+R27-02  Ugo · Chris Basetta - Deep, Low and Engaging
+Chi guida non beve acqua triste. Guarda.
+
+R27-03  Ugo · Chris Basetta - Deep, Low and Engaging
+Uno: il bicchiere. Bello, freddo, pieno di ghiaccio. L'occhio beve per primo.
+
+R27-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Due: una base amara. Un bitter analcolico, o pompelmo rosa e acqua tonica. L'amaro lo fa sembrare un drink da grandi.
+
+R27-05  Ugo · Chris Basetta - Deep, Low and Engaging
+Tre, il trucco dei barman: schiacci la buccia d'arancia sopra il bicchiere. Escono gli oli, e il drink profuma.
+
+R27-06  Ugo · Chris Basetta - Deep, Low and Engaging
+Rametto di rosmarino. Fatto.
+
+R27-07  Luca · da scegliere
+[jealous] Ma che è quello? Lo voglio anch'io!
+
+R27-08  Cornelio · Antonio Farina - Expressive and Warm
+[heroic] Fermo! Questo è il drink di chi guida! Indietro!
+
+R27-09  Sara · da scegliere
+Ugo, ne fai altri due uguali?
+
+R27-10  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Volentieri. Allora guidate voi?
+
+R27-11  Luca · da scegliere
+[quickly] Guido io!
+
+R27-12  Sara · da scegliere
+[quickly] No, guido io!
+
+R27-13  Cornelio · Antonio Farina - Expressive and Warm
+Da Dantès chi guida beve bene lo stesso. Chiedete l'analcolico di Ugo!
+
+
+REEL 28 · Aperitivo Academy #3 · Il tagliere: il nostro contro quello di Cornelio
+12 battute · 740 caratteri · voci da scegliere: CLIENTE
+
+R28-01  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] Ecco il tagliere per due!
+
+R28-02  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Cornelio. È una forma intera di pecorino.
+
+R28-03  Cornelio · Antonio Farina - Expressive and Warm
+[cheerfully] Così non finisce!
+
+R28-04  Ugo · Chris Basetta - Deep, Low and Engaging
+Regola del tre: tre salumi, tre formaggi, tre cose croccanti. Grissini, olive, frutta secca.
+
+R28-05  Ugo · Chris Basetta - Deep, Low and Engaging
+I formaggi in senso orario, dal più delicato al più forte. Si mangiano in quell'ordine, così il forte non copre il delicato.
+
+R28-06  Ugo · Chris Basetta - Deep, Low and Engaging
+I salumi non si stendono: si piegano, a ventaglio o a rosa. Il tagliere sembra pieno, e si prendono con due dita.
+
+R28-07  Ugo · Chris Basetta - Deep, Low and Engaging
+E il segreto: i formaggi fuori dal frigo mezz'ora prima. Freddi non sanno di niente.
+
+R28-08  Cornelio · Antonio Farina - Expressive and Warm
+[proudly] A fisarmonica!
+
+R28-09  Ugo · Chris Basetta - Deep, Low and Engaging
+[deadpan] Quella non si suona.
+
+R28-10  Cliente · da scegliere
+[confused] Bello! Ma… non era per due?
+
+R28-11  Cornelio · Antonio Farina - Expressive and Warm
+[chewing] Lo era. L'ho assaggiato. Per sicurezza.
+
+R28-12  Ugo · Chris Basetta - Deep, Low and Engaging
+Il tagliere dell'aperitivo lo trovi da Dantès. Il mio, eh. Non il suo.

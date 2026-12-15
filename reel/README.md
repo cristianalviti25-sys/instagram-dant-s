@@ -23,6 +23,8 @@ Dopo i reel 2-10 i copioni sono stati riscritti: 30 reel da circa 50-60 secondi,
 | [`COPIONI-30-REEL.txt`](COPIONI-30-REEL.txt) | I 30 copioni da approvare: gancio, scene e battute con i tempi stimati, scritte a schermo, finale con Dantès, «È vero?» e cose da controllare |
 | [`copioni/copioni-30.src`](copioni/copioni-30.src) | Il sorgente dei copioni: si modifica questo, non il .txt |
 | [`copioni/anteprima-grafica/`](copioni/anteprima-grafica/) | L'anteprima della grafica nello stile dell'immagine di riferimento (titolo del gancio, passaggi del trucco, sottotitoli, firma) e la pagina HTML che la disegna |
+| [`copioni/VOCI-ELEVENLABS.txt`](copioni/VOCI-ELEVENLABS.txt) | Le 389 battute pronte per ElevenLabs, reel per reel (prima il 29 e il 30): voce, tono tra parentesi quadre, testo e caratteri da spendere |
+| [`copioni/voci-elevenlabs.json`](copioni/voci-elevenlabs.json) | Le stesse battute con i `voice_id`, per generarle in automatico |
 
 Per rigenerare il documento dopo una modifica al sorgente:
 
@@ -31,6 +33,16 @@ PYTHONDONTWRITEBYTECODE=1 python3 tools/make_copioni.py
 ```
 
 Il programma calcola i tempi con 2,35 parole al secondo (la velocità misurata sulle voci ElevenLabs dei reel 2-10), 0,3 secondi tra una battuta e l'altra e 3 secondi di firma, e avvisa se un reel esce da 45-62 secondi. Si ferma con un errore se trova un tono che non sa tradurre per ElevenLabs o un reel che alla fine non nomina Dantès.
+
+Per rifare le battute per ElevenLabs dopo una modifica al sorgente:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 tools/voci_elevenlabs.py
+```
+
+- **Voci (modello Eleven v4):** Ugo è «Chris Basetta - Deep, Low and Engaging», la variante col timbro più vicino alle voci della versione 1. Cornelio è «Antonio Farina», la Zia è «Elettra - Mature actress», Raffaele è «Raf - Warm, Conversational». Le voci delle comparse sono ancora da scegliere.
+- **Costo:** Eleven v4 conta un credito per carattere, tag compresi, per ogni versione generata. Tutte le 389 battute fanno 21.861 caratteri.
+- **Licenza:** le voci fatte con il piano gratuito di ElevenLabs non si possono usare per scopi commerciali, nemmeno dopo il passaggio a un piano a pagamento. I reel sono pubblicità del bar, quindi le voci vanno generate quando un piano a pagamento è già attivo (dallo Starter in su).
 
 ## I reel 2-10
 

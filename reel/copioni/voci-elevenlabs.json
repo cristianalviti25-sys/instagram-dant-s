@@ -1,0 +1,3892 @@
+[
+ {
+  "codice": "R29-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[panicked] Ugo… le luci mi hanno addobbato.",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Ti stanno bene. Lampeggi pure a tempo.",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Ti insegno un addobbo che non si attacca addosso: il cappuccino con l'albero.",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Uno: ritagli un albero da un cartoncino. È la tua mascherina.",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Due: la schiuma deve essere ferma e liscia. Se è piena di bolle, il cacao affonda.",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Tre: mascherina sopra la tazza, cacao col colino, e la togli dritta, verso l'alto. Senza tremare.",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-07",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Ugo, ho un'idea! La mascherina gigante!",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-08",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[firm] Cornè.",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-09",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[nervous] …Zia, sei diventata una renna.",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-10",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[sneezes] Etciù!",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Buon Natale.",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-12",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[proudly] Comunque l'albero più bello del bar è lui.",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-13",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Da Dantès Natale è H24: siamo aperti anche il 25. Il cappuccino con l'albero ve lo facciamo noi.",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R29-ALT1",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il cappuccino con l'albero ve lo facciamo noi da Dantès, per tutte le feste.",
+  "reel": "29",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[cheerfully] La Befana vien di notte… con i cornetti caldi caldi!",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Cornelio. Si vedono le scarpe da ginnastica.",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-03",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[whispers] Sst! Sono la Befana del bar. Ai buoni porto i cornetti!",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-04",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[dramatically] La Befana di questa famiglia sono io!",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-05",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": "CORNELIO+ZIA",
+  "prompt": "[shouting] Porto io!",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-05",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": "CORNELIO+ZIA",
+  "prompt": "[shouting] Porto io!",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[sighs] Pure a gennaio.",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-07",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[firm] E a te, Cornè, il carbone. Quest'anno hai fatto esplodere il latte, la carbonara a frittata e lo spritz al contrario.",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-08",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[sad] Il carbone…",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-09",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[amazed] Ma è buono!",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Certo. Il carbone della Befana è zucchero: zucchero, un po' d'albume e colorante nero.",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-11",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Allora l'anno prossimo faccio il cattivo apposta!",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-12",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": "UGO+ZIA",
+  "prompt": "[deadpan] No.",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-12",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": "UGO+ZIA",
+  "prompt": "[deadpan] No.",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R30-13",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "La Befana passa una volta l'anno. I cornetti da Dantès, tutti i giorni, a tutte le ore.",
+  "reel": "30",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[panicked] Ugo… il latte è esploso.",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Il latte si monta, Cornelio. Non si fa esplodere.",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Uno: latte e lattiera freddi, e mai fino all'orlo. Deve avere spazio per crescere.",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-04",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] Io l'avevo riempita fino all'orlo.",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Si vede.",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Due: punta appena sotto la superficie. Senti il sibilo? È l'aria che entra.",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-07",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[confused] E se fa «blub blub»?",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-08",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Stai facendo il bagnoschiuma.",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Tre: scendi e fallo girare. Quando la lattiera scotta e non la tieni più, sei a sessanta gradi: chiudi.",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-10",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Un cuore anche a me!",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] È un cornetto, Cornelio.",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-12",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[happily] Allora mi è venuta fame.",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R01-13",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Se a casa non ti viene, il cappuccino col cuore te lo facciamo noi da Dantès. Anche alle tre di notte.",
+  "reel": "01",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R02-01",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Vuoi sapere se il bar dove sei fa un buon caffè? Guarda lo zucchero.",
+  "reel": "02",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R02-02",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] Fatto! Caffè in tre secondi. Record!",
+  "reel": "02",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R02-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Affonda subito: niente crema. Questa è acqua sporca.",
+  "reel": "02",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R02-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "L'espresso vero: sette grammi macinati al momento, pressati dritti. Venticinque secondi: deve scendere lento, come miele.",
+  "reel": "02",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R02-05",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[whining] Venticinque secondi? Io non so aspettare!",
+  "reel": "02",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R02-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Guarda: crema color nocciola. Regge lo zucchero qualche secondo, poi lo lascia scendere piano.",
+  "reel": "02",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R02-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Seconda prova: aprila col cucchiaino. Se si richiude da sola, il caffè è fatto bene.",
+  "reel": "02",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R02-08",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[amazed] Si è richiusa! È magia!",
+  "reel": "02",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R02-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] No. È pazienza.",
+  "reel": "02",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R02-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] E comunque, Cornelio: questo video dura più di venticinque secondi. E l'hai guardato tutto.",
+  "reel": "02",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R02-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "La prova dello zucchero venite a farla da Dantès. A qualsiasi ora: siamo aperti H24.",
+  "reel": "02",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R03-01",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[outraged] Cornè, io ho chiesto un macchiato. Questo che è, un acquario?",
+  "reel": "03",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R03-02",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] È un latte macchiato, zia! Più grande: ci guadagni!",
+  "reel": "03",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R03-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[sighs] Cornelio. Il nome ti dice chi comanda.",
+  "reel": "03",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R03-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Caffè macchiato: un caffè, con una macchia di latte. Comanda il caffè.",
+  "reel": "03",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R03-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Latte macchiato: latte, con una macchia di caffè. Prima il latte, poi il caffè versato piano: tre strati.",
+  "reel": "03",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R03-06",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[amazed] Tre piani! Come un palazzo!",
+  "reel": "03",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R03-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il cappuccino invece: prima il caffè, poi il latte montato sopra.",
+  "reel": "03",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R03-08",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Ho capito! Il cornetto macchiato è un cornetto con una macchia di caffè!",
+  "reel": "03",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R03-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Quello si chiama inzuppato.",
+  "reel": "03",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R03-10",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[satisfied] Ecco. Macchia piccola, tazzina calda. Così si fa.",
+  "reel": "03",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R03-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Macchiato, latte macchiato o cappuccino: da Dantès comanda il cliente. Basta che lo dici bene.",
+  "reel": "03",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[cheerfully] Tazzina dal freezer: così il caffè è più fresco!",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[alarmed] Fermo! Il caffè si serve caldo.",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Hai notato dove teniamo le tazzine? Sopra la macchina: è lo scaldatazze.",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Venticinque millilitri di caffè: se la tazzina è fredda gli ruba il calore, e la crema dura meno.",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-05",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Ugo, ho un'idea! Le scaldo col phon!",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] No.",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-07",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Sotto le ascelle?",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-08",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[disgusted] Ancora più no.",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "A casa: sciacquala con l'acqua calda e versaci subito il caffè.",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-10",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "E il bicchiere d'acqua?",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Prima del caffè, signora: pulisce la bocca, così il caffè lo senti tutto.",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-12",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] Io lo bevo dopo, per togliermi il sapore del caffè!",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-13",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[shocked] E allora che lo prendi a fare?",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R04-14",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Da Dantès le tazzine stanno sempre al caldo. Anche alle quattro di mattina.",
+  "reel": "04",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R05-01",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[laughs] Cornè, ma sei diventato Babbo Natale?",
+  "reel": "05",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R05-02",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[coughing] Lo zucchero… mi ha attaccato!",
+  "reel": "05",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R05-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Lo zucchero non attacca. Sei tu che respiri. Tre regole.",
+  "reel": "05",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R05-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Uno: mai tirare su il fiato mentre mordi. Se respiri, lo zucchero ti va dritto in gola.",
+  "reel": "05",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R05-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Due: tovagliolo sotto, e testa avanti sopra il piattino. Lo zucchero cade lì, non sulla maglietta.",
+  "reel": "05",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R05-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Tre: cerca il buchino da dove l'hanno riempito, e mordi da lì. Se mordi dall'altra parte, la crema scappa dal buco.",
+  "reel": "05",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R05-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Cornelio. Tra un morso e l'altro, respirare si può.",
+  "reel": "05",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R05-08",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[gasping] Ah! E me lo dici adesso?",
+  "reel": "05",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R05-09",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[delighted] Buonissimo!",
+  "reel": "05",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R05-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] …Zia.",
+  "reel": "05",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R05-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "I bomboloni li trovi da Dantès. Lo zucchero a velo in faccia è in omaggio.",
+  "reel": "05",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-01",
+  "chi": "PIGNOLO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[precise] Un macchiato. Caldo, ma non bollente. Al vetro.",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-02",
+  "chi": "PIGNOLO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[precise] Vetro sciacquato con acqua calda, ma asciutto. Latte di soia, schiumato a parte. Zucchero di canna, già girato.",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-03",
+  "chi": "PIGNOLO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[precise] E la schiuma: tre cucchiaini. Non due. Tre.",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-04",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[confused] Quindi… un cappuccino?",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-05",
+  "chi": "PIGNOLO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "No.",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[calm] Ripeto, così non sbaglio: macchiato al vetro, caldo non bollente. Soia a parte, tre cucchiaini. Canna, girato.",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-07",
+  "chi": "PIGNOLO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[impressed] Esatto.",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-08",
+  "chi": "PIGNOLO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[satisfied] Perfetto. È per mia moglie. Io prendo un caffè normale.",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-09",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[devastated] Normale?!",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-10",
+  "chi": "MOGLIE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[cheerfully] Amore, oggi lo prendo normale anch'io.",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Due caffè normali. E il macchiato impossibile… lo bevi tu.",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-12",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[amazed] …È buonissimo.",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R06-13",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Da Dantès il caffè si fa come lo vuoi tu. Anche se poi cambi idea.",
+  "reel": "06",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-01",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[solemn] Silenzio in aula! Si apre il processo.",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-02",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[solemn] L'imputato, alle ventidue, dopo una pizza, ha ordinato… un cappuccino.",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-03",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[dramatically] Vostro onore, il latte sopra la pizza! È un crimine contro lo stomaco!",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-04",
+  "chi": "MARCO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[defensive] Avevo freddo! E mi piace!",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[solemn] I fatti.",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Primo: nessuna legge vieta il cappuccino dopo le undici. È un'abitudine.",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Secondo: il cappuccino è una colazione. Latte e caffè sono quasi un pasto: dopo mangiato, si prende il caffè.",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-08",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Terzo: nel resto del mondo lo bevono a tutte le ore. E stanno benissimo.",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-09",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[outraged] Obiezione!",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Respinta.",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[solemn] La corte assolve l'imputato. Pena: domattina, cappuccino e cornetto. Come si deve.",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-12",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Allora un cappuccino pure a me!",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-13",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[stern] Tu no. Tu sei di turno.",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R07-14",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Da Dantès il cappuccino si ordina a qualsiasi ora: siamo aperti H24. E voi: colpevole o innocente?",
+  "reel": "07",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[whispers] Ugo… a quest'ora entrano solo i vampiri.",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Metti giù i grissini.",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-03",
+  "chi": "RAFFAELE",
+  "voce": "Raf - Warm, Conversational",
+  "voice_id": "6HCIm4JAL5AF0sSi7qZd",
+  "insieme": null,
+  "prompt": "[tired] Buonanotte… cioè, buongiorno. Un caffè, per favore.",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-04",
+  "chi": "RAFFAELE",
+  "voce": "Raf - Warm, Conversational",
+  "voice_id": "6HCIm4JAL5AF0sSi7qZd",
+  "insieme": null,
+  "prompt": "[warm] Grazie, Ugo. Grazie che siete aperti.",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-05",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[whispers] Come facevi a saperlo?",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[softly] Tutte le notti, alle tre e cinque. Finisce il turno in ospedale: dodici ore in piedi.",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-07",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[confused] E col caffè poi dorme?",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-08",
+  "chi": "RAFFAELE",
+  "voce": "Raf - Warm, Conversational",
+  "voice_id": "6HCIm4JAL5AF0sSi7qZd",
+  "insieme": null,
+  "prompt": "[laughs] Dopo dodici ore, dormirei pure sopra la macchina del caffè.",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-09",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[softly] Questo glielo offro io. Per chi lavora quando gli altri dormono.",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-10",
+  "chi": "RAFFAELE",
+  "voce": "Raf - Warm, Conversational",
+  "voice_id": "6HCIm4JAL5AF0sSi7qZd",
+  "insieme": null,
+  "prompt": "[touched] Ragazzo… grazie.",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Bel gesto. Lo paghi tu, però.",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-12",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[resigned] …Lo sapevo.",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-13",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[curious] E i vampiri?",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-14",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Non esistono. Esistono gli infermieri, i camionisti, i fornai. Quelli che tengono accesa la notte.",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R08-15",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Per loro, da Dantès la luce è sempre accesa. Aperti H24, a Frattocchie.",
+  "reel": "08",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": "CORNELIO+ZIA",
+  "prompt": "[shouting] Offro io!",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-01",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": "CORNELIO+ZIA",
+  "prompt": "[shouting] Offro io!",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-02",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[firm] Cornè, metti via il portafoglio. Sei mio nipote.",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-03",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[firm] Zia, giù le mani dalla borsetta!",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-04",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[innocent] Vado un attimo in bagno.",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-05",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[whispers] Ugo, pago io. Lui non lo deve sapere.",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Signora, è già pagato.",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-07",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[shocked] E da chi?!",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-08",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[smug] Ho pagato appena sono entrato. Mossa tre.",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-09",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[indignant] E allora questi li tieni tu!",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Facciamo così: con questi lascio un caffè sospeso.",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-11",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[proudly] È un'usanza di Napoli: paghi un caffè per chi arriva dopo, e magari non può permetterselo.",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-12",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Signor Peppe, il caffè oggi è già pagato.",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-13",
+  "chi": "PEPPE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[surprised] Ah sì? E da chi?",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-14",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": "CORNELIO+ZIA",
+  "prompt": "[shouting] Da me!",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-14",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": "CORNELIO+ZIA",
+  "prompt": "[shouting] Da me!",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-15",
+  "chi": "PEPPE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[laughs] Calma, calma. Allora stavolta offro io a voi.",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-16",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[sighs] Si ricomincia.",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R09-17",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Da Dantès un caffè sospeso lo potete lasciare quando volete. Chi arriva dopo ringrazia.",
+  "reel": "09",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R10-01",
+  "chi": "AMICI",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[shouting] Uno spritz! Per me una birra! Io un succo! Prosecco! Analcolico!",
+  "reel": "10",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R10-02",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[panicked] Piano! Uno alla volta! Ugo, passami una penna!",
+  "reel": "10",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R10-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[calm] Niente penna. Guarda.",
+  "reel": "10",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R10-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Parti da chi paga e gira in senso orario. Ogni drink lo attacchi a una cosa che vedi.",
+  "reel": "10",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R10-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Cappello: spritz. Occhiali: birra piccola. Barba: succo senza ghiaccio. Giacca rossa: prosecco. Chiavi della macchina: analcolico.",
+  "reel": "10",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R10-06",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[amazed] Ma come fai?",
+  "reel": "10",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R10-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Trent'anni di bancone. E le chiavi della macchina le guardo sempre per prime.",
+  "reel": "10",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R10-08",
+  "chi": "CAPPELLO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[cheerfully] Anzi, sapete che c'è? Facciamo tutti spritz!",
+  "reel": "10",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R10-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[calm] Quattro spritz. E un analcolico.",
+  "reel": "10",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R10-10",
+  "chi": "CHIAVI",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[pleading] Dai, Ugo, uno solo…",
+  "reel": "10",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R10-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[firm] Chi guida non cambia idea. Però il tuo è il più bello del tavolo.",
+  "reel": "10",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R10-12",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "L'aperitivo da Dantès ordinatelo come volete. Tanto Ugo si ricorda tutto.",
+  "reel": "10",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R11-01",
+  "chi": "CLIENTE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "Per me una carbonara. Con la panna, che è più cremosa.",
+  "reel": "11",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R11-02",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[panicked] Ugo! Presto, il pecorino!",
+  "reel": "11",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R11-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[weakly] La cremina della carbonara non viene dalla panna. Viene dalla tecnica.",
+  "reel": "11",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R11-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Uno: guanciale, non pancetta. Senza olio, finché è croccante. Il grasso non si butta: è oro.",
+  "reel": "11",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R11-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Due: in una ciotola tuorli, pecorino romano e tanto pepe. Una crema densa.",
+  "reel": "11",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R11-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Tre, il segreto: fuoco spento. Pasta nel guanciale, poi le uova e un goccio d'acqua di cottura.",
+  "reel": "11",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R11-07",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] Fatto! È venuta bella compatta!",
+  "reel": "11",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R11-08",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Quella è una frittata di spaghetti. Buona. Ma non è carbonara.",
+  "reel": "11",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R11-09",
+  "chi": "CLIENTE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[amazed] È cremosissima! Ma la panna dov'è?",
+  "reel": "11",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R11-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Non c'è. C'è il fuoco spento.",
+  "reel": "11",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R11-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "La carbonara così la trovi alla tavola calda di Dantès, sulla Nettunense. Senza panna. Giuro.",
+  "reel": "11",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R12-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[sad] Ugo, la cacio e pepe mi è venuta… a palline.",
+  "reel": "12",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R12-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Degli scienziati ci hanno vinto un premio. Hanno studiato proprio i tuoi grumi.",
+  "reel": "12",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R12-03",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] Allora sono famoso!",
+  "reel": "12",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R12-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il pecorino, sopra i sessantacinque gradi, fa i grumi. Lo salva l'amido.",
+  "reel": "12",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R12-05",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[dramatically] Sessantatré… sessantaquattro… sessantacinque… Grumo!",
+  "reel": "12",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R12-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il trucco. Uno: pasta in poca acqua, così si riempie di amido.",
+  "reel": "12",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R12-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Due: in una ciotola pecorino e un mestolo d'acqua di cottura tiepida. Mescoli: viene una crema.",
+  "reel": "12",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R12-08",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Tre: pepe tostato in padella, la pasta, e fuori dal fuoco la crema. Giri forte.",
+  "reel": "12",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R12-09",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[amazed] È una crema! Ugo, sei uno scienziato!",
+  "reel": "12",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R12-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] No. Sono romano. Gli scienziati ci sono arrivati dopo.",
+  "reel": "12",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R12-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Se a casa ti viene a palline, la cacio e pepe te la facciamo noi da Dantès. Senza laurea in fisica.",
+  "reel": "12",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-01",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": "UGO+ZIA",
+  "prompt": "[shouting] Nooo!",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-01",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": "UGO+ZIA",
+  "prompt": "[shouting] Nooo!",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-02",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[confused] Che c'è? Nonna la cipolla la metteva!",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-03",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[outraged] Nonna era di Napoli, Cornè!",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Ad Amatrice la ricetta è scritta, ed è pure tutelata dall'Europa.",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Guanciale, pecorino, pomodoro, vino bianco, pepe o peperoncino. La cipolla no. L'aglio nemmeno.",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-06",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[whispers] E la pancetta?",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Guanciale. Sempre guanciale. E adesso il trucco.",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-08",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Guanciale a listarelle, rosolato piano, sfumato col vino. Poi lo togli dalla padella: così resta croccante.",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Nel suo grasso cuoci il pomodoro. Alla fine pasta, guanciale e pecorino, fuori dal fuoco.",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-10",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[moved] Questa sì. Questa è amatriciana.",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-11",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[crying] Non piango per la cipolla. Piango perché avevo ragione.",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-12",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": "UGO+ZIA",
+  "prompt": "[deadpan] No.",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-12",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": "UGO+ZIA",
+  "prompt": "[deadpan] No.",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R13-13",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "L'amatriciana senza cipolla la trovi da Dantès, alla tavola calda sulla Nettunense. E voi, la cipolla la mettete?",
+  "reel": "13",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-01",
+  "chi": "EMILY",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "A latte, please!",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-02",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] Ecco! Latte!",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-03",
+  "chi": "EMILY",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "…Just milk?",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Cinque regole, e nessuno capisce che sei turista.",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Uno: «latte» è il latte. Se lo vuoi col caffè, chiedi un caffellatte, o un cappuccino.",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Due: non dire «espresso». Da noi si dice «un caffè». Che altro caffè vuoi che sia?",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Tre: ristretto è più corto, lungo ha più acqua, al vetro è nel bicchierino.",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-08",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Quattro: in tanti bar prima si paga alla cassa, poi si dà lo scontrino al bancone.",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Cinque: il caffè si beve al bancone, in piedi. Tre sorsi, e via.",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-10",
+  "chi": "EMILY",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[strong Roman accent] Ao! Un caffè ar vetro e un cornetto, grazie!",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-11",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[shocked] È più romana de me!",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-12",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Uàn latte, plis!",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-13",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Ecco. Latte.",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R14-14",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Da Dantès capiamo tutte le lingue. Pure il romano.",
+  "reel": "14",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R15-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[shocked] Pizza rossa? Alle sette di mattina?!",
+  "reel": "15",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R15-02",
+  "chi": "OPERAIO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[chewing] E quando la devo mangiare? Alle sette attacco a lavorare.",
+  "reel": "15",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R15-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "A Roma la pizza rossa ha un orario solo: sempre.",
+  "reel": "15",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R15-04",
+  "chi": "STUDENTESSA",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[cheerfully] Merenda, tra una lezione e l'altra.",
+  "reel": "15",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R15-05",
+  "chi": "IMPIEGATO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[hurried] Pranzo in cinque minuti.",
+  "reel": "15",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R15-06",
+  "chi": "NONNA",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[warm] Per il nipote, dopo la scuola.",
+  "reel": "15",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R15-07",
+  "chi": "RAGAZZO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[excited] Due rosse! Alle due di notte!",
+  "reel": "15",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R15-08",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] Quella che avanza la scaldo al microonde!",
+  "reel": "15",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R15-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Quella è una gomma da masticare al pomodoro.",
+  "reel": "15",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R15-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il trucco: padella calda, la pizza dentro, coperchio sopra. Due minuti a fuoco medio. Sotto torna croccante, sopra resta morbida.",
+  "reel": "15",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R15-11",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[amazed] Croccante! Come appena sfornata!",
+  "reel": "15",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R15-12",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "La pizza rossa la trovi da Dantès: a colazione, a pranzo, a merenda… e alle tre di notte. Siamo aperti H24.",
+  "reel": "15",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R16-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[tired] Ugo, tre caffè. Devo digerire carbonara, amatriciana e tiramisù.",
+  "reel": "16",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R16-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Tre caffè? Per digerire? Sfatiamo un mito.",
+  "reel": "16",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R16-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il caffè non digerisce al posto tuo. Però sveglia lo stomaco: più succhi gastrici e più bile.",
+  "reel": "16",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R16-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Per questo ti senti meno pesante. È una spinta, non una magia.",
+  "reel": "16",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R16-05",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Allora con tre caffè la spinta è tripla!",
+  "reel": "16",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R16-06",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[hyper] Ho pulito tutto! Tazzine in ordine di colore! Ho contato i cornetti: centoventi!",
+  "reel": "16",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R16-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Ne avevamo cento.",
+  "reel": "16",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R16-08",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Uno basta. E con bruciore o reflusso, il caffè può peggiorarli.",
+  "reel": "16",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R16-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il vero trucco per digerire? Dieci minuti a piedi. Valgono più di tre tazzine.",
+  "reel": "16",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R16-10",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[shouting] Allora passeggio! Fino a Napoli!",
+  "reel": "16",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R16-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il caffè dopo pranzo da Dantès: uno, fatto bene. Se ne volete tre, ve li diamo in tre giorni.",
+  "reel": "16",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R17-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[whispers] Sono le tre. Ho dato il decaffeinato a Ugo. Vediamo se si addormenta.",
+  "reel": "17",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R17-02",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[confused] Ma… non si addormenta?",
+  "reel": "17",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R17-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Volevi darmi il decaffeinato.",
+  "reel": "17",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R17-04",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[busted] E come?!",
+  "reel": "17",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R17-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Ti ho visto. Sei in un video.",
+  "reel": "17",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R17-06",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[defensive] Tanto il decaffeinato non è caffè! È acqua marrone!",
+  "reel": "17",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R17-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Sbagliato. È caffè: stesso chicco, stessa tostatura. La caffeina la tolgono dal chicco ancora verde, prima di tostarlo.",
+  "reel": "17",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R17-08",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Ne resta pochissima: al massimo lo zero virgola uno per cento.",
+  "reel": "17",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R17-09",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[yawning] Va be'. Io intanto mi sveglio col mio caffè.",
+  "reel": "17",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R17-10",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[sleepy] Strano… ho ancora più sonno.",
+  "reel": "17",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R17-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Ho cambiato le tazzine. Il decaffeinato l'hai bevuto tu.",
+  "reel": "17",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R17-12",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Da Dantès il decaffeinato si fa con la stessa cura del caffè. Per chi alle tre di notte vuole dormire.",
+  "reel": "17",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-01",
+  "chi": "AMBROGIO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[strong Milanese accent] Una brioche e un caffè, grazie.",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-02",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] Ecco la brioche!",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-03",
+  "chi": "AMBROGIO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[confused] Ma no, la brioche! Quella lì!",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-04",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[offended] Quello è un cornetto!",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-05",
+  "chi": "CAMILLE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[strong French accent] Excusez-moi… c'est un croissant.",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Fermi tutti. Avete ragione tutti e tre. Più o meno.",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il croissant è francese: tanto burro e niente uova nell'impasto. Si sbriciola.",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-08",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il cornetto è italiano: con le uova, più morbido e più dolce. A Milano lo chiamano brioche.",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "E in Sicilia la brioche è questa: tonda, col tuppo, da inzuppare nella granita.",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Per riconoscerne uno buono: aprilo. Dentro deve avere gli strati, come un alveare. Compatto come un panino? No.",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-11",
+  "chi": "AMBROGIO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[confused] E allora come si chiama?",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-12",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[chewing] Io li chiamo… finiti.",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R18-13",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Cornetto, brioche o croissant: da Dantès chiamalo come vuoi, basta che lo prendi caldo.",
+  "reel": "18",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R19-01",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[firm] Cornè, un ristretto. Ma ristretto ristretto, che stanotte devo stare sveglia.",
+  "reel": "19",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R19-02",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] Giusto, zia! Più è corto, più è forte!",
+  "reel": "19",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R19-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Sicuro?",
+  "reel": "19",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R19-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Gioco: quale ha più caffeina? Uno, il ristretto. Due, il lungo. Avete tre secondi.",
+  "reel": "19",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R19-05",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[shouting] Uno! Il ristretto! Si sente che è più forte!",
+  "reel": "19",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R19-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Si sente di più, ma ha meno caffeina. Più acqua passa nel caffè, più caffeina si porta via.",
+  "reel": "19",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R19-07",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[shocked] Quindi per cinquant'anni ho bevuto il caffè sbagliato?!",
+  "reel": "19",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R19-08",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Dipende. Lei il ristretto lo prende per il gusto o per stare sveglia?",
+  "reel": "19",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R19-09",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[proudly] Per il gusto. Sveglia ci sto da sola.",
+  "reel": "19",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R19-10",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Allora a me un lungo lunghissimo!",
+  "reel": "19",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R19-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Ecco. In America questo lo chiamano caffè.",
+  "reel": "19",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R19-12",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Ristretto o lungo, da Dantès lo facciamo come serve a te. Anche alle tre di notte.",
+  "reel": "19",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R20-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[heartbroken] Ugo… il latte di mandorla non mi vuole bene.",
+  "reel": "20",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R20-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Non è colpa tua. È una questione di proteine.",
+  "reel": "20",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R20-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "La schiuma la tengono su le proteine e un po' di grassi. Il latte di mucca ne ha tanti. Quelli vegetali, dipende.",
+  "reel": "20",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R20-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Soia: tante proteine, monta bene. Avena «barista»: la più cremosa, perfetta per disegnare. Mandorla e riso: bolle grandi che spariscono.",
+  "reel": "20",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R20-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il trucco: cerca la scritta «barista» sulla confezione. Fredde di frigo, e non scaldarle troppo.",
+  "reel": "20",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R20-06",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Ugo, ho un'idea! Monto il latte detergente!",
+  "reel": "20",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R20-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Quello è per il viso, Cornelio.",
+  "reel": "20",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R20-08",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[moved] Un cuore! Da oggi sono vegano!",
+  "reel": "20",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R20-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Con il cornetto alla crema in mano?",
+  "reel": "20",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R20-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il cappuccino con il latte vegetale, fatto bene? Chiedilo al bancone di Dantès.",
+  "reel": "20",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[whispers] Bar aperto H24, turno di notte. Ecco le frasi che senti solo qui.",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-02",
+  "chi": "RAGAZZA",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[surprised] Siete aperti? …Davvero?",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Sempre. Ventiquattr'ore su ventiquattro.",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-04",
+  "chi": "UOMO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[panicked] Avete qualcosa che sembri un regalo? Oggi è il mio anniversario. Cioè, ieri.",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Dodici cornetti, fiocco rosa. Funzionano sempre.",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-06",
+  "chi": "STUDENTE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[tired] Un caffè doppio. Domani ho l'esame.",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Domani? Sono le quattro. È già oggi.",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-08",
+  "chi": "SIGNORE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[confused] Scusate… che giorno è?",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-09",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] Martedì!",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Mercoledì.",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-11",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[shocked] Già?!",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-12",
+  "chi": "CAMIONISTA",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[warm] Un caffè e via, che ho ancora trecento chilometri. Grazie che ci siete.",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-13",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[softly] Questa è la mia preferita.",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-14",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[softly] Anche la mia. Non dirlo a nessuno.",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R21-15",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Da Dantès, quando gli altri chiudono, noi accendiamo le luci. Aperti H24, a Frattocchie.",
+  "reel": "21",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R22-01",
+  "chi": "BRUNO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[tired] Un cornetto e una camomilla. Per me è la cena: ho staccato adesso.",
+  "reel": "22",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R22-02",
+  "chi": "CIRO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[energetic] Un cornetto e un caffè doppio. Per me è la colazione: attacco adesso.",
+  "reel": "22",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R22-03",
+  "chi": "BRUNO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[firm] Io non ho ancora dormito: è ancora ieri.",
+  "reel": "22",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R22-04",
+  "chi": "CIRO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[firm] Io ho dormito: è già oggi.",
+  "reel": "22",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R22-05",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[confused] Ugo… sullo scontrino scrivo colazione o cena?",
+  "reel": "22",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R22-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Alle cinque ci sono due fusi orari: chi stacca e chi attacca.",
+  "reel": "22",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R22-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Se fai la notte, il caffè prendilo a inizio turno. Alla fine no, se no non dormi.",
+  "reel": "22",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R22-08",
+  "chi": "BRUNO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "Infatti: camomilla.",
+  "reel": "22",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R22-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Calma, sono appena usciti. Uno per la cena, uno per la colazione.",
+  "reel": "22",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R22-10",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[chewing] E questo è mio. Ho attaccato alle dieci: è pranzo.",
+  "reel": "22",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R22-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Tre fusi orari.",
+  "reel": "22",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R22-12",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Colazione o cena, da Dantès il cornetto caldo c'è a tutte le ore. Voi che dite?",
+  "reel": "22",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[challenging] Scommettiamo un cornetto? Non indovini cosa ordina il prossimo.",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Cappuccino senza cacao e cornetto vuoto.",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-03",
+  "chi": "CLIENTE 1",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[cheerfully] Buongiorno! Cappuccino senza cacao e cornetto vuoto.",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-04",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[shocked] Fortuna! Il prossimo!",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Ristretto. Lo beve in piedi e scappa.",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-06",
+  "chi": "CLIENTE 2",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[hurried] Un ristretto al volo, grazie!",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Occhiali da sole alle quattro: acqua frizzante e caffè doppio.",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-08",
+  "chi": "CLIENTE 3",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[hoarse] Acqua frizzante… e un caffè doppio.",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-09",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[panicked] Come fai?!",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Non leggo nel pensiero. Guardo tre cose: l'orario, le mani e la fretta.",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "E quasi tutti prendono sempre la stessa cosa: due volte che vieni, me lo ricordo.",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-12",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[eager] Questa la indovino io! Zia: macchiato caldo!",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-13",
+  "chi": "ZIA",
+  "voce": "Elettra - Mature actress",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "insieme": null,
+  "prompt": "[firm] Una spremuta, un tè verde e un cornetto al pistacchio.",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-14",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[softly] Lei no. Lei è imprevedibile.",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R23-15",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Da Dantès «il solito» te lo ricordiamo noi. Tu devi solo entrare.",
+  "reel": "23",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Primo turno di notte! Sarà facilissimo!",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Vedremo.",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-03",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[cheerfully] Tazzina a destra, tazzina a sinistra!",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-04",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[excited] Dieci cornetti, arrivano!",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-05",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[tired] Tu mi capisci. Tu non dormi mai.",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-06",
+  "chi": "CLIENTE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "Un caffè, per favore.",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-07",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[mumbling] Un caffè… vuoto… alla crema… col latte… di mamma…",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-08",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Un caffè normale, signore. Lui è in pausa.",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Regole della notte. Uno: il caffè forte all'inizio, non alla fine. Due: mangia leggero. Tre: alle tre non sederti mai. Se ti siedi, è finita.",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-10",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[croaky] Ugo… il sole. Esiste ancora.",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-11",
+  "chi": "COLLEGA",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[cheerfully] Buongiorno! Com'è andata la prima notte?",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-12",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[tired] Facilissima.",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R24-13",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Trent'anni di notti. Il mio segreto? Il cornetto delle tre, da Dantès. Aperti H24.",
+  "reel": "24",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-01",
+  "chi": "SANDRO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[warm] Ugo, il solito: due caffè. Uno qui, e uno da portare via.",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-02",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[whispers] Ugo… a chi lo porta?",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[softly] Dieci anni, tutte le notti. Non gliel'ho mai chiesto.",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-04",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[dramatically] Un fantasma? Un gatto che guida? Un agente segreto?",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-05",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[firm] Io lo seguo.",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-06",
+  "chi": "RITA",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[annoyed] Era ora! Dieci anni che me lo porti freddo!",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-07",
+  "chi": "SANDRO",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[defensive] Amore, io lo prendo caldo! Sei tu che ti svegli dopo mezz'ora!",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-08",
+  "chi": "RITA",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "E tu chi sei?",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-09",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[busted] Io… sono il caffè. Cioè, il barista.",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-10",
+  "chi": "RITA",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "Ragazzo, di' al barista: il mio lo voglio col coperchio.",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Lo sapevo da dieci anni. Aspettavo che lo chiedesse lei.",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-12",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[moved] Quindi era una storia d'amore.",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-13",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Tutti i caffè delle tre lo sono.",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R25-14",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Per chi viaggia di notte, sulla Nettunense c'è sempre una luce accesa: Dantès.",
+  "reel": "25",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R26-01",
+  "chi": "DAVIDE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[sly] Uno spritz senza ghiaccio. Così c'è più roba.",
+  "reel": "26",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R26-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Più roba?",
+  "reel": "26",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R26-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Senza ghiaccio l'alcol è lo stesso: hai solo un drink caldo, o un bicchiere mezzo vuoto.",
+  "reel": "26",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R26-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "E il ghiaccio, tanto: tanti cubetti tengono freddo e si sciolgono piano. Pochi si sciolgono subito, e annacquano.",
+  "reel": "26",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R26-05",
+  "chi": "DAVIDE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[shocked] Quindi mi sono fregato da solo per anni?",
+  "reel": "26",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R26-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "La ricetta: tre, due, uno.",
+  "reel": "26",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R26-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Calice pieno di ghiaccio. Tre parti di prosecco, due di bitter, una di soda. Fetta d'arancia e una girata.",
+  "reel": "26",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R26-08",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] Il mio l'ho fatto uno, due, tre. È più ordinato!",
+  "reel": "26",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R26-09",
+  "chi": "DAVIDE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[disgusted] Sa di… acqua frizzante triste.",
+  "reel": "26",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R26-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] È lo spritz al contrario. Lo serviamo solo ai nemici.",
+  "reel": "26",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R26-11",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "E uno basta. Chi guida, invece, prende l'analcolico.",
+  "reel": "26",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R26-12",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Lo spritz tre-due-uno lo trovi da Dantès, nel giardino con le lucine sull'Appia.",
+  "reel": "26",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[sad] Stasera guido io. A me tocca l'acqua del rubinetto.",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Chi guida non beve acqua triste. Guarda.",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-03",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Uno: il bicchiere. Bello, freddo, pieno di ghiaccio. L'occhio beve per primo.",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Due: una base amara. Un bitter analcolico, o pompelmo rosa e acqua tonica. L'amaro lo fa sembrare un drink da grandi.",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Tre, il trucco dei barman: schiacci la buccia d'arancia sopra il bicchiere. Escono gli oli, e il drink profuma.",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Rametto di rosmarino. Fatto.",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-07",
+  "chi": "LUCA",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[jealous] Ma che è quello? Lo voglio anch'io!",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-08",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[heroic] Fermo! Questo è il drink di chi guida! Indietro!",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-09",
+  "chi": "SARA",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "Ugo, ne fai altri due uguali?",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-10",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Volentieri. Allora guidate voi?",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-11",
+  "chi": "LUCA",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[quickly] Guido io!",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-12",
+  "chi": "SARA",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[quickly] No, guido io!",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R27-13",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "Da Dantès chi guida beve bene lo stesso. Chiedete l'analcolico di Ugo!",
+  "reel": "27",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R28-01",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] Ecco il tagliere per due!",
+  "reel": "28",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R28-02",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Cornelio. È una forma intera di pecorino.",
+  "reel": "28",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R28-03",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[cheerfully] Così non finisce!",
+  "reel": "28",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R28-04",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Regola del tre: tre salumi, tre formaggi, tre cose croccanti. Grissini, olive, frutta secca.",
+  "reel": "28",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R28-05",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "I formaggi in senso orario, dal più delicato al più forte. Si mangiano in quell'ordine, così il forte non copre il delicato.",
+  "reel": "28",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R28-06",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "I salumi non si stendono: si piegano, a ventaglio o a rosa. Il tagliere sembra pieno, e si prendono con due dita.",
+  "reel": "28",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R28-07",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "E il segreto: i formaggi fuori dal frigo mezz'ora prima. Freddi non sanno di niente.",
+  "reel": "28",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R28-08",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[proudly] A fisarmonica!",
+  "reel": "28",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R28-09",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "[deadpan] Quella non si suona.",
+  "reel": "28",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R28-10",
+  "chi": "CLIENTE",
+  "voce": "da scegliere",
+  "voice_id": null,
+  "insieme": null,
+  "prompt": "[confused] Bello! Ma… non era per due?",
+  "reel": "28",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R28-11",
+  "chi": "CORNELIO",
+  "voce": "Antonio Farina - Expressive and Warm",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "insieme": null,
+  "prompt": "[chewing] Lo era. L'ho assaggiato. Per sicurezza.",
+  "reel": "28",
+  "modello": "eleven_v4"
+ },
+ {
+  "codice": "R28-12",
+  "chi": "UGO",
+  "voce": "Chris Basetta - Deep, Low and Engaging",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "insieme": null,
+  "prompt": "Il tagliere dell'aperitivo lo trovi da Dantès. Il mio, eh. Non il suo.",
+  "reel": "28",
+  "modello": "eleven_v4"
+ }
+]
