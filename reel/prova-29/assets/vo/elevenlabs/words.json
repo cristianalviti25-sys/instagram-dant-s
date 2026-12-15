@@ -1,0 +1,632 @@
+{
+ "R29-01-cornelio.mp3": {
+  "text": "Ugo, le luci mi hanno addobbato!",
+  "words": [
+   {
+    "text": "Ugo,",
+    "start": -0.18,
+    "end": 0.78
+   },
+   {
+    "text": "le",
+    "start": 0.78,
+    "end": 0.94
+   },
+   {
+    "text": "luci",
+    "start": 0.94,
+    "end": 1.26
+   },
+   {
+    "text": "mi",
+    "start": 1.26,
+    "end": 1.42
+   },
+   {
+    "text": "hanno",
+    "start": 1.42,
+    "end": 1.66
+   },
+   {
+    "text": "addobbato!",
+    "start": 1.66,
+    "end": 2.86
+   }
+  ]
+ },
+ "R29-02-ugo.mp3": {
+  "text": "Ti stanno bene. Lampeggi pure a tempo.",
+  "words": [
+   {
+    "text": "Ti",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "stanno",
+    "start": 0.14,
+    "end": 0.78
+   },
+   {
+    "text": "bene.",
+    "start": 0.78,
+    "end": 1.26
+   },
+   {
+    "text": "Lampeggi",
+    "start": 1.26,
+    "end": 2.06
+   },
+   {
+    "text": "pure",
+    "start": 2.06,
+    "end": 2.38
+   },
+   {
+    "text": "a",
+    "start": 2.38,
+    "end": 2.7
+   },
+   {
+    "text": "tempo.",
+    "start": 2.7,
+    "end": 3.34
+   }
+  ]
+ },
+ "R29-03-ugo.mp3": {
+  "text": "Ti insegno un addobo che non si attacca addosso, il cappuccino con l'albero.",
+  "words": [
+   {
+    "text": "Ti",
+    "start": -0.18,
+    "end": 0.06
+   },
+   {
+    "text": "insegno",
+    "start": 0.06,
+    "end": 0.54
+   },
+   {
+    "text": "un",
+    "start": 0.54,
+    "end": 0.7
+   },
+   {
+    "text": "addobo",
+    "start": 0.7,
+    "end": 1.34
+   },
+   {
+    "text": "che",
+    "start": 1.34,
+    "end": 1.5
+   },
+   {
+    "text": "non",
+    "start": 1.5,
+    "end": 1.66
+   },
+   {
+    "text": "si",
+    "start": 1.66,
+    "end": 1.82
+   },
+   {
+    "text": "attacca",
+    "start": 1.82,
+    "end": 2.3
+   },
+   {
+    "text": "addosso,",
+    "start": 2.3,
+    "end": 3.1
+   },
+   {
+    "text": "il",
+    "start": 3.1,
+    "end": 3.34
+   },
+   {
+    "text": "cappuccino",
+    "start": 3.34,
+    "end": 4.14
+   },
+   {
+    "text": "con",
+    "start": 4.14,
+    "end": 4.22
+   },
+   {
+    "text": "l'albero.",
+    "start": 4.22,
+    "end": 5.34
+   }
+  ]
+ },
+ "R29-04-ugo.mp3": {
+  "text": "1. Ritagli un albero da un cartoncino. È la tua mascherina.",
+  "words": [
+   {
+    "text": "1.",
+    "start": -0.18,
+    "end": 0.62
+   },
+   {
+    "text": "Ritagli",
+    "start": 0.62,
+    "end": 1.34
+   },
+   {
+    "text": "un",
+    "start": 1.34,
+    "end": 1.5
+   },
+   {
+    "text": "albero",
+    "start": 1.5,
+    "end": 1.82
+   },
+   {
+    "text": "da",
+    "start": 1.82,
+    "end": 1.98
+   },
+   {
+    "text": "un",
+    "start": 1.98,
+    "end": 2.14
+   },
+   {
+    "text": "cartoncino.",
+    "start": 2.14,
+    "end": 3.1
+   },
+   {
+    "text": "È",
+    "start": 3.1,
+    "end": 3.34
+   },
+   {
+    "text": "la",
+    "start": 3.34,
+    "end": 3.42
+   },
+   {
+    "text": "tua",
+    "start": 3.42,
+    "end": 3.66
+   },
+   {
+    "text": "mascherina.",
+    "start": 3.66,
+    "end": 4.86
+   }
+  ]
+ },
+ "R29-05-ugo.mp3": {
+  "text": "2. La schiuma deve essere ferma e liscia. Se è piena di bolle, il cacao affonda.",
+  "words": [
+   {
+    "text": "2.",
+    "start": -0.18,
+    "end": 0.7
+   },
+   {
+    "text": "La",
+    "start": 0.7,
+    "end": 0.94
+   },
+   {
+    "text": "schiuma",
+    "start": 0.94,
+    "end": 1.58
+   },
+   {
+    "text": "deve",
+    "start": 1.58,
+    "end": 2.06
+   },
+   {
+    "text": "essere",
+    "start": 2.06,
+    "end": 2.3
+   },
+   {
+    "text": "ferma",
+    "start": 2.3,
+    "end": 2.78
+   },
+   {
+    "text": "e",
+    "start": 2.78,
+    "end": 3.02
+   },
+   {
+    "text": "liscia.",
+    "start": 3.02,
+    "end": 3.74
+   },
+   {
+    "text": "Se",
+    "start": 3.74,
+    "end": 3.9
+   },
+   {
+    "text": "è",
+    "start": 3.9,
+    "end": 4.06
+   },
+   {
+    "text": "piena",
+    "start": 4.06,
+    "end": 4.38
+   },
+   {
+    "text": "di",
+    "start": 4.38,
+    "end": 4.62
+   },
+   {
+    "text": "bolle,",
+    "start": 4.62,
+    "end": 5.1
+   },
+   {
+    "text": "il",
+    "start": 5.1,
+    "end": 5.26
+   },
+   {
+    "text": "cacao",
+    "start": 5.26,
+    "end": 5.66
+   },
+   {
+    "text": "affonda.",
+    "start": 5.82,
+    "end": 6.86
+   }
+  ]
+ },
+ "R29-06-ugo.mp3": {
+  "text": "3. Mascherina sopra la tazza, cacao col colino, e la togli dritta, verso l'alto, senza tremare.",
+  "words": [
+   {
+    "text": "3.",
+    "start": -0.18,
+    "end": 0.62
+   },
+   {
+    "text": "Mascherina",
+    "start": 0.62,
+    "end": 1.42
+   },
+   {
+    "text": "sopra",
+    "start": 1.42,
+    "end": 1.74
+   },
+   {
+    "text": "la",
+    "start": 1.74,
+    "end": 1.9
+   },
+   {
+    "text": "tazza,",
+    "start": 1.9,
+    "end": 2.46
+   },
+   {
+    "text": "cacao",
+    "start": 2.46,
+    "end": 2.86
+   },
+   {
+    "text": "col",
+    "start": 3.02,
+    "end": 3.26
+   },
+   {
+    "text": "colino,",
+    "start": 3.26,
+    "end": 3.82
+   },
+   {
+    "text": "e",
+    "start": 3.82,
+    "end": 3.98
+   },
+   {
+    "text": "la",
+    "start": 3.98,
+    "end": 4.14
+   },
+   {
+    "text": "togli",
+    "start": 4.14,
+    "end": 4.54
+   },
+   {
+    "text": "dritta,",
+    "start": 4.54,
+    "end": 5.18
+   },
+   {
+    "text": "verso",
+    "start": 5.18,
+    "end": 5.5
+   },
+   {
+    "text": "l'alto,",
+    "start": 5.5,
+    "end": 6.3
+   },
+   {
+    "text": "senza",
+    "start": 6.3,
+    "end": 6.78
+   },
+   {
+    "text": "tremare.",
+    "start": 6.78,
+    "end": 7.74
+   }
+  ]
+ },
+ "R29-07-cornelio.mp3": {
+  "text": "Ugo, ho un'idea! La mascherina gigante!",
+  "words": [
+   {
+    "text": "Ugo,",
+    "start": -0.18,
+    "end": 0.62
+   },
+   {
+    "text": "ho",
+    "start": 0.62,
+    "end": 0.78
+   },
+   {
+    "text": "un'idea!",
+    "start": 0.78,
+    "end": 1.66
+   },
+   {
+    "text": "La",
+    "start": 1.66,
+    "end": 1.82
+   },
+   {
+    "text": "mascherina",
+    "start": 1.82,
+    "end": 2.62
+   },
+   {
+    "text": "gigante!",
+    "start": 2.62,
+    "end": 3.66
+   }
+  ]
+ },
+ "R29-08-zia.mp3": {
+  "text": "Corné.",
+  "words": [
+   {
+    "text": "Corné.",
+    "start": -0.02,
+    "end": 1.42
+   }
+  ]
+ },
+ "R29-09-cornelio.mp3": {
+  "text": "Zia, sei diventata una renna.",
+  "words": [
+   {
+    "text": "Zia,",
+    "start": 0.14,
+    "end": 0.94
+   },
+   {
+    "text": "sei",
+    "start": 1.26,
+    "end": 1.58
+   },
+   {
+    "text": "diventata",
+    "start": 1.58,
+    "end": 2.14
+   },
+   {
+    "text": "una",
+    "start": 2.14,
+    "end": 2.46
+   },
+   {
+    "text": "renna.",
+    "start": 2.46,
+    "end": 3.34
+   }
+  ]
+ },
+ "R29-10-zia.mp3": {
+  "text": "A chow, a choo.",
+  "words": [
+   {
+    "text": "A",
+    "start": -0.18,
+    "end": -0.02
+   },
+   {
+    "text": "chow,",
+    "start": 0.22,
+    "end": 0.94
+   },
+   {
+    "text": "a",
+    "start": 0.94,
+    "end": 1.1
+   },
+   {
+    "text": "choo.",
+    "start": 1.26,
+    "end": 2.38
+   }
+  ]
+ },
+ "R29-11-ugo.mp3": {
+  "text": "Buon Natale.",
+  "words": [
+   {
+    "text": "Buon",
+    "start": -0.18,
+    "end": 0.54
+   },
+   {
+    "text": "Natale.",
+    "start": 0.54,
+    "end": 1.82
+   }
+  ]
+ },
+ "R29-12-zia.mp3": {
+  "text": "Comunque l'albero più bello del bar è lui!",
+  "words": [
+   {
+    "text": "Comunque",
+    "start": -0.18,
+    "end": 0.54
+   },
+   {
+    "text": "l'albero",
+    "start": 0.62,
+    "end": 1.42
+   },
+   {
+    "text": "più",
+    "start": 1.42,
+    "end": 1.58
+   },
+   {
+    "text": "bello",
+    "start": 1.58,
+    "end": 1.98
+   },
+   {
+    "text": "del",
+    "start": 1.98,
+    "end": 2.22
+   },
+   {
+    "text": "bar",
+    "start": 2.22,
+    "end": 2.54
+   },
+   {
+    "text": "è",
+    "start": 2.54,
+    "end": 2.86
+   },
+   {
+    "text": "lui!",
+    "start": 2.86,
+    "end": 3.82
+   }
+  ]
+ },
+ "R29-13-ugo.mp3": {
+  "text": "Da Dantes Natale è H24. Siamo aperti anche il 25. Il cappuccino con l'albero ve lo facciamo noi.",
+  "words": [
+   {
+    "text": "Da",
+    "start": -0.18,
+    "end": 0.14
+   },
+   {
+    "text": "Dantes",
+    "start": 0.14,
+    "end": 0.46
+   },
+   {
+    "text": "Natale",
+    "start": 0.94,
+    "end": 1.34
+   },
+   {
+    "text": "è",
+    "start": 1.34,
+    "end": 1.66
+   },
+   {
+    "text": "H24.",
+    "start": 1.66,
+    "end": 2.86
+   },
+   {
+    "text": "Siamo",
+    "start": 2.86,
+    "end": 3.18
+   },
+   {
+    "text": "aperti",
+    "start": 3.18,
+    "end": 3.66
+   },
+   {
+    "text": "anche",
+    "start": 3.66,
+    "end": 3.9
+   },
+   {
+    "text": "il",
+    "start": 3.9,
+    "end": 4.06
+   },
+   {
+    "text": "25.",
+    "start": 4.06,
+    "end": 4.94
+   },
+   {
+    "text": "Il",
+    "start": 4.94,
+    "end": 5.1
+   },
+   {
+    "text": "cappuccino",
+    "start": 5.1,
+    "end": 5.82
+   },
+   {
+    "text": "con",
+    "start": 5.82,
+    "end": 5.9
+   },
+   {
+    "text": "l'albero",
+    "start": 5.9,
+    "end": 6.54
+   },
+   {
+    "text": "ve",
+    "start": 6.54,
+    "end": 6.62
+   },
+   {
+    "text": "lo",
+    "start": 6.62,
+    "end": 6.78
+   },
+   {
+    "text": "facciamo",
+    "start": 6.78,
+    "end": 7.42
+   },
+   {
+    "text": "noi.",
+    "start": 7.42,
+    "end": 7.9
+   }
+  ]
+ }
+}

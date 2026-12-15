@@ -1,0 +1,19 @@
+{
+"lead_in": 0.4,
+"hold": 3.6,
+"lines": [
+{"id": "R29-01", "who": "cornelio", "text": "Ugo… le luci mi hanno addobbato.", "gap": 0.35},
+{"id": "R29-02", "who": "ugo", "text": "Ti stanno bene. Lampeggi pure a tempo.", "gap": 1.3},
+{"id": "R29-03", "who": "ugo", "text": "Ti insegno un addobbo che non si attacca addosso: il cappuccino con l'albero.", "gap": 0.45},
+{"id": "R29-04", "who": "ugo", "text": "Uno: ritagli un albero da un cartoncino. È la tua mascherina.", "gap": 0.45},
+{"id": "R29-05", "who": "ugo", "text": "Due: la schiuma deve essere ferma e liscia. Se è piena di bolle, il cacao affonda.", "gap": 0.45},
+{"id": "R29-06", "who": "ugo", "text": "Tre: mascherina sopra la tazza, cacao col colino, e la togli dritta, verso l'alto. Senza tremare.", "gap": 1.5},
+{"id": "R29-07", "who": "cornelio", "text": "Ugo, ho un'idea! La mascherina gigante!", "gap": 2.2},
+{"id": "R29-08", "who": "zia", "text": "Cornè.", "gap": 0.55},
+{"id": "R29-09", "who": "cornelio", "text": "…Zia, sei diventata una renna.", "gap": 0.35},
+{"id": "R29-10", "who": "zia", "text": "Etciù!", "map_words": true, "gap": 1.0},
+{"id": "R29-11", "who": "ugo", "text": "Buon Natale.", "gap": 1.2},
+{"id": "R29-12", "who": "zia", "text": "Comunque l'albero più bello del bar è lui.", "gap": 0.5},
+{"id": "R29-13", "who": "ugo", "text": "Da Dantès Natale è H24: siamo aperti anche il 25. Il cappuccino con l'albero ve lo facciamo noi."}
+]
+}

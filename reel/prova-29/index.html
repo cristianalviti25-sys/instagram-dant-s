@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>PROVA · Reel 29 · Il cappuccino con l'albero · Dantès Cafè</title>
+    <script src="assets/vendor/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/kit/base.css" />
+    <style>
+      :root { --fondo: #0b0810; --rosa: #ff4db8; --rosa-tenue: #f3a6d3; --ciano: #45e6ff; --ambra: #ffb547; --viola: #a77bff; --crema: #fff6ec; --contorno: #1a0d14; }
+
+      /* the photos, moved by the camera in reel.js */
+      .layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; visibility: hidden; }
+      .cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
+      .cam img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+      #fx, #sparks { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      #sparks { overflow: visible; }
+      #flash { background: #fff; opacity: 0; }
+      #vignette { background: radial-gradient(ellipse 80% 64% at 50% 46%, rgba(11, 8, 16, 0) 58%, rgba(11, 8, 16, 0.6) 100%); }
+      #shade { background: linear-gradient(180deg, rgba(11, 8, 16, 0.5) 0%, rgba(11, 8, 16, 0) 26%, rgba(11, 8, 16, 0) 60%, rgba(11, 8, 16, 0.45) 78%, rgba(11, 8, 16, 0.6) 100%); }
+
+      /* v2 titles (copioni/anteprima-grafica): round, thick outline, gradient, shine */
+      .riga { position: relative; font-family: "Chewy", cursive; line-height: 1; letter-spacing: 2px; }
+      .riga span { position: absolute; left: 0; right: 0; top: 0; white-space: nowrap; }
+      .riga .dietro { color: var(--contorno); -webkit-text-stroke: 30px var(--contorno); text-shadow: 0 16px 0 var(--contorno), 0 30px 34px rgba(0, 0, 0, 0.6); }
+      .riga .davanti { color: transparent; -webkit-background-clip: text; background-clip: text; }
+      .riga .luce { color: transparent; -webkit-background-clip: text; background-clip: text; background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0) 38%); }
+      .oro .davanti { background-image: linear-gradient(180deg, #fff7b8 0%, #ffe04f 34%, #ffb547 64%, #ff8a1f 100%); }
+      .ciano .davanti { background-image: linear-gradient(180deg, #e8ffff 0%, #93f4ff 30%, #45e6ff 62%, #12a9db 100%); }
+      .rosa .davanti { background-image: linear-gradient(180deg, #ffe3f4 0%, #ff9bd6 32%, #ff4db8 66%, #d61f8c 100%); }
+      .inc { position: relative; transform: rotate(-4deg); filter: drop-shadow(0 0 28px rgba(255, 181, 71, 0.42)); text-align: center; }
+      .emoji { position: absolute; font-family: "Noto Color Emoji", sans-serif; filter: drop-shadow(0 8px 0 var(--contorno)); line-height: 1; }
+
+      #hook { left: 0; width: 1080px; top: 150px; color: inherit; }
+      #pov { position: absolute; left: 0; right: 0; top: 600px; text-align: center; transform: rotate(-4deg); font: 800 50px "Outfit", sans-serif; letter-spacing: 1px; color: #fff; text-transform: uppercase; text-shadow: 3px 3px 0 #000, -3px 3px 0 #000, 3px -3px 0 #000, -3px -3px 0 #000, 0 6px 14px rgba(0, 0, 0, 0.9); opacity: 0; }
+
+      #tag { left: 0; right: 0; top: 150px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; text-align: center; font: 400 46px/1.28 "Tilt Neon", sans-serif; letter-spacing: 3px; color: #fff; white-space: normal; text-shadow: 0 0 8px var(--rosa), 0 0 24px var(--rosa), 0 0 60px rgba(255, 77, 184, 0.7); }
+      #tag .emo { font-size: 44px; text-shadow: none; }
+
+      .passo { position: absolute; left: 0; right: 0; top: 300px; display: flex; justify-content: center; opacity: 0; }
+      .passo .in { display: flex; align-items: center; gap: 22px; transform: rotate(-3deg); }
+      .passo .num { width: 136px; height: 136px; flex: none; border-radius: 50%; display: flex; align-items: center; justify-content: center; font: 400 98px/1 "Chewy", cursive; color: var(--contorno); background: radial-gradient(circle at 40% 30%, #fff3b0, #ffb547 60%, #ff8a1f); border: 9px solid var(--contorno); box-shadow: 0 9px 0 var(--contorno), 0 0 40px rgba(255, 181, 71, 0.6); padding-top: 6px; box-sizing: border-box; }
+      .passo .txt { position: relative; width: 760px; }
+      .passo .txt .riga span { text-align: left; }
+
+      .pop { position: absolute; opacity: 0; }
+      #pBolle { left: 300px; top: 540px; }
+      #perfetto { left: 0; right: 0; top: 300px; }
+      #idea { left: 525px; top: 385px; font-size: 130px; }
+      #plug { left: 790px; top: 1040px; font-size: 110px; }
+      #sweat { left: 700px; top: 730px; font-size: 92px; }
+      #etciu { left: 0; right: 0; top: 230px; }
+      #freccia { position: absolute; left: 740px; top: 560px; width: 130px; height: 230px; opacity: 0; overflow: visible; }
+      #gigante { position: absolute; left: -20px; top: 620px; width: 700px; height: 1000px; opacity: 0; overflow: visible; transform-origin: 50% 100%; }
+
+      /* captions: white, extra bold, dark border, keyword in amber or cyan */
+      #caps { left: 80px; width: 860px; top: 1272px; }
+      .cap { width: 860px; font-size: 76px; text-transform: uppercase; letter-spacing: 0.5px; }
+      .cap .w, .cap.cornelio .w, .cap.zia .w { color: #fff; -webkit-text-stroke: 14px #0b0810; }
+      .cap .w.kp { color: var(--ambra); }
+      .cap .w.kc { color: var(--ciano); }
+
+      /* end card */
+      #dim { background: radial-gradient(circle at 50% 33%, rgba(255, 77, 184, 0.22), transparent 46%), radial-gradient(circle at 50% 42%, rgba(69, 230, 255, 0.1), transparent 60%), var(--fondo); }
+      #logo { left: 150px; top: 220px; width: 780px; height: 780px; }
+      #logo::before { display: none; }
+      #logo img { width: 780px; height: 780px; filter: drop-shadow(0 0 40px rgba(255, 77, 184, 0.35)); }
+      #h24 { left: 0; width: 1080px; top: 1030px; -webkit-text-stroke: 0; text-shadow: none; }
+      #indirizzi { position: absolute; left: 0; right: 0; top: 1225px; text-align: center; font: 500 40px/1.45 "Outfit", sans-serif; color: var(--rosa-tenue); opacity: 0; }
+      #indirizzi b { color: #fff; font-weight: 800; font-size: 46px; }
+
+      #prova { position: absolute; left: 34px; top: 34px; padding: 8px 22px 10px; border-radius: 14px; background: rgba(11, 8, 16, 0.72); border: 3px solid var(--rosa); box-shadow: 0 0 18px rgba(255, 77, 184, 0.5); font: 800 30px "Outfit", sans-serif; letter-spacing: 4px; color: #fff; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="62" data-width="1080" data-height="1920">
+      <div id="L-rif" class="layer"><div class="cam"><img src="assets/img/rif.jpg" alt="" /><svg id="ov-rif" viewBox="0 0 1080 1920"></svg></div></div>
+      <div id="L-cacao" class="layer"><div class="cam"><img src="assets/img/cacao.jpg" alt="" /><svg id="ov-cacao" viewBox="0 0 1080 1920"></svg></div></div>
+      <div id="L-colino" class="layer"><div class="cam"><img src="assets/img/colino.jpg" alt="" /></div></div>
+      <div id="L-albero" class="layer"><div class="cam"><img src="assets/img/albero.jpg" alt="" /></div></div>
+
+      <!-- the giant stencil of Cornelio -->
+      <svg id="gigante" viewBox="0 0 700 1000">
+        <defs>
+          <linearGradient id="cartone" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#fbf6ec" />
+            <stop offset="1" stop-color="#e2d6c2" />
+          </linearGradient>
+        </defs>
+        <path fill="url(#cartone)" fill-rule="evenodd" stroke="#1a0d14" stroke-width="10" stroke-linejoin="round" d="M 40 30 L 660 30 L 660 970 L 40 970 Z M 350 120 L 478 330 L 418 330 L 540 560 L 462 560 L 600 800 L 382 800 L 382 900 L 318 900 L 318 800 L 100 800 L 238 560 L 160 560 L 282 330 L 222 330 Z" />
+        <path fill="none" stroke="rgba(26,13,20,.25)" stroke-width="4" d="M 60 60 L 640 60 M 60 940 L 640 940" />
+        <rect x="290" y="0" width="120" height="44" rx="6" fill="rgba(255,214,120,.85)" stroke="#1a0d14" stroke-width="5" transform="rotate(-4 350 22)" />
+      </svg>
+
+      <canvas id="fx" width="1080" height="1920"></canvas>
+      <div id="flash" class="full"></div>
+      <div id="vignette" class="full"></div>
+      <div id="shade" class="full"></div>
+
+      <div id="hook">
+        <div class="inc">
+          <div class="riga oro" style="font-size: 122px; height: 128px" data-t="COME (NON)"></div>
+          <div class="riga oro" style="font-size: 100px; height: 108px" data-t="SI ADDOBBA UN BAR"></div>
+          <div class="riga ciano" style="font-size: 150px; height: 150px" data-t="A NATALE"></div>
+          <div class="emoji" style="font-size: 104px; left: 96px; top: 252px; transform: rotate(-12deg)">🎄</div>
+          <div class="emoji" style="font-size: 104px; right: 96px; top: 252px; transform: rotate(12deg)">😵</div>
+        </div>
+      </div>
+      <div id="pov">POV: l'apprendista addobba il bar</div>
+
+      <div id="tag">SPECIALE NATALE <span class="emo">🎄</span><br />IL CAPPUCCINO CON L'ALBERO</div>
+
+      <div id="st1" class="passo"><div class="in"><div class="num">1</div><div class="txt">
+        <div class="riga oro" style="font-size: 86px; height: 92px" data-t="UNA MASCHERINA"></div>
+        <div class="riga ciano" style="font-size: 86px; height: 92px" data-t="DI CARTONCINO"></div>
+      </div></div></div>
+      <div id="st2" class="passo"><div class="in"><div class="num">2</div><div class="txt">
+        <div class="riga oro" style="font-size: 96px; height: 100px" data-t="SCHIUMA"></div>
+        <div class="riga ciano" style="font-size: 96px; height: 100px" data-t="LISCIA"></div>
+      </div></div></div>
+      <div id="st3" class="passo"><div class="in"><div class="num">3</div><div class="txt">
+        <div class="riga oro" style="font-size: 80px; height: 88px" data-t="CACAO COL COLINO,"></div>
+        <div class="riga ciano" style="font-size: 80px; height: 88px" data-t="POI TOGLI DRITTO"></div>
+        <div class="emoji" style="font-size: 76px; left: 650px; top: 92px">⬆️</div>
+      </div></div></div>
+
+      <div id="pBolle" class="pill pk"><span class="emo">🫧</span> NIENTE <b>BOLLE</b></div>
+      <div id="perfetto" class="pop"><div class="inc">
+        <div class="riga oro" style="font-size: 140px; height: 140px" data-t="PERFETTO!"></div>
+        <div class="emoji" style="font-size: 100px; right: 70px; top: -40px; transform: rotate(14deg)">✨</div>
+      </div></div>
+      <div id="idea" class="pop emoji">💡</div>
+      <div id="plug" class="pop emoji">🔌</div>
+      <div id="sweat" class="pop emoji">💧</div>
+      <div id="etciu" class="pop"><div class="inc">
+        <div class="riga rosa" style="font-size: 160px; height: 160px" data-t="ETCIÙ!"></div>
+        <div class="emoji" style="font-size: 104px; right: 150px; top: -30px; transform: rotate(14deg)">🤧</div>
+      </div></div>
+      <svg id="freccia" viewBox="0 0 130 230">
+        <path d="M 65 8 L 122 92 L 84 92 L 84 222 L 46 222 L 46 92 L 8 92 Z" fill="#c9fbff" stroke="#1a0d14" stroke-width="8" stroke-linejoin="round" style="filter: drop-shadow(0 0 14px #45e6ff) drop-shadow(0 0 30px rgba(69, 230, 255, 0.7))" />
+      </svg>
+
+      <div id="dim" class="full"></div>
+      <svg id="sparks" viewBox="0 0 1080 1920"></svg>
+      <div id="logo"><img src="assets/logo/dantes-logo-neon.png" alt="Dantès Cafè" /></div>
+      <div id="h24"><div class="inc" style="transform: rotate(-3deg)">
+        <div class="riga oro" style="font-size: 124px; height: 130px" data-t="APERTI H24"></div>
+      </div></div>
+      <div id="indirizzi"><b>Frattocchie</b><br />Via Appia Nuova km 19,700<br />Via Nettunense km 1</div>
+
+      <div id="caps"></div>
+      <div id="prova">PROVA</div>
+
+      <audio id="vo" src="assets/vo/narration.wav" data-start="0" data-duration="60.470" data-track-index="10" data-volume="1"></audio>
+      <audio id="bgm" src="assets/music/base-natale.wav" data-start="0" data-duration="62" data-track-index="9" data-volume="0.28"></audio>
+      <audio id="s01" src="assets/sfx/sparkle.mp3" data-at="0.05" data-start="0.050" data-length="1.802" data-duration="1.802" data-track-index="11" data-volume="0.16"></audio>
+      <audio id="s02" src="assets/sfx/whoosh-short.mp3" data-at="R29-02" data-off="-0.15" data-start="2.830" data-length="0.575" data-duration="0.575" data-track-index="12" data-volume="0.16"></audio>
+      <audio id="s03" src="assets/sfx/click-soft.mp3" data-at="R29-02:lampeggi" data-start="4.410" data-length="0.366" data-duration="0.366" data-track-index="13" data-volume="0.22"></audio>
+      <audio id="s04" src="assets/sfx/click-soft.mp3" data-at="R29-02:pure" data-start="4.990" data-length="0.366" data-duration="0.366" data-track-index="14" data-volume="0.22"></audio>
+      <audio id="s05" src="assets/sfx/click-soft.mp3" data-at="R29-02:a" data-start="5.310" data-length="0.366" data-duration="0.366" data-track-index="15" data-volume="0.22"></audio>
+      <audio id="s06" src="assets/sfx/click-soft.mp3" data-at="R29-02:tempo" data-start="5.630" data-length="0.366" data-duration="0.366" data-track-index="16" data-volume="0.22"></audio>
+      <audio id="s07" src="assets/sfx/click-soft.mp3" data-at="R29-02$" data-off="0.27" data-start="6.050" data-length="0.366" data-duration="0.366" data-track-index="11" data-volume="0.45"></audio>
+      <audio id="s08" src="assets/sfx/sgonfia.wav" data-at="R29-02$" data-off="0.33" data-start="6.110" data-length="0.95" data-duration="0.950" data-track-index="12" data-volume="0.26"></audio>
+      <audio id="s09" src="assets/sfx/whoosh-short.mp3" data-at="R29-03" data-off="-0.12" data-start="6.960" data-length="0.575" data-duration="0.575" data-track-index="13" data-volume="0.16"></audio>
+      <audio id="s10" src="assets/sfx/sparkle.mp3" data-at="R29-03:cappuccino" data-off="-0.12" data-start="10.300" data-length="1.802" data-duration="1.802" data-track-index="14" data-volume="0.16"></audio>
+      <audio id="s11" src="assets/sfx/whoosh-short.mp3" data-at="R29-04" data-off="-0.15" data-start="12.180" data-length="0.575" data-duration="0.575" data-track-index="15" data-volume="0.16"></audio>
+      <audio id="s12" src="assets/sfx/ping.mp3" data-at="R29-04" data-off="0.02" data-start="12.350" data-length="1.32" data-duration="1.320" data-track-index="16" data-volume="0.2"></audio>
+      <audio id="s13" src="assets/sfx/whoosh-short.mp3" data-at="R29-05" data-off="-0.15" data-start="16.960" data-length="0.575" data-duration="0.575" data-track-index="11" data-volume="0.16"></audio>
+      <audio id="s14" src="assets/sfx/ping.mp3" data-at="R29-05" data-off="0.02" data-start="17.130" data-length="1.32" data-duration="1.320" data-track-index="12" data-volume="0.2"></audio>
+      <audio id="s15" src="assets/sfx/pop.mp3" data-at="bolle" data-start="21.730" data-length="0.72" data-duration="0.720" data-track-index="13" data-volume="0.2"></audio>
+      <audio id="s16" src="assets/sfx/whoosh.mp3" data-at="R29-06" data-off="-0.2" data-start="23.780" data-length="0.575" data-duration="0.575" data-track-index="14" data-volume="0.14"></audio>
+      <audio id="s17" src="assets/sfx/ping.mp3" data-at="R29-06" data-off="0.04" data-start="24.020" data-length="1.32" data-duration="1.320" data-track-index="15" data-volume="0.2"></audio>
+      <audio id="s18" src="assets/sfx/brina.wav" data-at="R29-06:cacao" data-start="26.540" data-length="0.9" data-duration="0.900" data-track-index="16" data-volume="0.2"></audio>
+      <audio id="s19" src="assets/sfx/fischio-su.wav" data-at="R29-06:l'alto" data-off="-0.05" data-start="29.420" data-length="0.5" data-duration="0.500" data-track-index="11" data-volume="0.2"></audio>
+      <audio id="s20" src="assets/sfx/chime.mp3" data-at="R29-06$" data-off="0.25" data-start="31.510" data-length="2.544" data-duration="2.544" data-track-index="12" data-volume="0.22"></audio>
+      <audio id="s21" src="assets/sfx/sparkle.mp3" data-at="R29-06$" data-off="0.3" data-start="31.560" data-length="1.802" data-duration="1.802" data-track-index="13" data-volume="0.2"></audio>
+      <audio id="s22" src="assets/sfx/whoosh-short.mp3" data-at="R29-07" data-off="-0.1" data-start="32.660" data-length="0.575" data-duration="0.575" data-track-index="14" data-volume="0.14"></audio>
+      <audio id="s23" src="assets/sfx/ping.mp3" data-at="R29-07:un'idea" data-start="33.530" data-length="1.32" data-duration="1.320" data-track-index="15" data-volume="0.18"></audio>
+      <audio id="s24" src="assets/sfx/boing.wav" data-at="gigante" data-start="35.370" data-length="0.6" data-duration="0.600" data-track-index="16" data-volume="0.24"></audio>
+      <audio id="s25" src="assets/sfx/atterraggio.wav" data-at="gigante" data-off="0.03" data-start="35.400" data-length="0.35" data-duration="0.350" data-track-index="11" data-volume="0.26"></audio>
+      <audio id="s26" src="assets/sfx/sbuffo.wav" data-at="R29-07$" data-off="0.1" data-start="36.020" data-length="0.7" data-duration="0.700" data-track-index="12" data-volume="0.32"></audio>
+      <audio id="s27" src="assets/sfx/vortice.wav" data-at="R29-07$" data-off="0.1" data-start="36.020" data-length="1.7" data-duration="1.700" data-track-index="13" data-volume="0.16"></audio>
+      <audio id="s28" src="assets/sfx/fischio-giu.wav" data-at="R29-08" data-off="-0.62" data-start="37.500" data-length="0.8" data-duration="0.800" data-track-index="14" data-volume="0.16"></audio>
+      <audio id="s29" src="assets/sfx/colpetto.wav" data-at="R29-08" data-start="38.120" data-length="0.6" data-duration="0.600" data-track-index="15" data-volume="0.3"></audio>
+      <audio id="s30" src="assets/sfx/whoosh-short.mp3" data-at="R29-09" data-off="-0.15" data-start="39.070" data-length="0.575" data-duration="0.575" data-track-index="16" data-volume="0.14"></audio>
+      <audio id="s31" src="assets/sfx/boing.wav" data-at="renna" data-start="41.510" data-length="0.6" data-duration="0.600" data-track-index="11" data-volume="0.24"></audio>
+      <audio id="s32" src="assets/sfx/tink.wav" data-at="renna" data-off="0.18" data-start="41.690" data-length="0.5" data-duration="0.500" data-track-index="12" data-volume="0.22"></audio>
+      <audio id="s33" src="assets/sfx/sbuffo.wav" data-at="R29-10" data-off="0.12" data-start="42.340" data-length="0.7" data-duration="0.700" data-track-index="13" data-volume="0.3"></audio>
+      <audio id="s34" src="assets/sfx/whoosh.mp3" data-at="R29-10$" data-off="-0.06" data-start="43.800" data-length="0.575" data-duration="0.575" data-track-index="14" data-volume="0.18"></audio>
+      <audio id="s35" src="assets/sfx/splat.wav" data-at="R29-10$" data-off="0.12" data-start="43.980" data-length="0.55" data-duration="0.550" data-track-index="15" data-volume="0.34"></audio>
+      <audio id="s36" src="assets/sfx/campanello.wav" data-at="R29-11:natale" data-off="0.4" data-start="45.710" data-length="1.4" data-duration="1.400" data-track-index="16" data-volume="0.12"></audio>
+      <audio id="s37" src="assets/sfx/whoosh-short.mp3" data-at="R29-12" data-off="-0.78" data-start="46.410" data-length="0.575" data-duration="0.575" data-track-index="11" data-volume="0.12"></audio>
+      <audio id="s38" src="assets/sfx/cuore.wav" data-at="R29-12:lui" data-off="0.05" data-start="50.040" data-length="0.7" data-duration="0.700" data-track-index="12" data-volume="0.22"></audio>
+      <audio id="s39" src="assets/sfx/whoosh-short.mp3" data-at="R29-13" data-off="-0.22" data-start="50.600" data-length="0.575" data-duration="0.575" data-track-index="13" data-volume="0.12"></audio>
+      <audio id="s40" src="assets/sfx/whoosh-short.mp3" data-at="R29-13:cappuccino" data-off="-0.38" data-start="55.560" data-length="0.575" data-duration="0.575" data-track-index="14" data-volume="0.12"></audio>
+      <audio id="s41" src="assets/sfx/neon.wav" data-at="R29-13$" data-off="0.3" data-start="58.640" data-length="1.3" data-duration="1.300" data-track-index="15" data-volume="0.3"></audio>
+      <audio id="s42" src="assets/sfx/chime.mp3" data-at="R29-13$" data-off="0.45" data-start="58.790" data-length="2.544" data-duration="2.544" data-track-index="16" data-volume="0.2"></audio>
+    </div>
+
+    <!-- voice timings and word timings (written by tools/inject_reel.py) -->
+    <script>
+      /*DATA-BEGIN*/ const DATA = {"fps":30,"total":60.47,"end":62.0,"lines":[{"id":"R29-01","who":"cornelio","start":0.4,"end":2.63},{"id":"R29-02","who":"ugo","start":2.98,"end":5.78},{"id":"R29-03","who":"ugo","start":7.08,"end":11.88},{"id":"R29-04","who":"ugo","start":12.33,"end":16.66},{"id":"R29-05","who":"ugo","start":17.11,"end":23.53},{"id":"R29-06","who":"ugo","start":23.98,"end":31.26},{"id":"R29-07","who":"cornelio","start":32.76,"end":35.92},{"id":"R29-08","who":"zia","start":38.12,"end":38.67},{"id":"R29-09","who":"cornelio","start":39.22,"end":41.87},{"id":"R29-10","who":"zia","start":42.22,"end":43.86},{"id":"R29-11","who":"ugo","start":44.86,"end":45.99},{"id":"R29-12","who":"zia","start":47.19,"end":50.32},{"id":"R29-13","who":"ugo","start":50.82,"end":58.34}],"words":[{"line":"R29-01","who":"cornelio","text":"Ugo…","start":0.43,"end":1.05},{"line":"R29-01","who":"cornelio","text":"le","start":1.18,"end":1.27},{"line":"R29-01","who":"cornelio","text":"luci","start":1.27,"end":1.59},{"line":"R29-01","who":"cornelio","text":"mi","start":1.59,"end":1.75},{"line":"R29-01","who":"cornelio","text":"hanno","start":1.75,"end":1.99},{"line":"R29-01","who":"cornelio","text":"addobbato.","start":1.99,"end":2.63},{"line":"R29-02","who":"ugo","text":"Ti","start":3.01,"end":3.07},{"line":"R29-02","who":"ugo","text":"stanno","start":3.07,"end":3.71},{"line":"R29-02","who":"ugo","text":"bene.","start":3.71,"end":4.02},{"line":"R29-02","who":"ugo","text":"Lampeggi","start":4.41,"end":4.99},{"line":"R29-02","who":"ugo","text":"pure","start":4.99,"end":5.31},{"line":"R29-02","who":"ugo","text":"a","start":5.31,"end":5.63},{"line":"R29-02","who":"ugo","text":"tempo.","start":5.63,"end":5.78},{"line":"R29-03","who":"ugo","text":"Ti","start":7.11,"end":7.15},{"line":"R29-03","who":"ugo","text":"insegno","start":7.15,"end":7.58},{"line":"R29-03","who":"ugo","text":"un","start":7.58,"end":7.74},{"line":"R29-03","who":"ugo","text":"addobbo","start":7.74,"end":8.28},{"line":"R29-03","who":"ugo","text":"che","start":8.39,"end":8.54},{"line":"R29-03","who":"ugo","text":"non","start":8.54,"end":8.7},{"line":"R29-03","who":"ugo","text":"si","start":8.7,"end":8.86},{"line":"R29-03","who":"ugo","text":"attacca","start":8.86,"end":9.34},{"line":"R29-03","who":"ugo","text":"addosso:","start":9.34,"end":9.84},{"line":"R29-03","who":"ugo","text":"il","start":10.22,"end":10.38},{"line":"R29-03","who":"ugo","text":"cappuccino","start":10.42,"end":11.18},{"line":"R29-03","who":"ugo","text":"con","start":11.18,"end":11.26},{"line":"R29-03","who":"ugo","text":"l'albero.","start":11.26,"end":11.88},{"line":"R29-04","who":"ugo","text":"Uno:","start":12.33,"end":12.71},{"line":"R29-04","who":"ugo","text":"ritagli","start":13.15,"end":13.67},{"line":"R29-04","who":"ugo","text":"un","start":13.67,"end":13.83},{"line":"R29-04","who":"ugo","text":"albero","start":13.83,"end":14.15},{"line":"R29-04","who":"ugo","text":"da","start":14.15,"end":14.31},{"line":"R29-04","who":"ugo","text":"un","start":14.31,"end":14.47},{"line":"R29-04","who":"ugo","text":"cartoncino.","start":14.47,"end":15.15},{"line":"R29-04","who":"ugo","text":"È","start":15.57,"end":15.67},{"line":"R29-04","who":"ugo","text":"la","start":15.67,"end":15.75},{"line":"R29-04","who":"ugo","text":"tua","start":15.75,"end":15.99},{"line":"R29-04","who":"ugo","text":"mascherina.","start":15.99,"end":16.66},{"line":"R29-05","who":"ugo","text":"Due:","start":17.11,"end":17.56},{"line":"R29-05","who":"ugo","text":"la","start":17.99,"end":18.05},{"line":"R29-05","who":"ugo","text":"schiuma","start":18.05,"end":18.69},{"line":"R29-05","who":"ugo","text":"deve","start":18.69,"end":19.17},{"line":"R29-05","who":"ugo","text":"essere","start":19.17,"end":19.41},{"line":"R29-05","who":"ugo","text":"ferma","start":19.41,"end":19.81},{"line":"R29-05","who":"ugo","text":"e","start":19.96,"end":20.13},{"line":"R29-05","who":"ugo","text":"liscia.","start":20.13,"end":20.61},{"line":"R29-05","who":"ugo","text":"Se","start":20.96,"end":21.01},{"line":"R29-05","who":"ugo","text":"è","start":21.01,"end":21.17},{"line":"R29-05","who":"ugo","text":"piena","start":21.17,"end":21.49},{"line":"R29-05","who":"ugo","text":"di","start":21.49,"end":21.73},{"line":"R29-05","who":"ugo","text":"bolle,","start":21.73,"end":22.15},{"line":"R29-05","who":"ugo","text":"il","start":22.28,"end":22.37},{"line":"R29-05","who":"ugo","text":"cacao","start":22.37,"end":22.93},{"line":"R29-05","who":"ugo","text":"affonda.","start":22.93,"end":23.53},{"line":"R29-06","who":"ugo","text":"Tre:","start":24.01,"end":24.27},{"line":"R29-06","who":"ugo","text":"mascherina","start":24.7,"end":25.39},{"line":"R29-06","who":"ugo","text":"sopra","start":25.39,"end":25.71},{"line":"R29-06","who":"ugo","text":"la","start":25.71,"end":25.87},{"line":"R29-06","who":"ugo","text":"tazza,","start":25.87,"end":26.28},{"line":"R29-06","who":"ugo","text":"cacao","start":26.54,"end":26.99},{"line":"R29-06","who":"ugo","text":"col","start":26.99,"end":27.23},{"line":"R29-06","who":"ugo","text":"colino,","start":27.23,"end":27.65},{"line":"R29-06","who":"ugo","text":"e","start":27.79,"end":27.95},{"line":"R29-06","who":"ugo","text":"la","start":27.96,"end":28.11},{"line":"R29-06","who":"ugo","text":"togli","start":28.11,"end":28.51},{"line":"R29-06","who":"ugo","text":"dritta,","start":28.51,"end":29.15},{"line":"R29-06","who":"ugo","text":"verso","start":29.15,"end":29.47},{"line":"R29-06","who":"ugo","text":"l'alto.","start":29.47,"end":29.91},{"line":"R29-06","who":"ugo","text":"Senza","start":30.28,"end":30.75},{"line":"R29-06","who":"ugo","text":"tremare.","start":30.75,"end":31.26},{"line":"R29-07","who":"cornelio","text":"Ugo,","start":32.79,"end":33.37},{"line":"R29-07","who":"cornelio","text":"ho","start":33.39,"end":33.53},{"line":"R29-07","who":"cornelio","text":"un'idea!","start":33.53,"end":34.41},{"line":"R29-07","who":"cornelio","text":"La","start":34.41,"end":34.57},{"line":"R29-07","who":"cornelio","text":"mascherina","start":34.57,"end":35.37},{"line":"R29-07","who":"cornelio","text":"gigante!","start":35.37,"end":35.92},{"line":"R29-08","who":"zia","text":"Cornè.","start":38.15,"end":38.67},{"line":"R29-09","who":"cornelio","text":"…Zia,","start":39.25,"end":40.3},{"line":"R29-09","who":"cornelio","text":"sei","start":40.31,"end":40.63},{"line":"R29-09","who":"cornelio","text":"diventata","start":40.63,"end":41.19},{"line":"R29-09","who":"cornelio","text":"una","start":41.19,"end":41.51},{"line":"R29-09","who":"cornelio","text":"renna.","start":41.51,"end":41.87},{"line":"R29-10","who":"zia","text":"Etciù!","start":42.25,"end":43.86},{"line":"R29-11","who":"ugo","text":"Buon","start":44.89,"end":45.31},{"line":"R29-11","who":"ugo","text":"Natale.","start":45.31,"end":45.99},{"line":"R29-12","who":"zia","text":"Comunque","start":47.22,"end":47.75},{"line":"R29-12","who":"zia","text":"l'albero","start":47.75,"end":48.55},{"line":"R29-12","who":"zia","text":"più","start":48.55,"end":48.71},{"line":"R29-12","who":"zia","text":"bello","start":48.71,"end":49.11},{"line":"R29-12","who":"zia","text":"del","start":49.11,"end":49.35},{"line":"R29-12","who":"zia","text":"bar","start":49.35,"end":49.67},{"line":"R29-12","who":"zia","text":"è","start":49.67,"end":49.99},{"line":"R29-12","who":"zia","text":"lui.","start":49.99,"end":50.32},{"line":"R29-13","who":"ugo","text":"Da","start":50.82,"end":50.96},{"line":"R29-13","who":"ugo","text":"Dantès","start":50.96,"end":51.76},{"line":"R29-13","who":"ugo","text":"Natale","start":51.76,"end":52.16},{"line":"R29-13","who":"ugo","text":"è","start":52.16,"end":52.48},{"line":"R29-13","who":"ugo","text":"H24:","start":52.48,"end":53.49},{"line":"R29-13","who":"ugo","text":"siamo","start":53.79,"end":54.0},{"line":"R29-13","who":"ugo","text":"aperti","start":54.0,"end":54.48},{"line":"R29-13","who":"ugo","text":"anche","start":54.48,"end":54.72},{"line":"R29-13","who":"ugo","text":"il","start":54.72,"end":54.88},{"line":"R29-13","who":"ugo","text":"25.","start":54.88,"end":55.55},{"line":"R29-13","who":"ugo","text":"Il","start":55.9,"end":55.94},{"line":"R29-13","who":"ugo","text":"cappuccino","start":55.94,"end":56.64},{"line":"R29-13","who":"ugo","text":"con","start":56.64,"end":56.72},{"line":"R29-13","who":"ugo","text":"l'albero","start":56.72,"end":57.36},{"line":"R29-13","who":"ugo","text":"ve","start":57.36,"end":57.44},{"line":"R29-13","who":"ugo","text":"lo","start":57.44,"end":57.6},{"line":"R29-13","who":"ugo","text":"facciamo","start":57.6,"end":58.24},{"line":"R29-13","who":"ugo","text":"noi.","start":58.24,"end":58.34}],"mouth":{"cornelio":[0,0,0,0,0,0,0,0,0,0,0,0,2,66,99,96,99,78,55,93,90,54,44,33,26,14,8,10,13,12,11,10,9,8,5,44,69,59,38,68,82,75,86,95,94,66,61,75,93,82,55,75,90,90,75,82,99,99,83,82,50,34,78,99,69,47,47,88,80,60,62,51,30,40,43,36,32,19,11,7,4,2,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,75,99,99,99,89,60,88,92,74,57,51,33,18,11,13,16,16,14,75,95,92,99,99,99,99,99,99,83,51,83,98,67,68,55,47,38,43,39,35,28,11,6,5,6,9,12,14,10,55,62,54,68,83,76,54,74,89,76,69,46,46,34,42,93,99,87,67,91,98,88,79,80,92,76,48,68,95,77,45,86,95,72,65,57,49,49,27,11,30,37,37,27,17,10,5,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,25,24,29,52,49,48,59,65,87,99,91,95,94,79,74,69,67,56,34,16,12,21,22,21,18,15,10,5,3,12,13,19,42,55,53,54,50,63,70,86,70,45,89,95,59,89,98,99,77,40,99,99,73,30,81,99,97,99,99,99,99,99,99,99,76,83,85,77,73,74,67,47,55,63,68,51,32,21,11,6,4,2,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"ugo":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,22,74,99,81,59,43,18,79,99,99,99,99,99,99,87,84,93,93,72,69,66,70,71,76,68,56,47,39,23,16,9,7,5,2,1,1,1,0,0,0,0,44,73,87,95,96,89,46,67,99,97,98,99,86,99,99,51,32,86,99,99,96,99,91,77,44,16,26,82,79,57,53,58,62,48,16,62,61,52,35,24,19,8,4,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,81,97,83,97,99,95,45,34,59,82,93,99,99,99,93,95,99,99,97,93,90,78,74,70,80,99,99,94,88,98,95,99,99,65,34,24,14,10,46,86,99,98,99,99,99,99,99,77,45,36,78,98,81,37,18,14,90,90,66,53,24,14,50,75,58,49,44,57,75,76,57,50,49,50,40,34,33,48,53,40,19,14,7,4,2,1,1,1,0,0,0,0,20,87,99,94,75,39,14,46,90,89,62,21,13,78,99,99,47,35,49,48,69,98,99,87,92,97,90,47,60,99,99,99,99,99,99,99,76,62,69,75,66,63,72,68,58,55,50,48,34,14,11,5,3,2,1,1,1,0,0,0,0,0,0,0,22,99,99,99,95,91,78,69,54,51,44,26,13,6,4,3,2,1,1,0,0,0,0,0,45,88,93,99,94,52,29,87,96,88,94,99,99,99,99,99,95,99,99,92,86,88,93,99,85,92,95,92,86,96,87,95,99,90,90,91,91,67,55,88,81,71,60,19,67,90,81,82,68,47,44,44,60,56,47,45,50,43,40,36,19,8,5,3,2,1,1,1,0,0,0,0,5,65,85,81,82,88,88,62,36,91,99,99,87,86,95,90,73,44,32,28,80,99,88,85,89,90,79,79,74,56,42,34,30,16,8,5,3,2,1,1,1,0,0,0,0,0,0,0,85,92,96,99,99,99,97,74,56,53,52,31,17,10,5,3,2,1,1,1,0,0,0,0,0,20,86,85,90,85,59,42,31,37,45,94,99,99,99,99,99,86,69,36,19,49,83,93,99,99,84,92,99,91,86,77,49,42,41,64,88,76,67,75,64,46,32,29,32,87,99,99,99,79,90,98,99,99,99,84,50,21,11,8,7,83,99,99,94,99,89,77,69,60,44,50,47,39,42,58,64,52,44,31,25,9,6,4,2,1,1,1,0,0,3,36,45,41,64,91,88,95,90,50,19,56,93,99,99,96,99,99,87,89,99,99,85,94,96,86,80,86,87,91,94,93,93,88,80,62,37,17,11,7,31,86,99,92,62,35,75,98,76,39,42,97,92,91,93,88,92,92,78,56,39,32,29,33,91,92,88,81,74,72,68,59,53,57,49,41,45,34,13,8,5,3,2,2,1,1,0,0,0,0,0,0,34,94,91,96,85,60,51,32,16,9,5,3,2,2,1,1,0,0,0,0,1,78,98,99,89,80,57,39,23,43,98,99,93,97,97,99,99,99,96,96,60,41,76,99,88,54,87,85,93,90,95,93,83,54,29,84,70,52,59,40,17,37,39,39,48,52,47,39,28,11,6,4,3,2,1,2,49,86,76,57,30,70,97,94,98,96,95,89,45,48,90,99,99,80,44,44,73,99,94,76,75,64,56,53,49,49,44,51,44,22,11,6,4,2,1,1,1,0,2,82,91,89,84,77,48,48,98,98,95,97,94,99,96,86,97,99,82,72,47,32,12,7,4,52,62,57,47,29,12,8,4,3,2,1,72,98,99,86,77,62,45,40,93,98,99,87,54,55,51,41,29,15,9,54,60,50,37,15,10,7,3,2,2,1,1,0,0,0,17,42,45,42,78,86,82,94,83,53,71,97,82,36,79,90,90,86,90,98,87,73,61,54,50,47,45,40,33,21,9,5,3,2,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,15,67,79,83,91,88,87,89,94,96,96,95,87,54,33,73,91,73,72,73,64,49,47,50,47,43,32,23,15,11,8,5,4,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46,70,78,95,97,80,73,94,95,93,98,70,25,78,98,97,98,84,47,40,35,32,22,8,5,83,95,93,92,72,40,70,98,89,81,88,90,98,97,80,42,20,15,65,88,76,49,24,56,84,87,72,27,15,51,92,86,75,97,99,92,62,34,96,75,40,72,99,86,64,59,42,16,9,33,63,43,43,38,18,9,6,3,2,1,1,1,0,5,36,39,36,85,80,73,89,95,92,68,57,94,91,91,81,56,24,81,94,92,96,88,87,99,99,48,76,98,92,89,93,99,99,83,99,62,83,99,59,45,41,67,78,54,43,41,40,35,43,57,50,43,25,11,7,4,2,2,1,1,0,0,1,60,72,81,68,33,71,95,75,38,25,85,99,75,33,47,68,91,84,91,91,91,63,72,99,98,97,95,92,97,93,95,87,90,99,99,99,93,92,94,53,22,16,11,77,95,99,96,84,94,69,39,89,88,50,39,50,81,99,90,92,98,98,95,96,87,78,72,62,45,40,42,39,28,10,7,3,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"zia":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,82,99,99,99,95,74,82,81,90,75,55,35,27,20,13,7,5,3,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,27,58,82,56,25,13,8,34,59,59,81,80,99,99,96,45,29,16,8,8,6,5,5,5,4,4,4,3,37,80,97,68,23,15,16,44,66,64,75,81,99,99,99,55,32,22,14,9,6,4,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,28,89,99,76,84,97,99,99,99,99,62,32,44,96,99,96,80,33,19,30,77,86,76,96,99,99,99,88,67,55,44,78,99,91,92,91,39,19,40,76,79,54,38,30,34,37,92,99,93,76,78,84,92,99,76,40,79,88,78,57,36,26,77,95,79,85,95,84,67,46,21,13,10,76,87,83,83,81,75,67,55,82,83,56,38,32,30,24,21,17,15,12,8,4,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]}}; /*DATA-END*/
+      window.DATA = DATA;
+    </script>
+    <script src="assets/kit/data.js"></script>
+    <script>
+      // the photos must be decoded before the first frame
+      window.__hf = window.__hf || {};
+      window.__hf.buildReady = window.__hf.buildReady || {};
+      window.__hf.buildReady["foto"] = Promise.all([...document.querySelectorAll(".cam img")].map((i) => i.decode().catch(() => {})));
+    </script>
+    <script src="reel.js"></script>
+    <script src="assets/kit/overlay.js"></script>
+  </body>
+</html>

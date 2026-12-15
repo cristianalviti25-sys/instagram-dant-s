@@ -44,6 +44,58 @@ PYTHONDONTWRITEBYTECODE=1 python3 tools/voci_elevenlabs.py
 - **Costo:** Eleven v4 conta un credito per carattere, tag compresi, per ogni versione generata. Tutte le 389 battute fanno 21.861 caratteri.
 - **Licenza:** le voci fatte con il piano gratuito di ElevenLabs non si possono usare per scopi commerciali, nemmeno dopo il passaggio a un piano a pagamento. I reel sono pubblicità del bar, quindi le voci vanno generate quando un piano a pagamento è già attivo (dallo Starter in su).
 
+Per scaricare le voci generate nel flow di ElevenLabs, con il codice della battuta nel nome del file (per esempio `R29-03-ugo-a.mp3`):
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 -I tools/scarica_voci.py 29 <cartella_di_arrivo> <stato.json> [stato.json ...]
+```
+
+### Reel di prova · 29 · Il cappuccino con l'albero
+
+| File | Cosa contiene |
+|---|---|
+| [`prova-29-cappuccino-albero.mp4`](prova-29-cappuccino-albero.mp4) | **La prova del reel 29** (1080 × 1920, 30 fps, 62 secondi), con la scritta «PROVA». **Non si può pubblicare** |
+| [`prova-29/`](prova-29/) | Il progetto: `index.html` (titoli, sottotitoli, firma), `reel.js` (inquadrature, lucine, nuvola di cacao, starnuto), voci, musica, effetti e immagini |
+
+- **Che cos'è:** un'animatica. Le scene sono foto ferme con movimenti di camera; le gag (le lucine addosso a Cornelio, la mascherina gigante, la nuvola di cacao, le corna da renna e il naso rosso, lo starnuto) sono disegnate sopra. Nel reel vero al posto delle foto ci saranno clip girate al bar o generate.
+- **Voci:** ElevenLabs, Eleven v4, piano gratuito. Quasi tutte le battute hanno due versioni: ho preso la prima, tranne lo starnuto della Zia (la seconda è più chiara). «Cornè» e «Zia, sei diventata una renna» ne hanno una sola, perché il piano gratuito ha fermato la seconda.
+- **Immagini:** ElevenLabs, Seedream 4.5 (9:16, 2K), piano gratuito: la foto di gruppo di Ugo, Cornelio e la Zia, le mani col colino e la mascherina, il cappuccino con l'albero visto dall'alto. Il cacao sulla faccia della Zia e di Ugo è aggiunto alla foto di gruppo con `tools/cacao_volti.py`.
+- **Musica:** la base jazz di `tools/make_cafe_bed.py` con i sonagli di Natale di `tools/make_sonagli.py`, tutte e due fatte da zero.
+- **Perché non si può pubblicare:** ElevenLabs non permette l'uso commerciale di voci e immagini fatte con il piano gratuito, nemmeno dopo il passaggio a un piano a pagamento.
+- **Cosa manca:** le altre 6 scene (Cornelio incastrato nell'albero, Ugo con il cappuccino, Cornelio con la mascherina gigante, la Zia piena di cacao, Ugo col cacao in faccia, la Zia che pizzica la guancia a Cornelio). Sono pronte nel flow ElevenLabs «Dantès · Reel 29 · Natale», ma il piano gratuito ha un limite giornaliero di immagini.
+
+Come i reel 2-10, `prova-29/assets/` collega il kit comune di `shared/` (`fonts`, `kit`, `logo`, `sfx`, `vendor`); il logo neon della firma è `shared/logo/dantes-logo-neon.png`.
+
+Per rifare il video dopo una modifica (dalla cartella `reel/`). Le voci, con i tempi delle pause in `prova-29/assets/vo/lines.json`:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 tools/voice_files.py prova-29
+```
+
+La musica (62 secondi, 100 bpm), prima la base e poi i sonagli:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 tools/make_cafe_bed.py 62.0 /tmp/base-29.wav 100 29 --duck prova-29/assets/vo/narration.wav
+```
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 tools/make_sonagli.py /tmp/base-29.wav prova-29/assets/music/base-natale.wav 100 --duck prova-29/assets/vo/narration.wav
+```
+
+I tempi di testi ed effetti, il render e il mix finale:
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 tools/inject_reel.py prova-29 30
+```
+
+```bash
+node tools/render_frames.cjs prova-29 /tmp/prova-29-video.mp4 30 3 20
+```
+
+```bash
+tools/finish_reel.sh prova-29 /tmp/prova-29-video.mp4 prova-29-cappuccino-albero.mp4
+```
+
 ## I reel 2-10
 
 Stesso stile della Lezione #1, con le voci ElevenLabs caricate nello zip `Dantes Reel 2-10 Audio.zip`. Ogni reel ha l'MP4 finito (1080 × 1920, 30 fps, circa -15 LUFS), la copertina senza sottotitoli e la didascalia nella sua cartella.
