@@ -91,7 +91,7 @@ Grafiche pronte nella cartella `proposte/`. Non sono nel piano di oggi: se ti pi
 
 ## Domani
 
-Le risposte al sondaggio e al box domande ci dicono cosa piace: le uso per il piano dei prossimi giorni. Da domani si parte con le tue foto e i tuoi video dei due bar.
+Le risposte al sondaggio e al box domande ci dicono cosa piace: le uso per il piano dei prossimi giorni. Le foto buone che avanzano oggi entrano nel piano di domani.
 
 ## Per rifare le grafiche
 
