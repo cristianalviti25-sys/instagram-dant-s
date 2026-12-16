@@ -1,0 +1,37 @@
+# Come si prepara la giornata
+
+Quando il titolare chiede «piano di oggi» (o «prepara la giornata»), Claude segue queste regole.
+
+## Limiti
+
+- **Post:** al massimo 1 al giorno (va bene anche un carosello).
+- **Storie:** da 3 a 6 al giorno.
+- **Reel:** 1 al giorno della serie di Ugo e Cornelio, lo carica il titolare. Claude non li mette nel piano.
+
+## Materiale
+
+- **Foto:** quelle caricate in `foto-dal-telefono/`. Si scartano solo le copie identiche (`strumenti/doppioni.py`); le foto simili restano.
+- Per ogni foto scelta Claude decide se va nel post o in una storia e se va ritoccata (taglio, luce, colori, testo sopra).
+- **Video:** li gestisce il titolare. A ogni piano Claude **chiede se servono video** e, per ognuno, spiega com'è il video ideale, così il titolare lo carica se ce l'ha:
+  - cosa si vede e in quale bar;
+  - durata (per una storia 5-15 secondi);
+  - formato verticale 9:16, telefono fermo, 1080p a 30 fps;
+  - luce e momento della giornata;
+  - se serve l'audio originale o no.
+- **Contenuti digitali:** in ogni piano Claude propone anche storie fatte interamente da lui (grafiche, sondaggi, quiz, curiosità, citazioni, conti alla rovescia, auguri), nello stile Dantès. Sono **proposte**: il titolare valuta se usarle.
+
+## Per ogni storia
+
+Immagine pronta 1080 × 1920, ora di pubblicazione e cosa aggiungere nell'app: testo, sondaggio, quiz, box domande, posizione o musica.
+
+## Per il post
+
+Immagini pronte 1080 × 1350, ora di pubblicazione, didascalia con hashtag e luogo.
+
+## Sempre
+
+- Rispondere in italiano, con il piano in `piano-editoriale/giorno-NN/PIANO.md` e le immagini nella stessa cartella.
+- Mai tabacchi e slot.
+- Alcol sempre con «bevi responsabilmente» e «se guidi, non bere».
+- Clienti riconoscibili solo con il loro permesso.
+- Stile Dantès: colori #0B0810, #FF4DB8, #F3A6D3, #45E6FF, #FFB547, #A77BFF, #FFF6EC; font Chewy, Tilt Neon, Outfit; claim «Quando gli altri chiudono, noi accendiamo le luci.»
