@@ -1,6 +1,6 @@
 # Giorno 1 · Il lancio della pagina
 
-L'account è vuoto, quindi oggi la pagina si presenta: 1 post carosello fatto solo di grafica e 5 storie. Il reel di Ugo e Cornelio lo carichi tu, come d'accordo.
+L'account è vuoto, quindi oggi la pagina si presenta: 1 post carosello fatto solo di grafica e 6 storie, 3 con le tue foto. Il reel di Ugo e Cornelio lo carichi tu, come d'accordo.
 
 ## Prima di pubblicare: il profilo
 
@@ -52,19 +52,42 @@ Tu in quale Dantès vieni? Scrivilo nei commenti 👇
 
 Dopo aver pubblicato, scrivi tu il primo commento rispondendo alla domanda: i primi commenti aiutano il post a girare.
 
-## Le storie
+## Le storie (6)
 
-Le storie 1-4 sono pronte (1080 × 1920). Gli adesivi (sondaggio, domande) si aggiungono nell'app di Instagram, nello spazio vuoto lasciato al centro dell'immagine.
+Tutte 1080 × 1920. Gli adesivi (sondaggio, domande) si aggiungono nell'app di Instagram, nello spazio libero dell'immagine.
 
-| Ora | Storia | Cosa aggiungere nell'app |
-|---|---|---|
-| 8:00 | `storia-1.jpg` · «Ci siamo!» | Musica allegra (per esempio una canzone di Natale) e l'adesivo «Posizione»: Frattocchie |
-| 12:30 | `storia-2.jpg` · «Tu da Dantès sei più…» | Adesivo **Sondaggio**: «☀️ Colazione all'alba» / «🌙 Caffè alle 3 di notte» |
-| 17:00 | `storia-3.jpg` · «Qual è il tuo Dantès?» | Adesivo **Sondaggio**: «Via Appia» / «Via Nettunense» |
-| 18:35 | Il post appena pubblicato | Sotto il post tocca l'aeroplanino → «Aggiungi alla storia», e scrivi sopra «NUOVO POST 👀» |
-| 21:30 | `storia-4.jpg` · «Cosa vuoi vedere su questa pagina?» | Adesivo **Domande**: «Scrivilo qui 👇» |
+| Ora | File | Foto usata | Cosa aggiungere nell'app |
+|---|---|---|---|
+| 8:00 | `storia-1-ci-siamo.jpg` | grafica | Musica allegra e adesivo «Posizione»: Frattocchie |
+| 9:30 | `storia-2-cappuccino-albero.jpg` | IMG_4149 (Via Appia) | Adesivo **Sondaggio** in basso: «Lo bevo subito ☕» / «Prima la foto 📸» |
+| 12:15 | `storia-3-tavola-calda.jpg` | pappardelle, trofie, verza gratinata, ciambella rustica (Via Nettunense) | Adesivo **Sondaggio** sopra la scritta in basso: «Pappardelle» / «Trofie» |
+| 16:00 | `storia-4-dietro-al-bancone.jpg` | IMG_4153 (Via Appia) | Adesivo **Domande** al centro: «Cosa ordini sempre al bancone?» |
+| 18:35 | Il post appena pubblicato | — | Sotto il post tocca l'aeroplanino → «Aggiungi alla storia», e scrivi sopra «NUOVO POST 👀» |
+| 21:30 | `storia-6-qual-e-il-tuo-dantes.jpg` | grafica | Adesivo **Sondaggio**: «Via Appia» / «Via Nettunense» |
 
-Le storie 1, 3 e 4 vanno anche in un'**evidenza** chiamata «Dantès», così chi arriva sulla pagina nei prossimi giorni le trova ancora.
+Le storie 1, 2, 3 e 6 vanno anche in un'**evidenza** chiamata «Dantès».
+
+### Le foto che oggi non ho usato
+
+- **Scartate per le regole:** IMG_4141 (banco tabacchi), IMG_4156, IMG_4131 e IMG_4132 (insegne «Tabacchi» ben leggibili), IMG_4148, IMG_4150 e IMG_4151 (sullo sfondo c'è la macchinetta dei pupazzi; ho usato IMG_4149, lo stesso cappuccino da vicino).
+- **Con l'alcol in primo piano**, da usare solo in una storia serale con «bevi responsabilmente»: IMG_4135 (bottiglie e bicchierini), IMG_4140 (frigo delle birre), IMG_4152 (cesto con vino e calza Kinder).
+- **Buone per i prossimi giorni:** IMG_4133 (l'albero all'ingresso con la scritta sul profumo del caffè), IMG_4142 (albero dentro il bar), IMG_4145 (tramezzini), IMG_4147 (crostata), IMG_4155 (il cancello del Dehor), i finocchi gratinati e la ciambella nello stampo.
+- **Copie identiche:** nessuna.
+
+## Video che mi servirebbero
+
+Se li hai, mandameli qui in chat: sostituiscono le storie 2 e 3 e rendono la giornata più viva.
+
+1. **Il cappuccino con l'albero mentre si fa** (Via Appia): ripresa dall'alto della tazza mentre il barista disegna l'albero col cioccolato, dall'inizio alla fine. 10-15 secondi, verticale, telefono fermo, 1080p a 30 fps, luce del bancone. Audio originale (il rumore della lancia vapore va benissimo).
+2. **La tavola calda a mezzogiorno** (Via Nettunense): una passata lenta lungo le teglie appena uscite, da sinistra a destra, all'altezza del bancone. 8-10 secondi, verticale, 1080p. L'audio non serve, ci metto la musica.
+
+## Proposte fatte da me (le scegli tu)
+
+Grafiche pronte nella cartella `proposte/`. Non sono nel piano di oggi: se ti piacciono, le uso nei prossimi giorni o puoi sostituirle a una storia di oggi.
+
+- `conto-alla-rovescia-natale.jpg`: «Mancano 9 giorni a Natale» (vale solo se pubblicata oggi, 16 dicembre). Nell'app aggiungi l'adesivo **Conto alla rovescia** «Natale da Dantès», con data 25 dicembre.
+- `sondaggio-colazione-o-notte.jpg`: «Tu da Dantès sei più…», con sondaggio «☀️ Colazione all'alba» / «🌙 Caffè alle 3 di notte».
+- `box-cosa-vuoi-vedere.jpg`: «Cosa vuoi vedere su questa pagina?», con box domande.
 
 ## Domani
 

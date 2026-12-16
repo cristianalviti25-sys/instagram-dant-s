@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Dantès · Giorno 1 · storie con le foto</title>
+<link rel="stylesheet" href="stile.css">
+<style>
+.foto{position:absolute;inset:0;z-index:0}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.velo{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,8,16,.85) 0%,rgba(11,8,16,.25) 28%,rgba(11,8,16,0) 50%,rgba(11,8,16,.35) 72%,rgba(11,8,16,.9) 100%)}
+.f.conFoto::before,.f.conFoto::after{display:none}
+.alto{position:absolute;left:0;right:0;top:230px;z-index:3;text-align:center;padding:0 70px}
+.basso{position:absolute;left:0;right:0;bottom:330px;z-index:3;text-align:center;padding:0 70px}
+.etichetta{display:inline-block;background:rgba(11,8,16,.7);border:3px solid var(--pink);border-radius:60px;padding:12px 32px;font-family:"Tilt Neon";font-size:36px;color:var(--crema);box-shadow:0 0 18px rgba(255,77,184,.6)}
+.etichetta.cy{border-color:var(--cyan);box-shadow:0 0 18px rgba(69,230,255,.6)}
+.griglia{position:absolute;left:50px;right:50px;top:560px;height:1000px;z-index:2;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:18px}
+.griglia div{position:relative;border-radius:28px;overflow:hidden;border:4px solid rgba(255,181,71,.85);box-shadow:0 0 24px rgba(255,181,71,.35)}
+.griglia img{width:100%;height:100%;object-fit:cover;display:block}
+.cifra{font-family:Chewy;font-size:420px;line-height:.9;color:var(--pink);-webkit-text-stroke:12px #2a1206;paint-order:stroke fill;text-shadow:0 12px 0 #2a1206,0 0 60px rgba(255,77,184,.7)}
+</style>
+</head>
+<body>
+
+<!-- 2 · 9:30 · il cappuccino con l'albero (Via Appia) -->
+<section class="f story conFoto" id="s2" data-out="storia-2-cappuccino-albero">
+ <div class="foto"><img src="../../../foto-dal-telefono/2026-12-16/IMG_4149.jpeg" style="object-position:38% 55%;transform:translateY(150px) scale(1.16)"></div>
+ <div class="velo"></div>
+ <div class="alto">
+  <div class="etichetta">Via Appia Nuova</div>
+  <div class="tit" style="font-size:118px;margin-top:30px">IL CAPPUCCINO<br><span class="cy">CON L'ALBERO</span></div>
+ </div>
+ <div class="basso">
+  <div class="txt" style="font-size:44px;text-shadow:0 2px 12px #000">Chiedilo al bancone di Via Appia.</div>
+ </div>
+</section>
+
+<!-- 3 · 12:15 · la tavola calda (Via Nettunense) -->
+<section class="f story" id="s3" data-out="storia-3-tavola-calda">
+ <div class="alto" style="top:210px">
+  <div class="etichetta cy">Via Nettunense km 1</div>
+  <div class="tit" style="font-size:120px;margin-top:26px">A PRANZO<br><span class="cy">SI MANGIA COSÌ</span></div>
+ </div>
+ <div class="griglia">
+  <div><img src="../../../foto-dal-telefono/2026-12-16/b00ab73d-3d33-4ca1-9315-b4f0a16339cd.jpeg"></div>
+  <div><img src="../../../foto-dal-telefono/2026-12-16/4f536320-7ed8-493d-ad20-8a77f47b8451.jpeg"></div>
+  <div><img src="../../../foto-dal-telefono/2026-12-16/21846507-762b-4ee7-aca7-b77e844b38ec.jpeg"></div>
+  <div><img src="../../../foto-dal-telefono/2026-12-16/5a9f1e3c-8e8d-4990-bfcb-b75827eaa017.jpeg"></div>
+ </div>
+ <div class="basso" style="bottom:250px">
+  <div class="neon" style="font-size:42px">Tavola calda · tutti i giorni a pranzo</div>
+ </div>
+</section>
+
+<!-- 4 · 16:00 · dietro al bancone (Via Appia) -->
+<section class="f story conFoto" id="s4" data-out="storia-4-dietro-al-bancone">
+ <div class="foto"><img src="../../../foto-dal-telefono/2026-12-16/IMG_4153.jpeg" style="object-position:50% 45%"></div>
+ <div class="velo"></div>
+ <div class="alto">
+  <div class="tit" style="font-size:124px">LA SQUADRA<br><span class="cy">È IN TURNO</span></div>
+ </div>
+ <div class="basso">
+  <div class="txt" style="font-size:44px;text-shadow:0 2px 12px #000">Di giorno e di notte.<br><b>Il bancone non resta mai solo.</b></div>
+ </div>
+</section>
+
+<!-- PROPOSTA · conto alla rovescia, grafica fatta da Claude -->
+<section class="f story" id="p1" data-out="proposte/conto-alla-rovescia-natale">
+ <div class="c" style="padding:300px 80px 360px">
+  <div class="neon" style="font-size:56px">Mancano</div>
+  <div class="cifra" style="margin-top:20px">9</div>
+  <div class="tit" style="font-size:120px;margin-top:10px">GIORNI A <span class="cy">NATALE</span></div>
+  <div class="txt" style="font-size:42px;margin-top:60px">Intanto il cappuccino<br><b>con l'albero vi aspetta.</b></div>
+ </div>
+</section>
+
+</body>
+</html>
