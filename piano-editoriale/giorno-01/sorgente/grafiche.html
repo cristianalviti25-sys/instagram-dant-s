@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Dantès · Giorno 1</title>
+<style>
+@font-face{font-family:Chewy;src:url(../../../reel/shared/fonts/chewy-latin.woff2)}
+@font-face{font-family:"Tilt Neon";src:url(../../../reel/shared/fonts/tilt-neon-latin.woff2)}
+@font-face{font-family:"Tilt Neon";src:url(../../../reel/shared/fonts/tilt-neon-latin-ext.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:Outfit;src:url(../../../reel/shared/fonts/outfit-latin.woff2);font-weight:100 900}
+@font-face{font-family:Outfit;src:url(../../../reel/shared/fonts/outfit-latin-ext.woff2);font-weight:100 900;unicode-range:U+0100-024F}
+:root{--bg:#0B0810;--pink:#FF4DB8;--rosa:#F3A6D3;--cyan:#45E6FF;--oro:#FFB547;--viola:#A77BFF;--crema:#FFF6EC}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;font-family:Outfit,sans-serif;color:var(--crema)}
+.f{position:relative;overflow:hidden;background:var(--bg);margin:20px}
+.post{width:1080px;height:1350px}
+.story{width:1080px;height:1920px}
+/* luci al neon sullo sfondo */
+.f::before{content:"";position:absolute;inset:0;background:
+ radial-gradient(620px 520px at 12% 8%,rgba(255,77,184,.30),transparent 70%),
+ radial-gradient(560px 520px at 95% 30%,rgba(69,230,255,.20),transparent 70%),
+ radial-gradient(700px 600px at 70% 105%,rgba(167,123,255,.26),transparent 70%)}
+.f::after{content:"";position:absolute;inset:0;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.c{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding:90px 80px}
+.tit{font-family:Chewy;color:var(--oro);line-height:.95;letter-spacing:1px;
+ -webkit-text-stroke:10px #2a1206;paint-order:stroke fill;
+ text-shadow:0 8px 0 #2a1206,0 0 40px rgba(255,181,71,.55)}
+.tit .cy{color:var(--cyan);text-shadow:0 8px 0 #2a1206,0 0 40px rgba(69,230,255,.6)}
+.tit .pk{color:var(--pink);text-shadow:0 8px 0 #2a1206,0 0 40px rgba(255,77,184,.6)}
+.neon{font-family:"Tilt Neon";color:var(--rosa);text-shadow:0 0 12px rgba(255,77,184,.9),0 0 30px rgba(255,77,184,.6)}
+.neon.cy{color:#bff6ff;text-shadow:0 0 12px rgba(69,230,255,.95),0 0 30px rgba(69,230,255,.6)}
+.txt{font-size:40px;line-height:1.35;font-weight:400;color:var(--crema)}
+.txt b{font-weight:700;color:var(--oro)}
+.logo{filter:drop-shadow(0 0 30px rgba(255,77,184,.45))}
+.pill{display:inline-block;border:3px solid var(--pink);border-radius:60px;padding:14px 34px;font-family:"Tilt Neon";font-size:38px;color:var(--crema);box-shadow:0 0 18px rgba(255,77,184,.6),inset 0 0 14px rgba(255,77,184,.35)}
+.pill.cy{border-color:var(--cyan);box-shadow:0 0 18px rgba(69,230,255,.6),inset 0 0 14px rgba(69,230,255,.35)}
+.lista{list-style:none;text-align:left;width:100%;display:flex;flex-direction:column;gap:36px;margin-top:10px}
+.lista li{display:flex;gap:26px;align-items:flex-start;font-size:50px;line-height:1.25}
+.lista li::before{content:"";flex:0 0 26px;height:26px;margin-top:12px;border-radius:50%;background:var(--oro);box-shadow:0 0 16px var(--oro)}
+.lista.cy li::before{background:var(--cyan);box-shadow:0 0 16px var(--cyan)}
+.lista small{display:block;font-size:35px;color:#cdbfd3;margin-top:4px}
+.num{position:absolute;right:46px;bottom:40px;z-index:3;font-family:"Tilt Neon";font-size:30px;color:#9b8aa3}
+.scorri{font-family:"Tilt Neon";font-size:36px;color:var(--cyan);text-shadow:0 0 14px rgba(69,230,255,.8)}
+.firma{font-family:Outfit;font-weight:600;font-size:32px;letter-spacing:6px;color:#cdbfd3;text-transform:uppercase}
+.km{font-family:"Tilt Neon";font-size:44px;color:var(--crema)}
+.sticker-spazio{width:820px;height:420px}
+.stelle{position:absolute;inset:0;z-index:1}
+</style>
+</head>
+<body>
+
+<!-- ========== POST · carosello 1080 × 1350 ========== -->
+
+<section class="f post" id="post-1">
+ <div class="c" style="justify-content:center;gap:10px">
+  <img class="logo" src="logo.png" style="width:620px;margin-top:-30px">
+  <div class="tit" style="font-size:150px;margin-top:-10px">SIAMO <span class="cy">ACCESI.</span></div>
+  <div class="neon" style="font-size:52px;margin-top:26px">Dantès Cafè arriva su Instagram</div>
+  <div class="firma" style="margin-top:60px">Frattocchie · Aperti H24</div>
+ </div>
+ <div class="num"><span class="scorri">scorri →</span></div>
+</section>
+
+<section class="f post" id="post-2">
+ <div class="c" style="justify-content:center;gap:34px">
+  <div class="tit" style="font-size:210px">APERTI<br><span class="cy">H24</span></div>
+  <div class="neon" style="font-size:56px">24 ore su 24 · 7 giorni su 7</div>
+  <div class="txt" style="max-width:860px;margin-top:20px">Il primo caffè all'alba, il cornetto caldo alle tre di notte, il caffè per chi lavora, viaggia o torna tardi.<br><b>Il bancone è sempre acceso.</b></div>
+ </div>
+ <div class="num">2 / 5</div>
+</section>
+
+<section class="f post" id="post-3">
+ <div class="c" style="gap:26px;justify-content:center">
+  <div class="pill">Il primo Dantès</div>
+  <div class="tit" style="font-size:122px;margin-top:6px">VIA APPIA <span class="cy">NUOVA</span></div>
+  <div class="km">km 19,700 · Frattocchie</div>
+  <ul class="lista" style="margin-top:40px">
+   <li><span>Colazione, pranzo e aperitivo<small>cornetti, brioche, panini, pizza e dolci da banco</small></span></li>
+   <li><span>Il nuovo giardino<small>che la sera si accende di lucine</small></span></li>
+   <li><span>Parcheggio davanti e sul retro<small>sale interne spaziose</small></span></li>
+   <li><span>All'incrocio tra Appia Antica e Appia Nuova<small>a due passi dal Parco dell'Appia Antica</small></span></li>
+  </ul>
+ </div>
+ <div class="num">3 / 5</div>
+</section>
+
+<section class="f post" id="post-4">
+ <div class="c" style="gap:26px;justify-content:center">
+  <div class="pill cy">Il secondo Dantès</div>
+  <div class="tit" style="font-size:122px;margin-top:6px">VIA <span class="pk">NETTUNENSE</span></div>
+  <div class="km">km 1 · Frattocchie</div>
+  <ul class="lista cy" style="margin-top:40px">
+   <li><span>Cornetti e caffè selezione Baron<small>al bancone o al tavolo, prima di ripartire</small></span></li>
+   <li><span>Tavola calda a pranzo<small>carbonara, amatriciana, cacio e pepe, tramezzini e panini</small></span></li>
+   <li><span>Il mercoledì cucina romana</span></li>
+   <li><span>Nell'area di servizio<small>carburante, autolavaggio e ampio parcheggio</small></span></li>
+  </ul>
+ </div>
+ <div class="num">4 / 5</div>
+</section>
+
+<section class="f post" id="post-5">
+ <div class="c" style="gap:28px;justify-content:center">
+  <div class="tit" style="font-size:112px">COSA TROVERAI<br><span class="cy">QUI</span></div>
+  <ul class="lista" style="margin-top:46px">
+   <li><span>Ugo e Cornelio<small>i trucchi (e i disastri) del bancone, ogni giorno in un reel</small></span></li>
+   <li><span>Dietro al bancone<small>colazioni, piatti del giorno e serate, nelle storie</small></span></li>
+   <li><span>Le novità dei due locali<small>prima di tutti</small></span></li>
+  </ul>
+  <div class="neon" style="font-size:50px;margin-top:70px">Quando gli altri chiudono,<br>noi accendiamo le luci.</div>
+  <div class="pill" style="margin-top:34px">Seguici e attiva le notifiche</div>
+ </div>
+ <div class="num">5 / 5</div>
+</section>
+
+<!-- ========== STORIE · 1080 × 1920 ========== -->
+
+<section class="f story" id="storia-1">
+ <div class="c" style="justify-content:center;gap:20px;padding:260px 80px 360px">
+  <img class="logo" src="logo.png" style="width:760px">
+  <div class="tit" style="font-size:190px;margin-top:10px">CI <span class="cy">SIAMO!</span></div>
+  <div class="txt" style="font-size:46px;max-width:880px;margin-top:20px">Da oggi Dantès è anche qui.<br>Ogni giorno <b>Ugo e Cornelio</b>, il bancone e le novità dei due locali.</div>
+ </div>
+</section>
+
+<section class="f story" id="storia-2">
+ <div class="c" style="padding:300px 80px 360px">
+  <div class="neon" style="font-size:56px">Domanda seria</div>
+  <div class="tit" style="font-size:150px;margin-top:30px">TU DA DANTÈS<br>SEI PIÙ…</div>
+  <div class="sticker-spazio" style="margin-top:90px"></div>
+  <div class="txt" style="font-size:40px;margin-top:70px;color:#cdbfd3">Tanto siamo aperti in tutti e due i casi.</div>
+ </div>
+</section>
+
+<section class="f story" id="storia-3">
+ <div class="c" style="padding:300px 80px 360px">
+  <div class="tit" style="font-size:150px">QUAL È IL<br><span class="cy">TUO</span> DANTÈS?</div>
+  <div class="sticker-spazio" style="margin-top:110px"></div>
+  <div class="txt" style="font-size:40px;margin-top:70px">
+   <b>Via Appia Nuova km 19,700</b> · il giardino con le lucine<br><br>
+   <b>Via Nettunense km 1</b> · la tavola calda
+  </div>
+ </div>
+</section>
+
+<section class="f story" id="storia-4">
+ <div class="c" style="padding:300px 80px 360px">
+  <div class="neon cy" style="font-size:56px">Parola a voi</div>
+  <div class="tit" style="font-size:132px;margin-top:30px">COSA VUOI<br>VEDERE SU<br><span class="pk">QUESTA PAGINA?</span></div>
+  <div class="sticker-spazio" style="margin-top:90px"></div>
+  <div class="txt" style="font-size:40px;margin-top:50px;color:#cdbfd3">Le risposte più belle diventano un reel di Ugo e Cornelio.</div>
+ </div>
+</section>
+
+</body>
+</html>
