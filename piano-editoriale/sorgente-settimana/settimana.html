@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Dantès · Settimana 22-28 dicembre</title>
+<link rel="stylesheet" href="stile.css">
+<style>
+.foto{position:absolute;inset:0;z-index:0}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.velo{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,8,16,.85) 0%,rgba(11,8,16,.25) 28%,rgba(11,8,16,0) 50%,rgba(11,8,16,.35) 72%,rgba(11,8,16,.9) 100%)}
+.velo.leggero{background:linear-gradient(180deg,rgba(11,8,16,.8) 0%,rgba(11,8,16,0) 30%,rgba(11,8,16,0) 70%,rgba(11,8,16,.85) 100%)}
+.f.conFoto::before,.f.conFoto::after{display:none}
+.alto{position:absolute;left:0;right:0;top:230px;z-index:3;text-align:center;padding:0 70px}
+.basso{position:absolute;left:0;right:0;bottom:330px;z-index:3;text-align:center;padding:0 70px}
+.post .alto{top:70px}
+.post .basso{bottom:70px}
+.etichetta{display:inline-block;background:rgba(11,8,16,.7);border:3px solid var(--pink);border-radius:60px;padding:12px 32px;font-family:"Tilt Neon";font-size:36px;color:var(--crema);box-shadow:0 0 18px rgba(255,77,184,.6)}
+.etichetta.cy{border-color:var(--cyan);box-shadow:0 0 18px rgba(69,230,255,.6)}
+.cifra{font-family:Chewy;font-size:420px;line-height:.9;color:var(--pink);-webkit-text-stroke:12px #2a1206;paint-order:stroke fill;text-shadow:0 12px 0 #2a1206,0 0 60px rgba(255,77,184,.7)}
+.ombra{text-shadow:0 2px 14px #000,0 0 4px #000}
+/* fila di lucine di Natale */
+.lucine{position:absolute;left:-20px;right:-20px;top:0;height:150px;z-index:2;display:flex;justify-content:space-between;padding:0 30px}
+.lucine::before{content:"";position:absolute;left:0;right:0;top:-60px;height:140px;border-bottom:3px solid #3a2e40;border-radius:0 0 50% 50%}
+.lucine span{position:relative;width:26px;height:38px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;margin-top:var(--y)}
+.lucine span::before{content:"";position:absolute;left:7px;top:-10px;width:12px;height:12px;background:#3a2e40;border-radius:3px}
+.lucine.basse{top:auto;bottom:0;transform:scaleY(-1)}
+.stelline{position:absolute;inset:0;z-index:1;opacity:.75;background-image:
+ radial-gradient(3px 3px at 12% 22%,#fff,transparent),radial-gradient(2px 2px at 30% 12%,#ffe9c2,transparent),
+ radial-gradient(3px 3px at 82% 18%,#fff,transparent),radial-gradient(2px 2px at 66% 34%,#bff6ff,transparent),
+ radial-gradient(2px 2px at 8% 60%,#ffd1ec,transparent),radial-gradient(3px 3px at 92% 64%,#fff,transparent),
+ radial-gradient(2px 2px at 48% 78%,#ffe9c2,transparent),radial-gradient(3px 3px at 20% 88%,#fff,transparent),
+ radial-gradient(2px 2px at 74% 90%,#bff6ff,transparent),radial-gradient(2px 2px at 40% 46%,#fff,transparent)}
+.riquadro{position:relative;z-index:2;width:100%;border:4px solid var(--oro);border-radius:36px;padding:40px 50px;background:rgba(11,8,16,.55);box-shadow:0 0 30px rgba(255,181,71,.35)}
+.check{list-style:none;text-align:left;display:flex;flex-direction:column;gap:30px}
+.check li{display:flex;gap:28px;align-items:center;font-size:50px;line-height:1.2}
+.check li::before{content:"";flex:0 0 54px;height:54px;border:4px solid var(--cyan);border-radius:12px;box-shadow:0 0 14px rgba(69,230,255,.7)}
+.check li.fatto::before{background:var(--pink);border-color:var(--pink);box-shadow:0 0 18px rgba(255,77,184,.9)}
+.passo{display:flex;gap:34px;align-items:flex-start;text-align:left}
+.passo .n{flex:0 0 200px;font-family:Chewy;font-size:280px;line-height:.85;color:var(--pink);-webkit-text-stroke:8px #2a1206;paint-order:stroke fill;text-shadow:0 8px 0 #2a1206}
+.vs{font-family:Chewy;font-size:90px;color:var(--pink);-webkit-text-stroke:6px #2a1206;paint-order:stroke fill}
+</style>
+</head>
+<body>
+
+<!-- ===================================================== -->
+<!-- GIORNO 2 · MARTEDÌ 22 · la colazione                  -->
+<!-- ===================================================== -->
+
+<section class="f post conFoto" id="g2-post-1" data-out="giorno-02/post-1">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-18/c8c4925b-b7a0-4082-9b99-4d162d187c8e.jpeg" style="object-position:50% 70%"></div>
+ <div class="velo leggero"></div>
+ <div class="alto">
+  <div class="tit" style="font-size:132px">LA COLAZIONE<br><span class="cy">È SERVITA</span></div>
+ </div>
+ <div class="basso"><span class="scorri">scorri →</span></div>
+</section>
+
+<section class="f post conFoto" id="g2-post-2" data-out="giorno-02/post-2">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-18/d29d8682-daa7-44e9-9932-56734a684bcc.jpeg" style="object-position:50% 75%"></div>
+ <div class="velo leggero"></div>
+ <div class="basso"><div class="etichetta">Sfoglie, treccine e cornetti</div></div>
+ <div class="num">2 / 4</div>
+</section>
+
+<section class="f post conFoto" id="g2-post-3" data-out="giorno-02/post-3">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-16/IMG_4147.jpeg" style="object-position:30% 100%;transform:scale(1.55);transform-origin:30% 78%"></div>
+ <div class="velo leggero"></div>
+ <div class="basso"><div class="etichetta cy">La crostata, una fetta alla volta</div></div>
+ <div class="num">3 / 4</div>
+</section>
+
+<section class="f post" id="g2-post-4" data-out="giorno-02/post-4">
+ <div class="c" style="justify-content:center;gap:30px">
+  <div class="neon" style="font-size:54px">A che ora fai colazione?</div>
+  <div class="tit" style="font-size:170px">NOI<br><span class="cy">SEMPRE.</span></div>
+  <div class="txt" style="max-width:860px;margin-top:20px">All'alba prima del lavoro, a metà mattina, o alle tre di notte tornando a casa.<br><b>Cornetti e caffè, 24 ore su 24.</b></div>
+  <div class="firma" style="margin-top:40px">Via Appia Nuova · Via Nettunense</div>
+ </div>
+ <div class="num">4 / 4</div>
+</section>
+
+<section class="f story conFoto" id="g2-s-buongiorno" data-out="giorno-02/storia-buongiorno">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-16/IMG_4133.jpeg" style="object-position:50% 60%"></div>
+ <div class="velo"></div>
+ <div class="alto">
+  <div class="tit" style="font-size:150px">BUON<span class="cy">GIORNO</span></div>
+ </div>
+ <div class="basso">
+  <div class="txt ombra" style="font-size:46px">«Non esiste buongiorno<br>che non porti con sé<br><b>il profumo del caffè.»</b></div>
+ </div>
+</section>
+
+<section class="f story" id="g2-s-conto" data-out="giorno-02/storia-conto-alla-rovescia">
+ <div class="lucine"></div>
+ <div class="c" style="justify-content:center;padding:330px 80px 360px">
+  <div class="neon" style="font-size:56px">Mancano</div>
+  <div class="cifra" style="margin-top:20px">3</div>
+  <div class="tit" style="font-size:120px;margin-top:10px">GIORNI A <span class="cy">NATALE</span></div>
+  <div class="txt" style="font-size:42px;margin-top:60px">Tu hai già fatto<br><b>tutti i regali?</b></div>
+ </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- GIORNO 3 · MERCOLEDÌ 23 · cucina romana               -->
+<!-- ===================================================== -->
+
+<section class="f post conFoto" id="g3-post-1" data-out="giorno-03/post-1">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-18/cb5274ab-5bb0-429e-8c1c-267338fa0ff6.jpeg" style="object-position:50% 40%"></div>
+ <div class="velo leggero"></div>
+ <div class="alto">
+  <div class="tit" style="font-size:130px">LO STINCO<br><span class="cy">CON LE PATATE</span></div>
+ </div>
+ <div class="basso"><span class="scorri">scorri →</span></div>
+</section>
+
+<section class="f post conFoto" id="g3-post-2" data-out="giorno-03/post-2">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-18/982cad12-a71d-43fb-8f12-9f8d59181536.jpeg" style="object-position:62% 50%"></div>
+ <div class="velo leggero"></div>
+ <div class="basso"><div class="etichetta">Cotto piano, finché si stacca dall'osso</div></div>
+ <div class="num">2 / 3</div>
+</section>
+
+<section class="f post conFoto" id="g3-post-3" data-out="giorno-03/post-3">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-18/1ef1ae03-13f2-454c-9169-35c9ea8e4c9e.jpeg" style="object-position:58% 50%"></div>
+ <div class="velo leggero"></div>
+ <div class="basso"><div class="etichetta cy">Servito al tavolo · Via Nettunense km 1</div></div>
+ <div class="num">3 / 3</div>
+</section>
+
+<section class="f story conFoto" id="g3-s-sfoglie" data-out="giorno-03/storia-sfoglie">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-18/d4899b54-f041-445e-a35b-082f2dc21275.jpeg" style="object-position:50% 70%"></div>
+ <div class="velo"></div>
+ <div class="alto">
+  <div class="tit" style="font-size:120px">APPENA<br><span class="cy">SFORNATE</span></div>
+ </div>
+ <div class="basso">
+  <div class="txt ombra" style="font-size:44px">Quanta voglia hai, da 1 a 🥐?</div>
+ </div>
+</section>
+
+<section class="f story" id="g3-s-romana" data-out="giorno-03/storia-mercoledi-romano">
+ <div class="c" style="justify-content:center;padding:280px 80px 360px;gap:26px">
+  <div class="pill cy">Via Nettunense km 1</div>
+  <div class="tit" style="font-size:150px;margin-top:20px">MERCOLEDÌ</div>
+  <div class="tit" style="font-size:118px"><span class="pk">CUCINA</span> <span class="cy">ROMANA</span></div>
+  <div class="txt" style="font-size:46px;margin-top:30px">Oggi a pranzo si mangia<br><b>come a casa a Roma.</b></div>
+  <div class="neon" style="font-size:46px;margin-top:40px">Tu cosa scegli?</div>
+  <div class="sticker-spazio"></div>
+ </div>
+</section>
+
+<section class="f story" id="g3-s-conto" data-out="giorno-03/storia-conto-alla-rovescia">
+ <div class="lucine"></div>
+ <div class="c" style="justify-content:center;padding:330px 80px 360px">
+  <div class="neon" style="font-size:56px">Mancano</div>
+  <div class="cifra" style="margin-top:20px">2</div>
+  <div class="tit" style="font-size:120px;margin-top:10px">GIORNI A <span class="cy">NATALE</span></div>
+  <div class="txt" style="font-size:42px;margin-top:60px">Panettone o pandoro?<br><b>Diccelo qui sotto.</b></div>
+ </div>
+</section>
+
+<section class="f story" id="g3-p-questo" data-out="giorno-03/proposte/questo-o-quello">
+ <div class="c" style="justify-content:center;padding:280px 80px 340px;gap:20px">
+  <div class="tit" style="font-size:130px">QUESTO<br><span class="cy">O QUELLO?</span></div>
+  <div class="neon" style="font-size:42px;margin-top:10px">Versione Dantès · rispondi ai sondaggi</div>
+  <div style="display:flex;flex-direction:column;gap:200px;margin-top:80px;width:100%">
+   <div class="txt" style="font-size:54px">Cornetto vuoto <span class="vs">vs</span> ripieno</div>
+   <div class="txt" style="font-size:54px">Caffè <span class="vs">vs</span> cappuccino</div>
+   <div class="txt" style="font-size:54px">Dolce <span class="vs">vs</span> salato</div>
+  </div>
+ </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- GIORNO 4 · GIOVEDÌ 24 · Vigilia                       -->
+<!-- ===================================================== -->
+
+<section class="f post" id="g4-vigilia-post" data-out="giorno-04/post-1-buona-vigilia">
+ <div class="stelline"></div>
+ <div class="lucine"></div>
+ <div class="c" style="justify-content:center;gap:24px;padding-top:150px">
+  <div class="neon" style="font-size:52px">24 dicembre</div>
+  <div class="tit" style="font-size:200px">BUONA<br><span class="cy">VIGILIA</span></div>
+  <div class="txt" style="max-width:860px;margin-top:20px">Che stasera sia una tavola lunga,<br>piena di gente e di risate.<br><b>Da tutta la squadra Dantès.</b></div>
+  <img class="logo" src="logo.png" style="width:300px;margin-top:20px">
+ </div>
+ <div class="num"><span class="scorri">scorri →</span></div>
+</section>
+
+<section class="f post conFoto" id="g4-post-2" data-out="giorno-04/post-2">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-18/cbc9173f-ab3a-43c0-b439-f2a2f5a23f6c.jpeg" style="object-position:50% 40%;transform:scaleX(-1)"></div>
+ <div class="velo leggero"></div>
+ <div class="basso"><div class="etichetta">Chi vi fa il caffè ogni mattina</div></div>
+ <div class="num">2 / 3</div>
+</section>
+
+<section class="f post conFoto" id="g4-post-3" data-out="giorno-04/post-3">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-16/IMG_4153.jpeg" style="object-position:50% 45%"></div>
+ <div class="velo leggero"></div>
+ <div class="basso"><div class="etichetta cy">E chi resta acceso anche di notte</div></div>
+ <div class="num">3 / 3</div>
+</section>
+
+<section class="f story" id="g4-vigilia-storia" data-out="giorno-04/feste/buona-vigilia-storia">
+ <div class="stelline"></div>
+ <div class="lucine" style="top:180px"></div>
+ <div class="c" style="justify-content:center;padding:340px 80px 360px;gap:30px">
+  <div class="neon" style="font-size:56px">24 dicembre</div>
+  <div class="tit" style="font-size:210px">BUONA<br><span class="cy">VIGILIA</span></div>
+  <div class="txt" style="font-size:48px;margin-top:30px">Domani è Natale.<br><b>Stasera si sta tutti insieme.</b></div>
+  <img class="logo" src="logo.png" style="width:340px;margin-top:40px">
+ </div>
+</section>
+
+<section class="f story conFoto" id="g4-s-cornetti" data-out="giorno-04/storia-cornetti">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-18/aa8ec85c-3f33-47fd-a975-a1c449e42c36.jpeg" style="object-position:55% 70%"></div>
+ <div class="velo"></div>
+ <div class="alto">
+  <div class="tit" style="font-size:120px">LA VIGILIA<br><span class="cy">COMINCIA QUI</span></div>
+ </div>
+ <div class="basso">
+  <div class="txt ombra" style="font-size:44px">Il tuo ripieno preferito?</div>
+ </div>
+</section>
+
+<section class="f story" id="g4-s-checklist" data-out="giorno-04/storia-checklist-vigilia">
+ <div class="lucine"></div>
+ <div class="c" style="justify-content:center;padding:300px 80px 360px;gap:40px">
+  <div class="tit" style="font-size:118px">LA LISTA<br><span class="cy">DELLA VIGILIA</span></div>
+  <div class="riquadro">
+   <ul class="check">
+    <li class="fatto">Regali incartati</li>
+    <li class="fatto">Tavola apparecchiata</li>
+    <li>Ricetta della nonna</li>
+    <li>Parenti avvisati</li>
+    <li>Caffè da Dantès ☕</li>
+   </ul>
+  </div>
+  <div class="neon" style="font-size:44px">A che punto sei?</div>
+ </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- GIORNO 5 · VENERDÌ 25 · Natale                        -->
+<!-- ===================================================== -->
+
+<section class="f post" id="g5-natale-post" data-out="giorno-05/post-buon-natale">
+ <div class="stelline"></div>
+ <div class="lucine"></div>
+ <div class="c" style="justify-content:center;gap:24px;padding-top:150px">
+  <img class="logo" src="logo.png" style="width:360px">
+  <div class="tit" style="font-size:210px;margin-top:-10px">BUON<br><span class="pk">NATALE</span></div>
+  <div class="txt" style="max-width:880px;margin-top:20px">Grazie per ogni caffè, ogni cornetto<br>e ogni chiacchiera al bancone.<br><b>Questo Natale è anche vostro.</b></div>
+ </div>
+</section>
+
+<section class="f story" id="g5-natale-storia" data-out="giorno-05/feste/buon-natale-storia">
+ <div class="stelline"></div>
+ <div class="lucine" style="top:180px"></div>
+ <div class="c" style="justify-content:center;padding:340px 80px 360px;gap:30px">
+  <img class="logo" src="logo.png" style="width:420px">
+  <div class="tit" style="font-size:220px">BUON<br><span class="pk">NATALE</span></div>
+  <div class="txt" style="font-size:48px;margin-top:30px">da tutta la squadra Dantès<br><b>Via Appia e Via Nettunense</b></div>
+ </div>
+</section>
+
+<section class="f story conFoto" id="g5-s-albero" data-out="giorno-05/storia-albero">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-16/IMG_4142.jpeg" style="object-position:50% 45%"></div>
+ <div class="velo"></div>
+ <div class="alto">
+  <div class="tit" style="font-size:124px">IL NOSTRO<br><span class="cy">ALBERO</span></div>
+ </div>
+ <div class="basso">
+  <div class="txt ombra" style="font-size:44px">E il vostro com'è?<br><b>Mandatecelo in DM 🎄</b></div>
+ </div>
+</section>
+
+<section class="f story" id="g5-s-panettone" data-out="giorno-05/storia-panettone-pandoro">
+ <div class="stelline"></div>
+ <div class="c" style="justify-content:center;padding:300px 80px 360px;gap:30px">
+  <div class="neon" style="font-size:52px">La domanda più difficile di Natale</div>
+  <div class="tit" style="font-size:170px;margin-top:20px">PANETTONE</div>
+  <div class="vs" style="font-size:130px">o</div>
+  <div class="tit" style="font-size:170px"><span class="cy">PANDORO?</span></div>
+  <div class="sticker-spazio"></div>
+ </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- GIORNO 6 · SABATO 26 · Santo Stefano                  -->
+<!-- ===================================================== -->
+
+<section class="f post" id="g6-post-1" data-out="giorno-06/post-1">
+ <div class="stelline"></div>
+ <div class="lucine"></div>
+ <div class="c" style="justify-content:center;gap:30px;padding-top:150px">
+  <div class="neon" style="font-size:54px">Il giro delle luci</div>
+  <div class="tit" style="font-size:180px">GLI ALBERI<br><span class="cy">DI DANTÈS</span></div>
+  <div class="txt" style="margin-top:20px">Tre angoli dei nostri bar<br><b>vestiti a festa.</b></div>
+ </div>
+ <div class="num"><span class="scorri">scorri →</span></div>
+</section>
+
+<section class="f post conFoto" id="g6-post-2" data-out="giorno-06/post-2">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-16/IMG_4133.jpeg" style="object-position:50% 55%"></div>
+ <div class="velo leggero"></div>
+ <div class="basso"><div class="etichetta">All'ingresso</div></div>
+ <div class="num">2 / 4</div>
+</section>
+
+<section class="f post conFoto" id="g6-post-3" data-out="giorno-06/post-3">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-16/IMG_4142.jpeg" style="object-position:50% 40%"></div>
+ <div class="velo leggero"></div>
+ <div class="basso"><div class="etichetta cy">In sala</div></div>
+ <div class="num">3 / 4</div>
+</section>
+
+<section class="f post conFoto" id="g6-post-4" data-out="giorno-06/post-4">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-16/IMG_4132.jpeg" style="object-position:0% 75%;transform:scale(1.9);transform-origin:28% 62%"></div>
+ <div class="velo leggero"></div>
+ <div class="basso"><div class="etichetta">E fuori c'è lui, il pinguino</div></div>
+ <div class="num">4 / 4</div>
+</section>
+
+<section class="f story" id="g6-stefano-storia" data-out="giorno-06/feste/santo-stefano-storia">
+ <div class="stelline"></div>
+ <div class="lucine" style="top:180px"></div>
+ <div class="c" style="justify-content:center;padding:340px 80px 360px;gap:26px">
+  <div class="neon" style="font-size:56px">26 dicembre</div>
+  <div class="tit" style="font-size:150px">BUON<br><span class="cy">SANTO STEFANO</span></div>
+  <div class="txt" style="font-size:46px;margin-top:30px">Il giorno degli avanzi,<br>delle tombolate e dei parenti.<br><b>Tu come lo passi?</b></div>
+  <div class="sticker-spazio"></div>
+ </div>
+</section>
+
+<section class="f post" id="g6-stefano-post" data-out="giorno-06/feste/santo-stefano-post">
+ <div class="stelline"></div>
+ <div class="lucine"></div>
+ <div class="c" style="justify-content:center;gap:24px;padding-top:150px">
+  <div class="neon" style="font-size:52px">26 dicembre</div>
+  <div class="tit" style="font-size:150px">BUON<br><span class="cy">SANTO STEFANO</span></div>
+  <div class="txt" style="max-width:860px;margin-top:20px">Il giorno dopo si sta bene anche così:<br><b>un caffè e due chiacchiere.</b></div>
+  <img class="logo" src="logo.png" style="width:300px;margin-top:20px">
+ </div>
+</section>
+
+<section class="f story" id="g6-s-regalo" data-out="giorno-06/storia-box-regalo">
+ <div class="lucine"></div>
+ <div class="c" style="justify-content:center;padding:330px 80px 360px;gap:30px">
+  <div class="tit" style="font-size:130px">IL REGALO<br><span class="cy">PIÙ BELLO</span></div>
+  <div class="txt" style="font-size:48px;margin-top:20px">Quale ti hanno fatto quest'anno?<br><b>Raccontacelo qui sotto 🎁</b></div>
+  <div class="sticker-spazio" style="height:520px"></div>
+  <div class="neon" style="font-size:38px">Le risposte più belle le ricondividiamo</div>
+ </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- GIORNO 7 · DOMENICA 27 · fatto da noi                 -->
+<!-- ===================================================== -->
+
+<section class="f post conFoto" id="g7-post-1" data-out="giorno-07/post-1">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-16/9a202dc3-825b-4f1e-ba7a-6b2381026eef.jpeg" style="object-position:50% 50%"></div>
+ <div class="velo leggero"></div>
+ <div class="alto">
+  <div class="tit" style="font-size:140px">FATTO<br><span class="cy">DA NOI</span></div>
+ </div>
+ <div class="basso"><span class="scorri">scorri →</span></div>
+</section>
+
+<section class="f post conFoto" id="g7-post-2" data-out="giorno-07/post-2">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-16/5a9f1e3c-8e8d-4990-bfcb-b75827eaa017.jpeg" style="object-position:45% 60%"></div>
+ <div class="velo leggero"></div>
+ <div class="basso"><div class="etichetta">Fuori dallo stampo, pronta per il banco</div></div>
+ <div class="num">2 / 3</div>
+</section>
+
+<section class="f post conFoto" id="g7-post-3" data-out="giorno-07/post-3">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-16/6f3d75dc-efcb-46ae-a05e-3cecd2ccd2a3.jpeg" style="object-position:35% 70%"></div>
+ <div class="velo leggero"></div>
+ <div class="basso"><div class="etichetta cy">E i finocchi gratinati</div></div>
+ <div class="num">3 / 3</div>
+</section>
+
+<section class="f story conFoto" id="g7-s-crostata" data-out="giorno-07/storia-crostata">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-16/IMG_4147.jpeg" style="object-position:30% 100%;transform:scale(1.7);transform-origin:30% 80%"></div>
+ <div class="velo"></div>
+ <div class="alto">
+  <div class="tit" style="font-size:124px">DOMENICA<br><span class="cy">= CROSTATA</span></div>
+ </div>
+ <div class="basso">
+  <div class="txt ombra" style="font-size:44px">Una fetta o due?</div>
+ </div>
+</section>
+
+<section class="f story" id="g7-s-2027" data-out="giorno-07/storia-box-2027">
+ <div class="stelline"></div>
+ <div class="c" style="justify-content:center;padding:300px 80px 360px;gap:30px">
+  <div class="neon" style="font-size:54px">Ci stiamo pensando…</div>
+  <div class="tit" style="font-size:130px">COSA VUOI<br><span class="cy">NEL 2027</span><br>DA DANTÈS?</div>
+  <div class="txt" style="font-size:44px;margin-top:20px">Un dolce nuovo, un piatto, un'idea:<br><b>scrivila qui sotto.</b></div>
+  <div class="sticker-spazio" style="height:480px"></div>
+ </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- GIORNO 8 · LUNEDÌ 28 · il cappuccino                  -->
+<!-- ===================================================== -->
+
+<section class="f post" id="g8-post-1" data-out="giorno-08/post-1">
+ <div class="c" style="justify-content:center;gap:30px">
+  <div class="neon" style="font-size:54px">Parola di barista</div>
+  <div class="tit" style="font-size:150px">3 SEGRETI<br><span class="cy">DEL CAPPUCCINO</span><br><span class="pk">PERFETTO</span></div>
+  <div class="txt" style="margin-top:20px">Da guardare prima<br><b>del primo sorso.</b></div>
+ </div>
+ <div class="num"><span class="scorri">scorri →</span></div>
+</section>
+
+<section class="f post" id="g8-post-2" data-out="giorno-08/post-2">
+ <div class="c" style="justify-content:center;gap:50px">
+  <div class="passo"><div class="n">1</div><div>
+   <div class="tit" style="font-size:118px;text-align:left">LA SCHIUMA<br><span class="cy">È LUCIDA</span></div>
+   <div class="txt" style="margin-top:40px;font-size:54px">Liscia come velluto, senza bolle grandi.<br><b>Se vedi le bolle, il latte è stato montato in fretta.</b></div>
+  </div></div>
+ </div>
+ <div class="num">2 / 5</div>
+</section>
+
+<section class="f post" id="g8-post-3" data-out="giorno-08/post-3">
+ <div class="c" style="justify-content:center;gap:50px">
+  <div class="passo"><div class="n">2</div><div>
+   <div class="tit" style="font-size:118px;text-align:left">SI BEVE<br><span class="cy">SUBITO</span></div>
+   <div class="txt" style="margin-top:40px;font-size:54px">Caldo ma non bollente: il latte troppo caldo perde la dolcezza.<br><b>Se ti scotti, è stato scaldato troppo.</b></div>
+  </div></div>
+ </div>
+ <div class="num">3 / 5</div>
+</section>
+
+<section class="f post" id="g8-post-4" data-out="giorno-08/post-4">
+ <div class="c" style="justify-content:center;gap:50px">
+  <div class="passo"><div class="n">3</div><div>
+   <div class="tit" style="font-size:118px;text-align:left">IL DISEGNO<br><span class="cy">NON MENTE</span></div>
+   <div class="txt" style="margin-top:40px;font-size:54px">Il disegno riesce solo se sotto c'è un espresso con la sua crema e il latte giusto.<br><b>Un cuore pulito è una buona firma.</b></div>
+  </div></div>
+ </div>
+ <div class="num">4 / 5</div>
+</section>
+
+<section class="f post" id="g8-post-5" data-out="giorno-08/post-5">
+ <div class="c" style="justify-content:center;gap:30px">
+  <div class="tit" style="font-size:150px">METTICI<br><span class="cy">ALLA PROVA</span></div>
+  <div class="txt" style="max-width:860px;margin-top:20px">Vieni a provarlo e dicci se li abbiamo rispettati tutti e tre.</div>
+  <div style="display:flex;gap:24px;margin-top:30px"><div class="pill">Via Appia Nuova km 19,700</div></div>
+  <div class="pill cy">Via Nettunense km 1</div>
+  <img class="logo" src="logo.png" style="width:280px;margin-top:20px">
+ </div>
+ <div class="num">5 / 5</div>
+</section>
+
+<section class="f story conFoto" id="g8-s-tramezzini" data-out="giorno-08/storia-tramezzini">
+ <div class="foto"><img src="../../foto-dal-telefono/2026-12-16/IMG_4145.jpeg" style="object-position:50% 40%;transform:scale(1.6);transform-origin:62% 40%"></div>
+ <div class="velo"></div>
+ <div class="alto">
+  <div class="tit" style="font-size:120px">FILA DI<br><span class="cy">TRAMEZZINI</span></div>
+ </div>
+ <div class="basso">
+  <div class="txt ombra" style="font-size:44px">Il tuo gusto? Scrivilo qui 👇</div>
+ </div>
+</section>
+
+<section class="f story" id="g8-capodanno-storia" data-out="giorno-08/feste/capodanno-conto-alla-rovescia-storia">
+ <div class="stelline"></div>
+ <div class="lucine" style="top:180px"></div>
+ <div class="c" style="justify-content:center;padding:340px 80px 360px">
+  <div class="neon" style="font-size:56px">Mancano</div>
+  <div class="cifra" style="margin-top:20px;color:var(--oro);text-shadow:0 12px 0 #2a1206,0 0 60px rgba(255,181,71,.7)">4</div>
+  <div class="tit" style="font-size:130px;margin-top:10px">GIORNI<br>AL <span class="cy">2027</span></div>
+  <div class="txt" style="font-size:42px;margin-top:50px">Il buon proposito numero uno?<br><b>Più colazioni insieme.</b></div>
+ </div>
+</section>
+
+<section class="f post" id="g8-capodanno-post" data-out="giorno-08/feste/capodanno-conto-alla-rovescia-post">
+ <div class="stelline"></div>
+ <div class="lucine"></div>
+ <div class="c" style="justify-content:center;padding-top:160px">
+  <div class="neon" style="font-size:52px">Mancano</div>
+  <div class="cifra" style="font-size:340px;margin-top:10px;color:var(--oro);text-shadow:0 12px 0 #2a1206,0 0 60px rgba(255,181,71,.7)">4</div>
+  <div class="tit" style="font-size:120px;margin-top:10px">GIORNI AL <span class="cy">2027</span></div>
+  <div class="txt" style="margin-top:30px">Il buon proposito numero uno?<br><b>Più colazioni insieme.</b></div>
+ </div>
+</section>
+
+<script>
+// accende le lucine: lampadine colorate a festone
+const colori=["#FF4DB8","#FFB547","#45E6FF","#A77BFF","#F3A6D3"];
+document.querySelectorAll(".lucine").forEach(l=>{
+  const n=15;
+  for(let i=0;i<n;i++){
+    const s=document.createElement("span"),c=colori[i%colori.length];
+    const t=i/(n-1),y=Math.round(70*Math.sin(Math.PI*t))+16;
+    s.style.setProperty("--y",y+"px");
+    s.style.background=c;s.style.boxShadow=`0 0 18px 6px ${c}99,0 0 40px ${c}66`;
+    l.appendChild(s);
+  }
+});
+</script>
+</body>
+</html>

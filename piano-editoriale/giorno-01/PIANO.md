@@ -1,6 +1,8 @@
-# Giorno 1 · Il lancio della pagina
+# Giorno 1 · Lunedì 21 dicembre · Il lancio della pagina
 
-L'account è vuoto, quindi oggi la pagina si presenta: 1 post carosello fatto solo di grafica e 6 storie, 3 con le tue foto. Il reel di Ugo e Cornelio lo carichi tu, come d'accordo.
+L'account è vuoto, quindi oggi la pagina si presenta: 1 post carosello fatto solo di grafica e 6 storie, 3 con le tue foto. Il reel di Ugo e Cornelio lo carichi tu, come d'accordo: consiglio verso le **13:00**, così non si sovrappone al post delle 18:30.
+
+Fino a domenica 20 non si pubblica nulla: si raccolgono i primi follower col passaparola (obiettivo 50). Si parte lunedì 21 con tutto quello che c'è qui sotto.
 
 ## Prima di pubblicare: il profilo
 
@@ -76,7 +78,7 @@ Le storie 1, 2, 3 e 6 vanno anche in un'**evidenza** chiamata «Dantès».
 
 ## Video che mi servirebbero
 
-Se li hai, mandameli qui in chat: sostituiscono le storie 2 e 3 e rendono la giornata più viva.
+Se li hai, mandameli qui in chat: sostituiscono le storie 2 e 3 e rendono la giornata più viva. Il video del banco della tavola calda che mi hai mandato (IMG_4130) l'ho messo martedì 22, così il 21 restano le foto.
 
 1. **Il cappuccino con l'albero mentre si fa** (Via Appia): ripresa dall'alto della tazza mentre il barista disegna l'albero col cioccolato, dall'inizio alla fine. 10-15 secondi, verticale, telefono fermo, 1080p a 30 fps, luce del bancone. Audio originale (il rumore della lancia vapore va benissimo).
 2. **La tavola calda a mezzogiorno** (Via Nettunense): una passata lenta lungo le teglie appena uscite, da sinistra a destra, all'altezza del bancone. 8-10 secondi, verticale, 1080p. L'audio non serve, ci metto la musica.
@@ -85,13 +87,13 @@ Se li hai, mandameli qui in chat: sostituiscono le storie 2 e 3 e rendono la gio
 
 Grafiche pronte nella cartella `proposte/`. Non sono nel piano di oggi: se ti piacciono, le uso nei prossimi giorni o puoi sostituirle a una storia di oggi.
 
-- `conto-alla-rovescia-natale.jpg`: «Mancano 9 giorni a Natale» (vale solo se pubblicata oggi, 16 dicembre). Nell'app aggiungi l'adesivo **Conto alla rovescia** «Natale da Dantès», con data 25 dicembre.
+- `conto-alla-rovescia-natale.jpg`: «Mancano 4 giorni a Natale» (vale solo se pubblicata lunedì 21). Nell'app aggiungi l'adesivo **Conto alla rovescia** «Natale da Dantès», con data 25 dicembre.
 - `sondaggio-colazione-o-notte.jpg`: «Tu da Dantès sei più…», con sondaggio «☀️ Colazione all'alba» / «🌙 Caffè alle 3 di notte».
 - `box-cosa-vuoi-vedere.jpg`: «Cosa vuoi vedere su questa pagina?», con box domande.
 
 ## Domani
 
-Le risposte al sondaggio e al box domande ci dicono cosa piace: le uso per il piano dei prossimi giorni. Le foto buone che avanzano oggi entrano nel piano di domani.
+Martedì 22 si prosegue con `piano-editoriale/giorno-02/`. Le risposte ai sondaggi e al box domande di oggi mandamele: le uso per aggiustare i giorni seguenti.
 
 ## Per rifare le grafiche
 
