@@ -1,6 +1,6 @@
 # Giorno 6 · Sabato 26 dicembre · Santo Stefano
 
-Il giro degli alberi di Natale dei due bar e un po' di gioco con le storie. 1 post carosello e 5 storie, 2 con i tuoi video.
+Il giro degli alberi di Natale dei due bar e un po' di gioco con le storie. 1 post carosello e 6 storie, 2 con i tuoi video.
 
 **Reel di Ugo e Cornelio:** lo carichi tu verso le **13:00**.
 
@@ -24,10 +24,11 @@ Qual è il tuo preferito? 1, 2 o 3? Scrivilo nei commenti 👇
 #dantescafe #frattocchie #marino #castelliromani #santostefano #alberodinatale #natale #buonefeste #barh24 #appianuova
 ```
 
-## Le storie (5)
+## Le storie (6)
 
 | Ora | Cosa | Come |
 |---|---|---|
+| 8:30 | `storia-aperti-santo-stefano.jpg` («Aperti anche oggi») | Adesivo **Posizione** Frattocchie |
 | 10:00 | `feste/santo-stefano-storia.jpg` | Adesivo **Sondaggio** nello spazio vuoto: «Ancora a tavola 🍽️» / «Divano e avanzi 🛋️» |
 | 12:30 | **Video dei contorni gratinati** (ff4d7dbc…, orizzontale) | Vedi sotto |
 | 17:00 | **Video lungo della tavola calda** (5060c869…), secondo pezzo | Vedi sotto |

@@ -1,10 +1,10 @@
 # Giorno 4 · Giovedì 24 dicembre · La Vigilia
 
-Oggi si fanno gli auguri e si mostra la squadra. 1 post carosello e 5 storie, 1 con un tuo video.
+Oggi si fanno gli auguri e si mostra la squadra. 1 post carosello e 6 storie, 1 con un tuo video.
 
 **Reel di Ugo e Cornelio:** lo carichi tu verso le **13:00**.
 
-**Orari delle feste:** non me li hai confermati, quindi nessuna grafica dice se il 24 sera, il 25 o il 26 siete aperti. Se lo siete, dimmelo e aggiungo una storia «Aperti anche a Natale».
+**Aperti:** mi hai confermato che il 24 sera, il 25 e il 26 siete aperti, quindi ogni giorno c'è una storia che lo dice. Riportano tutti e due gli indirizzi: se uno dei due bar resta chiuso, dimmelo e lo tolgo.
 
 ## Il post (verso le 12:00)
 
@@ -31,7 +31,7 @@ Tagga chi passerà la Vigilia con te 👇
 #dantescafe #frattocchie #marino #castelliromani #barh24 #vigiliadinatale #buonavigilia #natale #buonefeste #staff
 ```
 
-## Le storie (5)
+## Le storie (6)
 
 | Ora | Cosa | Come |
 |---|---|---|
@@ -39,6 +39,7 @@ Tagga chi passerà la Vigilia con te 👇
 | 10:30 | `storia-checklist-vigilia.jpg` (grafica fatta da me) | Adesivo **Slider emoji** 🎄 sotto «A che punto sei?» |
 | 12:05 | Il post appena pubblicato | «Aggiungi alla storia», scritta «NUOVO POST 👀» |
 | 16:00 | **Video IMG_4143** (la sala con l'albero) | Vedi sotto |
+| 18:00 | `storia-aperti-vigilia.jpg` («Stasera siamo accesi») | Adesivo **Posizione** e musica natalizia |
 | 19:00 | `feste/buona-vigilia-storia.jpg` | Musica natalizia. Nessun adesivo: è un augurio |
 
 ### Come caricare il video
