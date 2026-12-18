@@ -18,6 +18,12 @@ Quando il titolare chiede «piano di oggi» (o «prepara la giornata»), Claude 
   - formato verticale 9:16, telefono fermo, 1080p a 30 fps;
   - luce e momento della giornata;
   - se serve l'audio originale o no.
+- **Video mandati in chat:** arrivano compressi e servono **solo come anteprima**. Claude non li modifica e non prepara file: nel piano scrive soltanto **quando** e **come** pubblicarli, e il titolare li carica dal telefono con l'originale. Per ogni video indica:
+  - se va in storia, in un post o in un reel, e a che ora;
+  - dove tagliarlo, se serve (da secondo a secondo), usando l'editor di Instagram;
+  - testo da scrivere sopra, adesivi (sondaggio, domande, posizione), musica o audio originale;
+  - didascalia e copertina, se è un post o un reel;
+  - cosa non deve vedersi (tabacchi, gratta e vinci, slot, alcol senza avviso) e come evitarlo con lo zoom o il ritaglio dell'app.
 - **Contenuti digitali:** in ogni piano Claude propone anche storie fatte interamente da lui (grafiche, sondaggi, quiz, curiosità, citazioni, conti alla rovescia, auguri), nello stile Dantès. Sono **proposte**: il titolare valuta se usarle.
 
 ## Per ogni storia
