@@ -1,0 +1,13 @@
+[["L0+0.3", "pop.mp3", 0.5],
+ ["L1+2.6", "fischio-su.wav", 0.7],
+ ["L2-0.3", "fischio-giu.wav", 0.8], ["L2+0.6", "atterraggio.wav", 0.9], ["L2+1.4", "whoosh-short.mp3", 0.6],
+ ["L3-0.2", "boing.wav", 0.6], ["L3+0.4", "sbuffo.wav", 0.5],
+ ["L4+0.3", "scotta.wav", 0.8], ["L4+3.0", "vapore-sibilo.wav", 0.5],
+ ["L5+0.4", "splat.wav", 0.5], ["L5+3.5", "vortice.wav", 0.6],
+ ["L6+0.4", "click-soft.mp3", 0.8], ["L6+2.4", "versata.wav", 0.5], ["L6+5.0", "colata.wav", 0.5],
+ ["L7+0.0", "vapore-soffio.wav", 0.8],
+ ["L8+0.5", "atterraggio.wav", 0.5],
+ ["L10+0.1", "trombone-triste.wav", 0.35],
+ ["L11+0.2", "sparkle.mp3", 0.6],
+ ["L12+0.2", "chime.mp3", 0.6],
+ ["L13+0.0", "whoosh.mp3", 0.5], ["L13+6.0", "campanello.wav", 0.5]]

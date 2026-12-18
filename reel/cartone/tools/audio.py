@@ -34,6 +34,7 @@ for when, name, g in cues:
     i = int(t * SR); n = min(len(s), N - i)
     if n > 0: fx[i:i + n] += s[:n]
 if np.abs(fx).max() > 0.7 * vp: fx *= 0.7 * vp / np.abs(fx).max()
+if fx.any() and grms(fx) > 0.5 * vr: fx *= 0.5 * vr / grms(fx)
 print(f"musica {20*np.log10(grms(bed)/vr):+.1f} dB, effetti {20*np.log10(grms(fx)/vr) if fx.any() else -99:+.1f} dB rispetto alla voce")
 mix = voice + bed + fx
 sf.write(work / "mix.wav", mix, SR, subtype="FLOAT")

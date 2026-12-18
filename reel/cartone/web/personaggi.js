@@ -124,7 +124,7 @@ function drawUgo(c, x, y, s, st, pass) {
       ugoBody(c, st);
       withT(c, 0, st.headDy || 0, st.tilt || 0, 1, () => ugoHead(c, st));
     }
-    if (pass !== "body") {
+    if (pass !== "body" && !st.noWings) {
       const aL = st.wingL ?? -0.72, aR = st.wingR ?? 0.72;
       ugoWing(c, -215, 175, aL, -1, st.holdL);
       ugoWing(c, 215, 175, aR, 1, st.holdR);

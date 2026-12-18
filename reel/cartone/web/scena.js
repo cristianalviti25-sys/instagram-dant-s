@@ -102,7 +102,7 @@ function drawBack(c, t) {
   for (const x of [300, 790]) { c.fillStyle = rad(c, x, 300, 10, 360, [[0, "rgba(255,240,220,.55)"], [1, "rgba(255,240,220,0)"]]); c.fillRect(x - 380, -60, 760, 760); }
   c.fillStyle = "rgba(255,77,184,.08)"; c.fillRect(-400, -200, 1880, 1460);
   // applique
-  for (const x of [250, 900]) { rr(c, x - 9, 520, 18, 46, 5); fillStroke(c, "#2a1a22", 3); }
+  for (const x of [250, 1040]) { rr(c, x - 9, 520, 18, 46, 5); fillStroke(c, "#2a1a22", 3); }
   drawWindow(c, t);
   drawSign(c, 560, 600, SET.signOn);
   drawClock(c, 880, 470, 62);
@@ -127,7 +127,7 @@ function drawBack(c, t) {
 }
 function drawDoor(c, t) {
   // porta a vetri sulla destra della parete (reel 24): si apre, entra la nebbia
-  const x = 150, y = 640, w = 230, h = 560, o = SET.door;
+  const x = -10, y = 620, w = 220, h = 580, o = SET.door;
   rr(c, x - 12, y - 12, w + 24, h + 12, 10); fillStroke(c, "#4a2a3a", 5);
   c.fillStyle = "#121633"; c.fillRect(x, y, w, h);
   c.fillStyle = "rgba(255,255,240,.8)"; const r = rng(4); for (let k = 0; k < 12; k++) { ell(c, x + r() * w, y + r() * h * 0.5, 2, 2); c.fill(); }
