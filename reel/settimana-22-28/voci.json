@@ -1,0 +1,866 @@
+[
+ {
+  "reel": "22",
+  "codice": "R22-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Vuoi sapere se un bar fa un buon caffè? Guarda lo zucchero.",
+  "prompt": "[calm, deadpan] Vuoi sapere se un bar fa un buon caffè? Guarda lo zucchero."
+ },
+ {
+  "reel": "22",
+  "codice": "R22-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ave Ugo! Caffè pronto in tre secondi. Record dell'Impero!",
+  "prompt": "[excited] Ave Ugo! Caffè pronto in tre secondi. Record dell'Impero!"
+ },
+ {
+  "reel": "22",
+  "codice": "R22-03",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Lo zucchero è affondato subito. Niente crema. Questa è acqua sporca.",
+  "prompt": "[calm, deadpan] Lo zucchero è affondato subito. Niente crema. Questa è acqua sporca."
+ },
+ {
+  "reel": "22",
+  "codice": "R22-04",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Per Giove! E allora come si fa?",
+  "prompt": "[excited] Per Giove! E allora come si fa?"
+ },
+ {
+  "reel": "22",
+  "codice": "R22-05",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Sette grammi, macinati al momento. Pressati dritti.",
+  "prompt": "[calm, deadpan] Sette grammi, macinati al momento. Pressati dritti."
+ },
+ {
+  "reel": "22",
+  "codice": "R22-06",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Venticinque secondi. Deve scendere lento, come il miele.",
+  "prompt": "[calm, deadpan] Venticinque secondi. Deve scendere lento, come il miele."
+ },
+ {
+  "reel": "22",
+  "codice": "R22-07",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Venticinque secondi? Un legionario non aspetta!",
+  "prompt": "[whining] Venticinque secondi? Un legionario non aspetta!"
+ },
+ {
+  "reel": "22",
+  "codice": "R22-08",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Questo sì. Guarda: crema color nocciola.",
+  "prompt": "[calm, deadpan] Questo sì. Guarda: crema color nocciola."
+ },
+ {
+  "reel": "22",
+  "codice": "R22-09",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Regge lo zucchero qualche secondo, poi lo lascia andare giù piano.",
+  "prompt": "[calm, deadpan] Regge lo zucchero qualche secondo, poi lo lascia andare giù piano."
+ },
+ {
+  "reel": "22",
+  "codice": "R22-10",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Seconda prova: aprila col cucchiaino. Se si richiude da sola, è fatto bene.",
+  "prompt": "[calm, deadpan] Seconda prova: aprila col cucchiaino. Se si richiude da sola, è fatto bene."
+ },
+ {
+  "reel": "22",
+  "codice": "R22-11",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Si è richiusa! È magia!",
+  "prompt": "[amazed] Si è richiusa! È magia!"
+ },
+ {
+  "reel": "22",
+  "codice": "R22-12",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "No. È pazienza.",
+  "prompt": "[calm, deadpan] No. È pazienza."
+ },
+ {
+  "reel": "22",
+  "codice": "R22-13",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo, questo video dura più di venticinque secondi.",
+  "prompt": "[excited] Ugo, questo video dura più di venticinque secondi."
+ },
+ {
+  "reel": "22",
+  "codice": "R22-14",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "E l'hai guardato tutto.",
+  "prompt": "[calm, deadpan] E l'hai guardato tutto."
+ },
+ {
+  "reel": "22",
+  "codice": "R22-15",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "La prova dello zucchero falla da Dantès. A qualsiasi ora.",
+  "prompt": "[calm, deadpan] La prova dello zucchero falla da Dantès. A qualsiasi ora."
+ },
+ {
+  "reel": "23",
+  "codice": "R23-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "È mercoledì, si cucina romano. E un cornetto ha appena preso la panna.",
+  "prompt": "[calm, deadpan] È mercoledì, si cucina romano. E un cornetto ha appena preso la panna."
+ },
+ {
+  "reel": "23",
+  "codice": "R23-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo, metto un po' di panna nella carbonara? Così viene cremosa.",
+  "prompt": "[excited] Ugo, metto un po' di panna nella carbonara? Così viene cremosa."
+ },
+ {
+  "reel": "23",
+  "codice": "R23-03",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo? Ugo! Presto, il pecorino!",
+  "prompt": "[panicked] Ugo? Ugo! Presto, il pecorino!"
+ },
+ {
+  "reel": "23",
+  "codice": "R23-04",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "La cremina della carbonara non viene dalla panna. Viene dalla tecnica.",
+  "prompt": "[weakly, then firm] La cremina della carbonara non viene dalla panna. Viene dalla tecnica."
+ },
+ {
+  "reel": "23",
+  "codice": "R23-05",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Uno: guanciale, senza olio, finché è croccante. Il grasso non si butta.",
+  "prompt": "[calm, deadpan] Uno: guanciale, senza olio, finché è croccante. Il grasso non si butta."
+ },
+ {
+  "reel": "23",
+  "codice": "R23-06",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Due: tuorli, pecorino romano e tanto pepe. Una crema densa.",
+  "prompt": "[calm, deadpan] Due: tuorli, pecorino romano e tanto pepe. Una crema densa."
+ },
+ {
+  "reel": "23",
+  "codice": "R23-07",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Tre, il segreto: fuoco spento. Pasta nel guanciale, poi le uova e un goccio d'acqua di cottura.",
+  "prompt": "[calm, deadpan] Tre, il segreto: fuoco spento. Pasta nel guanciale, poi le uova e un goccio d'acqua di cottura."
+ },
+ {
+  "reel": "23",
+  "codice": "R23-08",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Fatto! A fuoco alto, come in battaglia!",
+  "prompt": "[excited] Fatto! A fuoco alto, come in battaglia!"
+ },
+ {
+  "reel": "23",
+  "codice": "R23-09",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Cornelio. Quella è una frittata di spaghetti.",
+  "prompt": "[calm, deadpan] Cornelio. Quella è una frittata di spaghetti."
+ },
+ {
+  "reel": "23",
+  "codice": "R23-10",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "È compatta come una legione!",
+  "prompt": "[excited] È compatta come una legione!"
+ },
+ {
+  "reel": "23",
+  "codice": "R23-11",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Appunto.",
+  "prompt": "[calm, deadpan] Appunto."
+ },
+ {
+  "reel": "23",
+  "codice": "R23-12",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "E la tua com'è così cremosa senza panna?",
+  "prompt": "[excited] E la tua com'è così cremosa senza panna?"
+ },
+ {
+  "reel": "23",
+  "codice": "R23-13",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Fuoco spento. E niente fretta.",
+  "prompt": "[calm, deadpan] Fuoco spento. E niente fretta."
+ },
+ {
+  "reel": "23",
+  "codice": "R23-14",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Il mercoledì la cucina romana è alla tavola calda di Dantès, sulla Nettunense. Senza panna. Giuro.",
+  "prompt": "[calm, deadpan] Il mercoledì la cucina romana è alla tavola calda di Dantès, sulla Nettunense. Senza panna. Giuro."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Sono le tre di notte. La porta si apre. E un cornetto ha paura.",
+  "prompt": "[calm, deadpan] Sono le tre di notte. La porta si apre. E un cornetto ha paura."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo… a quest'ora entrano solo i vampiri.",
+  "prompt": "[whispering, scared] Ugo… a quest'ora entrano solo i vampiri."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-03",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Metti giù i grissini.",
+  "prompt": "[calm, deadpan] Metti giù i grissini."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-04",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Cornelio! Che fai lì sotto?",
+  "prompt": "[warm, strong Roman accent] Cornelio! Che fai lì sotto?"
+ },
+ {
+  "reel": "24",
+  "codice": "R24-05",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Zia Maritozza?! E che ci fai sveglia?",
+  "prompt": "[surprised] Zia Maritozza?! E che ci fai sveglia?"
+ },
+ {
+  "reel": "24",
+  "codice": "R24-06",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Esco dal forno, tesoro. La notte prima della Vigilia si impasta fino all'alba.",
+  "prompt": "[warm, strong Roman accent] Esco dal forno, tesoro. La notte prima della Vigilia si impasta fino all'alba."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-07",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Il suo caffè. Ristretto, zucchero di canna.",
+  "prompt": "[calm, deadpan] Il suo caffè. Ristretto, zucchero di canna."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-08",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Come facevi a saperlo?",
+  "prompt": "[excited] Come facevi a saperlo?"
+ },
+ {
+  "reel": "24",
+  "codice": "R24-09",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Tutte le notti di dicembre. Alle tre e cinque.",
+  "prompt": "[calm, deadpan] Tutte le notti di dicembre. Alle tre e cinque."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-10",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Grazie, Ugo. Grazie che siete aperti.",
+  "prompt": "[warm, strong Roman accent] Grazie, Ugo. Grazie che siete aperti."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-11",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Zia, ti offro un cornetto caldo. Per chi lavora quando gli altri dormono.",
+  "prompt": "[excited] Zia, ti offro un cornetto caldo. Per chi lavora quando gli altri dormono."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-12",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Che nipote d'oro.",
+  "prompt": "[warm, strong Roman accent] Che nipote d'oro."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-13",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Bel gesto. Lo paghi tu, però.",
+  "prompt": "[calm, deadpan] Bel gesto. Lo paghi tu, però."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-14",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Lo sapevo.",
+  "prompt": "[resigned] Lo sapevo."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-15",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "E i vampiri?",
+  "prompt": "[excited] E i vampiri?"
+ },
+ {
+  "reel": "24",
+  "codice": "R24-16",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Non esistono. Esistono i fornai, gli infermieri, i camionisti. Quelli che tengono accesa la notte.",
+  "prompt": "[calm, deadpan] Non esistono. Esistono i fornai, gli infermieri, i camionisti. Quelli che tengono accesa la notte."
+ },
+ {
+  "reel": "24",
+  "codice": "R24-17",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Per loro da Dantès la luce è sempre accesa. Anche stanotte.",
+  "prompt": "[calm, deadpan] Per loro da Dantès la luce è sempre accesa. Anche stanotte."
+ },
+ {
+  "reel": "25",
+  "codice": "R25-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "È la mattina di Natale. E un cornetto vuole disegnare un albero nel cappuccino.",
+  "prompt": "[calm, deadpan] È la mattina di Natale. E un cornetto vuole disegnare un albero nel cappuccino."
+ },
+ {
+  "reel": "25",
+  "codice": "R25-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ave Ugo! Buon Natale! Ho fatto un albero per la zia!",
+  "prompt": "[excited] Ave Ugo! Buon Natale! Ho fatto un albero per la zia!"
+ },
+ {
+  "reel": "25",
+  "codice": "R25-03",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Quella è una macchia.",
+  "prompt": "[calm, deadpan] Quella è una macchia."
+ },
+ {
+  "reel": "25",
+  "codice": "R25-04",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "È un albero… dopo una tempesta.",
+  "prompt": "[sheepish] È un albero… dopo una tempesta."
+ },
+ {
+  "reel": "25",
+  "codice": "R25-05",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Prima la schiuma: lucida, senza bolle, o il disegno affonda.",
+  "prompt": "[calm, deadpan] Prima la schiuma: lucida, senza bolle, o il disegno affonda."
+ },
+ {
+  "reel": "25",
+  "codice": "R25-06",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Poi cioccolato fuso a zig-zag, righe sempre più corte.",
+  "prompt": "[calm, deadpan] Poi cioccolato fuso a zig-zag, righe sempre più corte."
+ },
+ {
+  "reel": "25",
+  "codice": "R25-07",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Ora lo stecchino: dal basso verso l'alto, al centro. Una volta sola.",
+  "prompt": "[calm, deadpan] Ora lo stecchino: dal basso verso l'alto, al centro. Una volta sola."
+ },
+ {
+  "reel": "25",
+  "codice": "R25-08",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Per Giove… le righe diventano rami!",
+  "prompt": "[amazed] Per Giove… le righe diventano rami!"
+ },
+ {
+  "reel": "25",
+  "codice": "R25-09",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "E in cima, un pizzico di cacao. La stella.",
+  "prompt": "[calm, deadpan] E in cima, un pizzico di cacao. La stella."
+ },
+ {
+  "reel": "25",
+  "codice": "R25-10",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Buon Natale, ragazzi! Cornelio, quello è per me?",
+  "prompt": "[warm, strong Roman accent] Buon Natale, ragazzi! Cornelio, quello è per me?"
+ },
+ {
+  "reel": "25",
+  "codice": "R25-11",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "L'ho fatto io, zia. Più o meno.",
+  "prompt": "[sheepish] L'ho fatto io, zia. Più o meno."
+ },
+ {
+  "reel": "25",
+  "codice": "R25-12",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "È bellissimo. E il tuo, Ugo?",
+  "prompt": "[warm, strong Roman accent] È bellissimo. E il tuo, Ugo?"
+ },
+ {
+  "reel": "25",
+  "codice": "R25-13",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Il mio è per il cliente.",
+  "prompt": "[calm, deadpan] Il mio è per il cliente."
+ },
+ {
+  "reel": "25",
+  "codice": "R25-14",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo, oggi il cliente è la zia.",
+  "prompt": "[excited] Ugo, oggi il cliente è la zia."
+ },
+ {
+  "reel": "25",
+  "codice": "R25-15",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Allora oggi ha vinto Cornelio.",
+  "prompt": "[calm, deadpan] Allora oggi ha vinto Cornelio."
+ },
+ {
+  "reel": "25",
+  "codice": "R25-16",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Buon Natale da Dantès. Il cappuccino con l'albero vi aspetta.",
+  "prompt": "[calm, deadpan] Buon Natale da Dantès. Il cappuccino con l'albero vi aspetta."
+ },
+ {
+  "reel": "26",
+  "codice": "R26-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Santo Stefano. Un cornetto ha mangiato per tre giorni di fila.",
+  "prompt": "[calm, deadpan] Santo Stefano. Un cornetto ha mangiato per tre giorni di fila."
+ },
+ {
+  "reel": "26",
+  "codice": "R26-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo… un caffè. Subito. Devo digerire la Vigilia.",
+  "prompt": "[exhausted, groaning] Ugo… un caffè. Subito. Devo digerire la Vigilia."
+ },
+ {
+  "reel": "26",
+  "codice": "R26-03",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "E il pranzo di Natale. E gli avanzi di stamattina.",
+  "prompt": "[warm, strong Roman accent] E il pranzo di Natale. E gli avanzi di stamattina."
+ },
+ {
+  "reel": "26",
+  "codice": "R26-04",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Zia, non tradirmi.",
+  "prompt": "[excited] Zia, non tradirmi."
+ },
+ {
+  "reel": "26",
+  "codice": "R26-05",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Il caffè dopo pranzo non digerisce al posto tuo.",
+  "prompt": "[calm, deadpan] Il caffè dopo pranzo non digerisce al posto tuo."
+ },
+ {
+  "reel": "26",
+  "codice": "R26-06",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ma tutti dicono che fa digerire!",
+  "prompt": "[excited] Ma tutti dicono che fa digerire!"
+ },
+ {
+  "reel": "26",
+  "codice": "R26-07",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Sveglia un po' lo stomaco e l'intestino. Per questo ti sembra di stare meglio.",
+  "prompt": "[calm, deadpan] Sveglia un po' lo stomaco e l'intestino. Per questo ti sembra di stare meglio."
+ },
+ {
+  "reel": "26",
+  "codice": "R26-08",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Ma il pranzo resta lì. Il lavoro lo fa il tuo stomaco. Con calma.",
+  "prompt": "[calm, deadpan] Ma il pranzo resta lì. Il lavoro lo fa il tuo stomaco. Con calma."
+ },
+ {
+  "reel": "26",
+  "codice": "R26-09",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "E allora che serve?",
+  "prompt": "[warm, strong Roman accent] E allora che serve?"
+ },
+ {
+  "reel": "26",
+  "codice": "R26-10",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Il caffè buono, ristretto, senza esagerare. E poi una bella passeggiata.",
+  "prompt": "[calm, deadpan] Il caffè buono, ristretto, senza esagerare. E poi una bella passeggiata."
+ },
+ {
+  "reel": "26",
+  "codice": "R26-11",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Una marcia? Un legionario non marcia a pancia piena!",
+  "prompt": "[excited] Una marcia? Un legionario non marcia a pancia piena!"
+ },
+ {
+  "reel": "26",
+  "codice": "R26-12",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Un legionario marcia sempre. Andiamo.",
+  "prompt": "[warm, strong Roman accent] Un legionario marcia sempre. Andiamo."
+ },
+ {
+  "reel": "26",
+  "codice": "R26-13",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo, salvami!",
+  "prompt": "[pleading] Ugo, salvami!"
+ },
+ {
+  "reel": "26",
+  "codice": "R26-14",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Buona passeggiata. Ci vediamo al prossimo caffè.",
+  "prompt": "[calm, deadpan] Buona passeggiata. Ci vediamo al prossimo caffè."
+ },
+ {
+  "reel": "26",
+  "codice": "R26-15",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Da Dantès il caffè dopo pranzo c'è sempre. La passeggiata la porti tu.",
+  "prompt": "[calm, deadpan] Da Dantès il caffè dopo pranzo c'è sempre. La passeggiata la porti tu."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Domenica mattina. Due caffè. E sta per scoppiare una guerra.",
+  "prompt": "[calm, deadpan] Domenica mattina. Due caffè. E sta per scoppiare una guerra."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Zia, oggi offro io.",
+  "prompt": "[excited] Zia, oggi offro io."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-03",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Non ci provare. Offro io, sono la zia.",
+  "prompt": "[warm, strong Roman accent] Non ci provare. Offro io, sono la zia."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-04",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Un legionario paga sempre per la famiglia!",
+  "prompt": "[proudly] Un legionario paga sempre per la famiglia!"
+ },
+ {
+  "reel": "27",
+  "codice": "R27-05",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "E una zia romana non perde mai.",
+  "prompt": "[warm, strong Roman accent] E una zia romana non perde mai."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-06",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Al bar di Roma succede ogni mattina. Nessuno vuole che paghi l'altro.",
+  "prompt": "[calm, deadpan] Al bar di Roma succede ogni mattina. Nessuno vuole che paghi l'altro."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-07",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo, prendi i miei soldi! Più veloce!",
+  "prompt": "[excited] Ugo, prendi i miei soldi! Più veloce!"
+ },
+ {
+  "reel": "27",
+  "codice": "R27-08",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Ugo, se prendi i suoi non ti parlo più.",
+  "prompt": "[warm, strong Roman accent] Ugo, se prendi i suoi non ti parlo più."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-09",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Allora c'è una sola soluzione. Antica e romana.",
+  "prompt": "[calm, deadpan] Allora c'è una sola soluzione. Antica e romana."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-10",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "La battaglia?",
+  "prompt": "[excited] La battaglia?"
+ },
+ {
+  "reel": "27",
+  "codice": "R27-11",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "No. Alla romana. Ognuno paga il suo.",
+  "prompt": "[calm, deadpan] No. Alla romana. Ognuno paga il suo."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-12",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Ma così non ha vinto nessuno.",
+  "prompt": "[warm, strong Roman accent] Ma così non ha vinto nessuno."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-13",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Appunto. Pace fatta.",
+  "prompt": "[calm, deadpan] Appunto. Pace fatta."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-14",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "E allora domani offro io.",
+  "prompt": "[excited] E allora domani offro io."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-15",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Domani si vedrà.",
+  "prompt": "[warm, strong Roman accent] Domani si vedrà."
+ },
+ {
+  "reel": "27",
+  "codice": "R27-16",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Da Dantès il caffè è buono uguale. Chiunque lo paghi.",
+  "prompt": "[calm, deadpan] Da Dantès il caffè è buono uguale. Chiunque lo paghi."
+ },
+ {
+  "reel": "28",
+  "codice": "R28-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Ci sono frasi che senti solo in un bar aperto alle tre di notte.",
+  "prompt": "[calm, deadpan] Ci sono frasi che senti solo in un bar aperto alle tre di notte."
+ },
+ {
+  "reel": "28",
+  "codice": "R28-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Il legionario Cornelio è pronto a scriverle tutte.",
+  "prompt": "[excited] Il legionario Cornelio è pronto a scriverle tutte."
+ },
+ {
+  "reel": "28",
+  "codice": "R28-03",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Uno: «Siete aperti?» Sì. Da sempre.",
+  "prompt": "[calm, deadpan] Uno: «Siete aperti?» Sì. Da sempre."
+ },
+ {
+  "reel": "28",
+  "codice": "R28-04",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Due: «Un caffè, ma leggero, che poi devo dormire.»",
+  "prompt": "[calm, deadpan] Due: «Un caffè, ma leggero, che poi devo dormire.»"
+ },
+ {
+  "reel": "28",
+  "codice": "R28-05",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "E perché prende il caffè, se deve dormire?",
+  "prompt": "[excited] E perché prende il caffè, se deve dormire?"
+ },
+ {
+  "reel": "28",
+  "codice": "R28-06",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Perché è un rito. Alle tre, il caffè fa compagnia.",
+  "prompt": "[calm, deadpan] Perché è un rito. Alle tre, il caffè fa compagnia."
+ },
+ {
+  "reel": "28",
+  "codice": "R28-07",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Tre: «Il solito.» Detto da uno che hai visto una volta sola.",
+  "prompt": "[calm, deadpan] Tre: «Il solito.» Detto da uno che hai visto una volta sola."
+ },
+ {
+  "reel": "28",
+  "codice": "R28-08",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "E tu te lo ricordi?",
+  "prompt": "[excited] E tu te lo ricordi?"
+ },
+ {
+  "reel": "28",
+  "codice": "R28-09",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Sempre.",
+  "prompt": "[calm, deadpan] Sempre."
+ },
+ {
+  "reel": "28",
+  "codice": "R28-10",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Quattro: «Colazione o cena?» Tutte e due.",
+  "prompt": "[calm, deadpan] Quattro: «Colazione o cena?» Tutte e due."
+ },
+ {
+  "reel": "28",
+  "codice": "R28-11",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "E la cinque?",
+  "prompt": "[excited] E la cinque?"
+ },
+ {
+  "reel": "28",
+  "codice": "R28-12",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "«Grazie che ci siete.» Quella la senti più di tutte.",
+  "prompt": "[calm, deadpan] «Grazie che ci siete.» Quella la senti più di tutte."
+ },
+ {
+  "reel": "28",
+  "codice": "R28-13",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo… è quasi l'alba. Che si sente adesso?",
+  "prompt": "[sleepy] Ugo… è quasi l'alba. Che si sente adesso?"
+ },
+ {
+  "reel": "28",
+  "codice": "R28-14",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "«Buongiorno.» E si ricomincia.",
+  "prompt": "[calm, deadpan] «Buongiorno.» E si ricomincia."
+ },
+ {
+  "reel": "28",
+  "codice": "R28-15",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Da Dantès, giorno e notte. Quando gli altri chiudono, noi accendiamo le luci.",
+  "prompt": "[calm, deadpan] Da Dantès, giorno e notte. Quando gli altri chiudono, noi accendiamo le luci."
+ }
+]
