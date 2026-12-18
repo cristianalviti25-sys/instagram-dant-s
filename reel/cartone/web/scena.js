@@ -129,8 +129,9 @@ function drawDoor(c, t) {
   // porta a vetri sulla destra della parete (reel 24): si apre, entra la nebbia
   const x = -10, y = 620, w = 220, h = 580, o = SET.door;
   rr(c, x - 12, y - 12, w + 24, h + 12, 10); fillStroke(c, "#4a2a3a", 5);
-  c.fillStyle = "#121633"; c.fillRect(x, y, w, h);
-  c.fillStyle = "rgba(255,255,240,.8)"; const r = rng(4); for (let k = 0; k < 12; k++) { ell(c, x + r() * w, y + r() * h * 0.5, 2, 2); c.fill(); }
+  if (SET.sun) { c.fillStyle = lin(c, 0, y, 0, y + h, [[0, "#8ccfff"], [0.7, "#e4f4ff"], [0.72, "#b9d6a8"], [1, "#a6c995"]]); c.fillRect(x, y, w, h); }
+  else { c.fillStyle = "#121633"; c.fillRect(x, y, w, h);
+  c.fillStyle = "rgba(255,255,240,.8)"; const r = rng(4); for (let k = 0; k < 12; k++) { ell(c, x + r() * w, y + r() * h * 0.5, 2, 2); c.fill(); } }
   withT(c, x, y, 0, 1, () => { c.scale(1 - o * 0.85, 1); rr(c, 0, 0, w, h, 4); fillStroke(c, "#6a3a50", 5); rr(c, 24, 24, w - 48, h * 0.55, 4); fillStroke(c, "rgba(160,190,230,.5)", 4); });
 }
 // bancone (davanti)
