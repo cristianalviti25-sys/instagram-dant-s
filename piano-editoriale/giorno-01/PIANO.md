@@ -22,6 +22,31 @@ Fino a domenica 20 non si pubblica nulla: si raccolgono i primi follower col pas
 - **Pulsanti di contatto:** «Chiama» con 06 9354 8194 (il numero di Via Appia) e «Indicazioni stradali» con l'indirizzo di Via Appia Nuova km 19,700, 00047 Frattocchie (RM).
 - **Account professionale:** Impostazioni → Tipo di account → Passa a un account professionale → Attività. Serve per le statistiche e per i pulsanti di contatto.
 
+## Il reel di Ugo e Cornelio (verso le 13:00)
+
+Video: `Dantes_Ugo_e_Cornelio_latte_montato_sala_Dantes.mp4` (lo carichi tu, senza modifiche). **Luogo:** Frattocchie. Audio: quello del video, non aggiungere musica.
+
+**Didascalia:**
+
+```
+Sono le tre di notte e un cornetto vuole imparare a montare il latte. ☕🥐
+
+Il legionario Cornelio ci ha messo tutta l'aria possibile… ed è nato il Vesuvio. 🌋
+Il trucco di Ugo per un latte lucido come vernice:
+1️⃣ aria solo finché il latte è tiepido
+2️⃣ poi la lancia giù e si fa il vortice
+3️⃣ un colpetto sul bancone per le bolle
+
+E il cuore? Quello è per il cliente. ❤️
+
+Da Dantès cornetto e cappuccino, giorno e notte, in Via Appia Nuova km 19,700 e Via Nettunense km 1.
+
+Salvalo per il prossimo cappuccino fatto in casa 📌
+Tu sei più Ugo o più Cornelio? 👇
+
+#dantescafe #ugoecornelio #frattocchie #castelliromani #barh24 #cappuccino #lattemontato #latteart #baristalife #cartoni
+```
+
 ## Il post (verso le 18:30)
 
 Carosello di 5 immagini 1080 × 1350, nell'ordine: `post-1.jpg` … `post-5.jpg`.
