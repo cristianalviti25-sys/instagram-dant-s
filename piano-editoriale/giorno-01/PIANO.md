@@ -7,7 +7,7 @@ Fino a domenica 20 non si pubblica nulla: si raccolgono i primi follower col pas
 ## Prima di pubblicare: il profilo
 
 - **Foto profilo:** `logo-ufficiale/instagram/dantes-profilo-instagram-1080.png`
-- **Nome** (si trova anche cercando «bar H24 Frattocchie»): `Dantès Cafè · Bar H24 Frattocchie`
+- **Nome** (si trova anche cercando «bar H24 Marino»): `Dantès Cafè · Bar H24 Marino`
 - **Categoria:** Bar
 - **Bio** (150 caratteri, il massimo consentito):
 
@@ -15,16 +15,16 @@ Fino a domenica 20 non si pubblica nulla: si raccolgono i primi follower col pas
 ☕ Bar e cornetteria H24 · 7 su 7
 ✨ Quando gli altri chiudono, noi accendiamo le luci
 📍 Via Appia Nuova km 19,700
-📍 Via Nettunense km 1 · Frattocchie
+📍 Via Nettunense km 1 · Marino
 ```
 
 - **Link:** l'indirizzo del sito Dantès.
-- **Pulsanti di contatto:** «Chiama» con 06 9354 8194 (il numero di Via Appia) e «Indicazioni stradali» con l'indirizzo di Via Appia Nuova km 19,700, 00047 Frattocchie (RM).
+- **Pulsanti di contatto:** «Chiama» con 06 9354 8194 (il numero di Via Appia) e «Indicazioni stradali» con l'indirizzo di Via Appia Nuova km 19,700, 00047 Marino (RM).
 - **Account professionale:** Impostazioni → Tipo di account → Passa a un account professionale → Attività. Serve per le statistiche e per i pulsanti di contatto.
 
 ## Il reel di Ugo e Cornelio (verso le 13:00)
 
-Video: `Dantes_Ugo_e_Cornelio_latte_montato_sala_Dantes.mp4` (lo carichi tu, senza modifiche). **Luogo:** Frattocchie. Audio: quello del video, non aggiungere musica.
+Video: `Dantes_Ugo_e_Cornelio_latte_montato_sala_Dantes.mp4` (lo carichi tu, senza modifiche). **Luogo:** Marino. Audio: quello del video, non aggiungere musica.
 
 **Didascalia:**
 
@@ -44,7 +44,7 @@ Da Dantès cornetto e cappuccino, giorno e notte, in Via Appia Nuova km 19,700 e
 Salvalo per il prossimo cappuccino fatto in casa 📌
 Tu sei più Ugo o più Cornelio? 👇
 
-#dantescafe #ugoecornelio #frattocchie #castelliromani #barh24 #cappuccino #lattemontato #latteart #baristalife #cartoni
+#dantescafe #ugoecornelio #marino #castelliromani #barh24 #cappuccino #lattemontato #latteart #baristalife #cartoni
 ```
 
 ## Il post (verso le 18:30)
@@ -57,14 +57,14 @@ Carosello di 5 immagini 1080 × 1350, nell'ordine: `post-1.jpg` … `post-5.jpg`
 4. Via Nettunense km 1: cornetti e caffè Baron, tavola calda, cucina romana il mercoledì, area di servizio
 5. Cosa troverai qui: Ugo e Cornelio, il dietro le quinte, le novità
 
-**Luogo:** Frattocchie.
+**Luogo:** Marino.
 
 **Didascalia:**
 
 ```
 Quando gli altri chiudono, noi accendiamo le luci. ✨
 
-Dantès Cafè arriva su Instagram: due bar e cornetterie a Frattocchie, aperti 24 ore su 24, 7 giorni su 7.
+Dantès Cafè arriva su Instagram: due bar e cornetterie a Marino, aperti 24 ore su 24, 7 giorni su 7.
 
 ☕ Via Appia Nuova km 19,700: colazioni, pranzi, aperitivi e il nuovo giardino con le lucine
 🍝 Via Nettunense km 1: cornetti e caffè Baron, tavola calda a pranzo e il mercoledì cucina romana
@@ -74,7 +74,7 @@ Qui troverai Ugo e Cornelio con i trucchi (e i disastri) del bancone, quello che
 Seguici e attiva le notifiche 🔔
 Tu in quale Dantès vieni? Scrivilo nei commenti 👇
 
-#dantescafe #frattocchie #marino #castelliromani #barh24 #cornetteria #colazione #caffè #appianuova #nettunense
+#dantescafe #marino #castelliromani #barh24 #cornetteria #colazione #caffè #appianuova #nettunense
 ```
 
 Dopo aver pubblicato, scrivi tu il primo commento rispondendo alla domanda: i primi commenti aiutano il post a girare.
@@ -85,7 +85,7 @@ Tutte 1080 × 1920. Gli adesivi (sondaggio, domande) si aggiungono nell'app di I
 
 | Ora | File | Foto usata | Cosa aggiungere nell'app |
 |---|---|---|---|
-| 8:00 | `storia-1-ci-siamo.jpg` | grafica | Musica allegra e adesivo «Posizione»: Frattocchie |
+| 8:00 | `storia-1-ci-siamo.jpg` | grafica | Musica allegra e adesivo «Posizione»: Marino |
 | 9:30 | `storia-2-cappuccino-albero.jpg` | IMG_4149 (Via Appia) | Adesivo **Sondaggio** in basso: «Lo bevo subito ☕» / «Prima la foto 📸» |
 | 12:15 | `storia-3-tavola-calda.jpg` | pappardelle, trofie, verza gratinata, ciambella rustica (Via Nettunense) | Adesivo **Sondaggio** sopra la scritta in basso: «Pappardelle» / «Trofie» |
 | 16:00 | `storia-4-dietro-al-bancone.jpg` | IMG_4153 (Via Appia) | Adesivo **Domande** al centro: «Cosa ordini sempre al bancone?» |
