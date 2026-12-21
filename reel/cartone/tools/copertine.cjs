@@ -1,9 +1,10 @@
-// Copertine dei reel 22-28: fotogramma del reel + titolo (uso: node copertine.cjs <cartella fotogrammi> <cartella uscita>)
+// Copertine dei reel 1 e 22-28: fotogramma del reel + titolo (uso: node copertine.cjs <cartella fotogrammi> <cartella uscita>)
 const { chromium } = require("playwright");
 const fs = require("fs"), path = require("path");
 const [src, out] = process.argv.slice(2);
 const fonts = path.resolve(__dirname, "../../shared/fonts");
 const C = [
+  ["01", "reel-01-latte-montato", ["COME SI MONTA", "IL LATTE"], "SENZA FARE IL VESUVIO"],
   ["22", "reel-22-zucchero", ["IL CAFFÈ È BUONO?"], "GUARDA LO ZUCCHERO"],
   ["23", "reel-23-carbonara", ["CARBONARA", "CON LA PANNA?"], "UGO SVIENE"],
   ["24", "reel-24-chi-entra-alle-tre", ["CHI ENTRA AL BAR"], "ALLE 3 DI NOTTE?"],
