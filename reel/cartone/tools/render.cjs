@@ -1,5 +1,6 @@
 // Render di un reel del cartone 2D. Uso (da reel/):
 //   node cartone/tools/render.cjs <reel> stills <cartella> "f1,f2,..."   -> JPG
+//   COVER_CAM='{"x":560,"y":930,"z":1.35}' node cartone/tools/render.cjs <reel> cover <out.jpg> <fotogramma>
 //   node cartone/tools/render.cjs <reel> video <out.mp4> [workers]        -> H.264 senza audio
 const http = require("http"), fs = require("fs"), path = require("path");
 const { spawn } = require("child_process");
@@ -25,7 +26,11 @@ const grab = (p, f) => p.evaluate((f) => { window.renderFrame(f); return documen
   await new Promise((r) => server.listen(0, "127.0.0.1", r)); const port = server.address().port;
   const tl = JSON.parse(fs.readFileSync(path.join(root, `cartone/work/${reel}/timeline.json`)));
   const browser = await chromium.launch();
-  if (mode === "stills") {
+  if (mode === "cover") { // un fotogramma con un'inquadratura fissa: COVER_CAM='{"x":..,"y":..,"z":..}'
+    const p = await page(browser, port), cam = JSON.parse(process.env.COVER_CAM);
+    await p.evaluate((cam) => { STORY.shots = [{ t: 0, cam }]; }, cam);
+    fs.writeFileSync(out, Buffer.from(await grab(p, Number(arg)), "base64"));
+  } else if (mode === "stills") {
     fs.mkdirSync(out, { recursive: true }); const p = await page(browser, port);
     for (const f of arg.split(",").map(Number)) fs.writeFileSync(path.join(out, `f${String(f).padStart(4, "0")}.jpg`), Buffer.from(await grab(p, f), "base64"));
   } else {
