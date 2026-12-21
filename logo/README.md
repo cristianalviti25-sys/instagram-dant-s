@@ -24,7 +24,7 @@ Dal 07 è nato il logo ufficiale: lo stesso badge, con la corona e le perle bian
 | 04 | Goccia di caffè | Che cola in gocce | Corpo color espresso, fascia color crema, riflessi sulle gocce, bordo neon rosa e la «s» di Dantès |
 | 05 | Oro | Reale a cinque punte | Oro con smalto viola scuro, perle, un rubino, due acquamarine e la S in neon rosa |
 | 06 | Insegna H24 | A tre punte | Insegna su un muro di mattoni con la cornice neon azzurra, le viti agli angoli e la scritta «APERTI H24» |
-| 07 | Badge | Reale a cinque punte | Due anelli neon rosa con «DANTÈS CAFÈ» sopra e «FRATTOCCHIE · H24» sotto, stelle ambra, corona azzurra con perle ambra |
+| 07 | Badge | Reale a cinque punte | Due anelli neon rosa con «DANTÈS CAFÈ» sopra e «MARINO · H24» sotto, stelle ambra, corona azzurra con perle ambra |
 | 08 | Timbro per la stampa | Quella della foto | Un solo colore, marrone su crema, con la «s» ritagliata: per timbri, bicchieri, sacchetti e adesivi |
 
 - La corona della foto è ridisegnata da zero misurando la sagoma, quindi non porta con sé la filigrana dell'immagine originale.

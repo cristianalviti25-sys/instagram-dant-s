@@ -8,7 +8,7 @@
 
 Carosello di 3 foto 1080 × 1350: `post-1.jpg` … `post-3.jpg`. Lo stinco con le patate davanti all'albero di Natale, l'ultima con la ragazza dello staff che lo porta al tavolo.
 
-**Luogo:** Via Nettunense (Frattocchie).
+**Luogo:** Via Nettunense (Marino).
 
 **Didascalia** (controlla che il piatto si chiami così da voi):
 
@@ -20,7 +20,7 @@ Lo trovi alla tavola calda di Via Nettunense km 1, insieme ai piatti espressi e,
 
 Chi viene a pranzo? 👇
 
-#dantescafe #frattocchie #marino #castelliromani #tavolacalda #pranzo #stinco #cucinaromana #nettunense #barh24
+#dantescafe #marino #castelliromani #tavolacalda #pranzo #stinco #cucinaromana #nettunense #barh24
 ```
 
 ## Le storie (6)

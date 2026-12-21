@@ -21,14 +21,14 @@ Gli alberi di Dantès. 🎄✨
 Tre angoli dei nostri bar vestiti a festa: l'ingresso, la sala e il pinguino che vi aspetta fuori.
 Qual è il tuo preferito? 1, 2 o 3? Scrivilo nei commenti 👇
 
-#dantescafe #frattocchie #marino #castelliromani #santostefano #alberodinatale #natale #buonefeste #barh24 #appianuova
+#dantescafe #marino #castelliromani #santostefano #alberodinatale #natale #buonefeste #barh24 #appianuova
 ```
 
 ## Le storie (6)
 
 | Ora | Cosa | Come |
 |---|---|---|
-| 8:30 | `storia-aperti-santo-stefano.jpg` («Aperti anche oggi») | Adesivo **Posizione** Frattocchie |
+| 8:30 | `storia-aperti-santo-stefano.jpg` («Aperti anche oggi») | Adesivo **Posizione** Marino |
 | 10:00 | `feste/santo-stefano-storia.jpg` | Adesivo **Sondaggio** nello spazio vuoto: «Ancora a tavola 🍽️» / «Divano e avanzi 🛋️» |
 | 12:30 | **Video dei contorni gratinati** (ff4d7dbc…, orizzontale) | Vedi sotto |
 | 17:00 | **Video lungo della tavola calda** (5060c869…), secondo pezzo | Vedi sotto |

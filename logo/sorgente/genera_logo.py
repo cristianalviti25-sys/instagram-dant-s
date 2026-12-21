@@ -369,7 +369,7 @@ def logo_badge():
     cap = corpo_testo * 0.70
     medio = (r_est + r_int) / 2
     sopra = testo_su_arco(OUTFIT, "DANTÈS CAFÈ", CX, CY, medio - cap / 2, corpo_testo, -90, spaziatura=0.16)
-    sotto = testo_su_arco(OUTFIT, "FRATTOCCHIE · H24", CX, CY, medio + cap / 2, corpo_testo * 0.8, 90,
+    sotto = testo_su_arco(OUTFIT, "MARINO · H24", CX, CY, medio + cap / 2, corpo_testo * 0.8, 90,
                           sotto=True, spaziatura=0.14)
     def stella(cx, cy, r):
         k = r * 0.34

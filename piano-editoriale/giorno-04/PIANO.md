@@ -16,7 +16,7 @@ Carosello di 3 immagini 1080 × 1350:
 2. `post-2.jpg`: il selfie dei due colleghi con la felpa Dantès (ho ribaltato la foto, ora la scritta si legge dritta)
 3. `post-3.jpg`: i due ragazzi al bancone (IMG_4153)
 
-**Luogo:** Frattocchie.
+**Luogo:** Marino.
 
 **Didascalia:**
 
@@ -28,7 +28,7 @@ Che stasera sia una tavola lunga, piena di gente e di risate.
 
 Tagga chi passerà la Vigilia con te 👇
 
-#dantescafe #frattocchie #marino #castelliromani #barh24 #vigiliadinatale #buonavigilia #natale #buonefeste #staff
+#dantescafe #marino #castelliromani #barh24 #vigiliadinatale #buonavigilia #natale #buonefeste #staff
 ```
 
 ## Le storie (6)

@@ -13,7 +13,7 @@ Carosello di 4 immagini 1080 × 1350: `post-1.jpg` … `post-4.jpg`.
 3. La crostata (ritagliata stretta: la macchinetta dei pupazzi sullo sfondo non si vede)
 4. Grafica «A che ora fai colazione? Noi sempre.»
 
-**Luogo:** Frattocchie.
+**Luogo:** Marino.
 
 **Didascalia:**
 
@@ -25,10 +25,10 @@ All'alba prima del lavoro o alle tre di notte tornando a casa: da noi la colazio
 
 E tu che cornetto prendi? Vuoto, crema, cioccolato o pistacchio? 👇
 
-📍 Via Appia Nuova km 19,700 · Via Nettunense km 1 · Frattocchie
+📍 Via Appia Nuova km 19,700 · Via Nettunense km 1 · Marino
 Aperti H24, 7 giorni su 7
 
-#dantescafe #frattocchie #marino #castelliromani #barh24 #colazione #cornetti #cornetteria #colazioneitaliana #buongiorno
+#dantescafe #marino #castelliromani #barh24 #colazione #cornetti #cornetteria #colazioneitaliana #buongiorno
 ```
 
 ## Le storie (5)
@@ -36,7 +36,7 @@ Aperti H24, 7 giorni su 7
 | Ora | Cosa | Come |
 |---|---|---|
 | 7:30 | **Video IMG_4134** (vetrina della colazione) | Vedi sotto |
-| 10:00 | `storia-buongiorno.jpg` (IMG_4133, l'albero all'ingresso con la scritta sul caffè) | Adesivo **Posizione**: Frattocchie. Musica calma |
+| 10:00 | `storia-buongiorno.jpg` (IMG_4133, l'albero all'ingresso con la scritta sul caffè) | Adesivo **Posizione**: Marino. Musica calma |
 | 12:15 | **Video IMG_4130** (banco della tavola calda) | Vedi sotto |
 | 18:35 | Il post appena pubblicato | Aeroplanino sotto il post → «Aggiungi alla storia», scritta «NUOVO POST 👀» |
 | 21:00 | `storia-conto-alla-rovescia.jpg` («Mancano 3 giorni a Natale») | Adesivo **Conto alla rovescia** nello spazio sotto: «Natale da Dantès», data 25 dicembre |

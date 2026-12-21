@@ -28,9 +28,9 @@ Carosello di 5 grafiche 1080 × 1350: `post-1.jpg` … `post-5.jpg`. Tutto fatto
 Salva il post e la prossima volta controlla il tuo cappuccino 😉
 Poi vieni a provare il nostro e dicci se li abbiamo rispettati tutti e tre.
 
-📍 Via Appia Nuova km 19,700 · Via Nettunense km 1 · Frattocchie
+📍 Via Appia Nuova km 19,700 · Via Nettunense km 1 · Marino
 
-#dantescafe #frattocchie #marino #castelliromani #cappuccino #caffè #latteart #barista #colazione #barh24
+#dantescafe #marino #castelliromani #cappuccino #caffè #latteart #barista #colazione #barh24
 ```
 
 ## Le storie (5)

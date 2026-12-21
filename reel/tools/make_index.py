@@ -78,7 +78,7 @@ page = f"""<!doctype html>
 {pills}
 {spec.get("html", "")}
       <div id="logo"><img src="assets/logo/dantes-logo.svg" alt="Dantès Cafè" /></div>
-      <div id="h24">Aperti <b>H24</b> · Frattocchie</div>
+      <div id="h24">Aperti <b>H24</b> · Marino</div>
 
       <div id="caps"></div>
 

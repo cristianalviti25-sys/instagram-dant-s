@@ -4,7 +4,7 @@
 
 ## La strategia in 30 secondi
 
-**Obiettivo:** più follower possibile, soprattutto della zona (Frattocchie, Marino, Ciampino, Castelli Romani, Roma sud), che poi diventano clienti al bancone.
+**Obiettivo:** più follower possibile, soprattutto della zona (Marino, Ciampino, Castelli Romani, Roma sud), che poi diventano clienti al bancone.
 
 Il profilo lavora con tre motori:
 
@@ -18,7 +18,7 @@ Abbiamo un vantaggio che nessun altro bar della zona ha: **siamo aperti H24**. T
 
 ## Il punto di partenza (dal sito, repository `repos1/dantes-cafe`)
 
-- **Due sedi a Frattocchie (Marino, RM), aperte 24 ore su 24, 7 giorni su 7:**
+- **Due sedi a Marino (RM), aperte 24 ore su 24, 7 giorni su 7:**
   - **Via Appia Nuova km 19,700**, il primo Dantès: bar tabacchi, nuovo giardino con le lucine, parcheggio, a due passi dal Parco dell'Appia Antica. Colazioni, pranzi, aperitivi, drink e shot nel weekend. Tel. 06 9354 8194.
   - **Via Nettunense km 1**: bar cornetteria tabacchi nell'area di servizio (carburante, GPL, autolavaggio). Tanti cornetti, caffè selezione Baron, tavola calda (carbonara, amatriciana, cacio e pepe), il mercoledì cucina romana, su ordinazione pasta fresca, sushi e cene.
   - **In arrivo:** nuovi locali Dantès, un ottimo tema per creare attesa sui social.
@@ -47,7 +47,7 @@ Abbiamo un vantaggio che nessun altro bar della zona ha: **siamo aperti H24**. T
 
 #### A · Account e sicurezza
 - **Un solo account per tutte e due le sedi** (e per i prossimi locali): i follower si sommano e il materiale raddoppia. Le sedi si distinguono con il tag della posizione, le storie in evidenza e le didascalie.
-- **Nome utente:** `@dantescafe` come prima scelta; in alternativa `@dantes.cafe`, `@dantescafe_h24` o `@dantescafe.frattocchie`. Niente accenti, perché Instagram non li accetta (l'accento va nel campo Nome), e al massimo 30 caratteri.
+- **Nome utente:** `@dantescafe` come prima scelta; in alternativa `@dantes.cafe`, `@dantescafe_h24` o `@dantescafe.marino`. Niente accenti, perché Instagram non li accetta (l'accento va nel campo Nome), e al massimo 30 caratteri.
 - Bloccare **lo stesso nome** su TikTok, Facebook, YouTube e Threads, anche se all'inizio non li usiamo: serviranno al punto Y.
 - **Account professionale di tipo «Azienda»** (non «Creator»): dà indirizzo, pulsanti per chiamare e per le indicazioni, statistiche e sponsorizzate. Categoria **Bar** (o Caffetteria), visibile sul profilo.
 - **Email dedicata del bar**, non quella personale di un dipendente.
@@ -85,19 +85,19 @@ Chi apre il profilo deve capire **in 3 secondi** chi siamo, dove siamo, che siam
   ```
   Quando gli altri chiudono, noi accendiamo le luci ✨
   ☕🥐 Bar e cornetteria aperti H24
-  📍 Frattocchie · Via Appia Nuova km 19,7 · Nettunense km 1
+  📍 Marino · Via Appia Nuova km 19,7 · Nettunense km 1
   ```
 
   ```
   Il bar che non dorme mai 🦉
   Cornetti caldi anche alle 3 di notte 🥐
   Ogni giorno una lezione di bancone 👇
-  📍 Frattocchie · Appia Nuova · Nettunense
+  📍 Marino · Appia Nuova · Nettunense
   ```
 
   ```
   Bar · Cornetteria · Aperti H24 ✨
-  Due Dantès a Frattocchie: Via Appia Nuova e Via Nettunense
+  Due Dantès a Marino: Via Appia Nuova e Via Nettunense
   Quando gli altri chiudono, noi accendiamo le luci
   ```
 
@@ -202,7 +202,7 @@ Chi apre il profilo deve capire **in 3 secondi** chi siamo, dove siamo, che siam
   | 0–2 s | **Gancio:** una scena strana e una frase a schermo («Stai montando il latte SBAGLIATO 😱») |
   | 2–20 s | La lezione in 3 passaggi, con una gag a ogni passaggio |
   | 20–27 s | Il colpo di scena o la battuta finale |
-  | 27–30 s | **Firma:** logo Dantès Cafè, «Aperti H24 · Frattocchie» e «Domani: …» |
+  | 27–30 s | **Firma:** logo Dantès Cafè, «Aperti H24 · Marino» e «Domani: …» |
 
   Meglio se la fine si collega all'inizio, «ad anello»: la gente lo riguarda e il tempo di visione sale.
 - **Voce:** italiano chiaro, una voce fissa per Ugo (calda, ironica) e una per Cornelio (acuta, entusiasta), presa da una libreria con licenza commerciale. Va controllata la pronuncia di «Dantès»: accento sulla è finale.
@@ -348,9 +348,9 @@ Un tema per ogni giorno della settimana rende più facile scrivere e crea appunt
   3. **Un invito all'azione:** commenta, salva, condividi, tagga un amico, vieni a trovarci.
   4. La sede e «Aperti H24».
   5. 3–5 hashtag.
-- **Parole chiave:** le didascalie degli account professionali finiscono anche nelle ricerche di Instagram e di Google, quindi vanno scritte le parole che la gente cerca. Per esempio bar, cornetteria, colazione, cornetti, cappuccino, aperto 24 ore, di notte, Frattocchie, Marino, Via Appia, Nettunense, Castelli Romani, Roma sud.
-- **Hashtag: al massimo 5**, perché Instagram ha annunciato il limite di 5 per post e reel. Uno di marca (`#dantescafe`), due locali (`#frattocchie`, `#marino` o `#castelliromani`), uno o due di argomento (`#cornetti`, `#colazione`, `#aperitivo`). Niente hashtag enormi e generici come `#food`.
-- **Testo alternativo**, nelle impostazioni avanzate del post: una frase che descrive la foto con le parole chiave. Per esempio: «Cornetti alla crema appena sfornati al bancone di Dantès Cafè, Via Nettunense, Frattocchie».
+- **Parole chiave:** le didascalie degli account professionali finiscono anche nelle ricerche di Instagram e di Google, quindi vanno scritte le parole che la gente cerca. Per esempio bar, cornetteria, colazione, cornetti, cappuccino, aperto 24 ore, di notte, Marino, Via Appia, Nettunense, Castelli Romani, Roma sud.
+- **Hashtag: al massimo 5**, perché Instagram ha annunciato il limite di 5 per post e reel. Uno di marca (`#dantescafe`), due locali (`#marino` o `#castelliromani`), uno o due di argomento (`#cornetti`, `#colazione`, `#aperitivo`). Niente hashtag enormi e generici come `#food`.
+- **Testo alternativo**, nelle impostazioni avanzate del post: una frase che descrive la foto con le parole chiave. Per esempio: «Cornetti alla crema appena sfornati al bancone di Dantès Cafè, Via Nettunense, Marino».
 - **Tag:** sempre la posizione della sede giusta; lo staff, se ha un profilo e lo vuole; i fornitori (per esempio il caffè Baron), che possono ricondividerci.
 - **Modelli pronti:** allegato 2.
 
@@ -434,7 +434,7 @@ Un tema per ogni giorno della settimana rende più facile scrivere e crea appunt
 - **Post «Collab»**, cioè lo stesso post su due profili: con i fornitori (il caffè Baron, chi fa i cornetti), con attività vicine e con creator della zona.
 - **Micro-creator locali** (1.000–20.000 follower: cibo, Castelli Romani, Roma sud, ciclismo, vita notturna): un invito a colazione o all'aperitivo, senza obblighi. Se c'è un compenso o un regalo importante, va dichiarato con l'etichetta di partnership.
 - **Il territorio:**
-  - il Parco dell'Appia Antica (Punto Info di Frattocchie) e i ciclisti che passano sull'Appia: «Sosta ciclisti da Dantès», con acqua e caffè, porta contenuti e community;
+  - il Parco dell'Appia Antica (Punto Info di Marino) e i ciclisti che passano sull'Appia: «Sosta ciclisti da Dantès», con acqua e caffè, porta contenuti e community;
   - autisti, tassisti e chi lavora di notte.
 - **Scambi di storie** con attività vicine non concorrenti: l'autolavaggio della Nettunense (che è accanto), palestre, parrucchieri, fiorai.
 - **Eventi della zona:** la Sagra dell'Uva di Marino (ottobre), le feste di paese, le partite.
@@ -442,7 +442,7 @@ Un tema per ogni giorno della settimana rende più facile scrivere e crea appunt
 #### V · Visibilità a pagamento: le sponsorizzate Meta
 - **Quando:** dalla terza settimana, e solo su contenuti che hanno già funzionato da soli.
 - **Cosa:** il miglior reel IA della settimana (obiettivo: visite al profilo e follower) e un reel vero «Dantès di notte» (per farsi conoscere in zona).
-- **A chi:** persone entro 8–10 km da Frattocchie (Marino, Ciampino, Castel Gandolfo, Albano, Roma sud), solo maggiorenni. È obbligatorio se compare alcol e consigliato sempre.
+- **A chi:** persone entro 8–10 km da Marino (Ciampino, Castel Gandolfo, Albano, Roma sud), solo maggiorenni. È obbligatorio se compare alcol e consigliato sempre.
 - **Budget indicativo:** 5 € al giorno per 14 giorni (circa 70 €), poi 100–200 € al mese sui contenuti migliori. Si guarda quanto costa ogni visita al profilo e ogni nuovo follower.
 - **Regole:** niente slot né tabacchi (è vietato), alcol con moderazione, etichetta IA anche nelle sponsorizzate. Come destinazione il profilo Instagram o Google Maps, non il sito con «slot» nel dominio.
 
@@ -561,7 +561,7 @@ Le battute sono 77 parole in 30 secondi, circa 2,5 al secondo: si capiscono al p
 **25–30 s · La firma**
 - **Scena:** Ugo e Cornelio alzano le tazze sotto le luci neon del bancone; in alto si accende il logo Dantès Cafè.
 - **Voce:** UGO: «Non ti riesce? Il cappuccino te lo facciamo noi. Anche alle tre di notte.»
-- **A schermo:** il logo, **Aperti H24 · Frattocchie** e «Domani: l'espresso perfetto ☕»
+- **A schermo:** il logo, **Aperti H24 · Marino** e «Domani: l'espresso perfetto ☕»
 
 **Didascalia:**
 
@@ -569,8 +569,8 @@ Le battute sono 77 parole in 30 secondi, circa 2,5 al secondo: si capiscono al p
 Lezione #1: come si monta il latte (senza annegare nella schiuma) 🦉☕
 Ugo, il nostro gufo barista del turno di notte, spiega a Cornelio i 3 passaggi. Cornelio… ci prova.
 E tu il cappuccino come lo vuoi: schiuma alta o bassa? 👇
-Video creato con l'IA. Il cappuccino vero te lo facciamo noi, in Via Appia Nuova e in Via Nettunense a Frattocchie: aperti H24.
-#dantescafe #cappuccino #latteart #frattocchie #castelliromani
+Video creato con l'IA. Il cappuccino vero te lo facciamo noi, in Via Appia Nuova e in Via Nettunense a Marino: aperti H24.
+#dantescafe #cappuccino #latteart #marino #castelliromani
 ```
 
 **Base del prompt per le scene 3D**, in inglese perché è la lingua che i generatori video capiscono meglio:
@@ -592,8 +592,8 @@ cinematic lighting, shallow depth of field, vertical 9:16
 Ore 3:12. Sono appena usciti dal forno 🥐
 Crema, pistacchio, cioccolato: caldi come piacciono a noi (e a te).
 Quale prendi? Scrivilo qui sotto 👇
-📍 Dantès Cafè · Via Nettunense km 1, Frattocchie · Aperti H24
-#dantescafe #cornetti #frattocchie #castelliromani #colazione
+📍 Dantès Cafè · Via Nettunense km 1, Marino · Aperti H24
+#dantescafe #cornetti #marino #castelliromani #colazione
 ```
 
 **Le facce di Dantès**
@@ -603,7 +603,7 @@ Lei è [nome] e il suo turno comincia quando il tuo finisce 🌙
 Da [anni] dietro il bancone di [sede], consiglia [prodotto], e alle 3 di notte ne ha viste di tutti i colori (chiedeteglielo!).
 Passa a salutarla e dille che l'hai vista qui 👋
 📍 Dantès Cafè · [sede] · Aperti H24
-#dantescafe #frattocchie #marino #baristi
+#dantescafe #marino #baristi
 ```
 
 **Dantès di notte**
@@ -612,8 +612,8 @@ Passa a salutarla e dille che l'hai vista qui 👋
 Quando gli altri chiudono, noi accendiamo le luci ✨
 Il bancone è acceso, il caffè è pronto e c'è sempre qualcuno che ti saluta.
 Tagga chi passa sempre da noi a fine serata 👇
-📍 Via Appia Nuova km 19,700 · Via Nettunense km 1 · Frattocchie
-#dantescafe #frattocchie #castelliromani #romasud
+📍 Via Appia Nuova km 19,700 · Via Nettunense km 1 · Marino
+#dantescafe #marino #castelliromani #romasud
 ```
 
 **Mercoledì romano**
@@ -622,8 +622,8 @@ Tagga chi passa sempre da noi a fine serata 👇
 Mercoledì = cucina romana alla Nettunense 🍝
 Oggi: [piatto]. Niente panna, niente scorciatoie: solo come si deve.
 Pranzo da noi o da asporto? Dicci la tua 👇
-📍 Dantès Cafè · Via Nettunense km 1, Frattocchie · Aperti H24
-#dantescafe #cucinaromana #frattocchie #tavolacalda
+📍 Dantès Cafè · Via Nettunense km 1, Marino · Aperti H24
+#dantescafe #cucinaromana #marino #tavolacalda
 ```
 
 **Voi da Dantès** (sempre con permesso)
@@ -632,7 +632,7 @@ Pranzo da noi o da asporto? Dicci la tua 👇
 Grazie @[cliente] per questo scatto 📸
 Voi fate le foto più belle del nostro bancone.
 Taggaci @dantescafe: le ricondividiamo!
-#dantescafe #frattocchie
+#dantescafe #marino
 ```
 
 ## Allegato 3 · Checklist prima di pubblicare

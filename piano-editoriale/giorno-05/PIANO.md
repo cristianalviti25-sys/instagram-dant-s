@@ -18,14 +18,14 @@ Questo Natale è anche vostro.
 
 Da tutta la squadra di Via Appia Nuova e Via Nettunense ✨
 
-#dantescafe #frattocchie #marino #castelliromani #buonnatale #natale #natale2026 #auguri #buonefeste #barh24
+#dantescafe #marino #castelliromani #buonnatale #natale #natale2026 #auguri #buonefeste #barh24
 ```
 
 ## Le storie (5)
 
 | Ora | Cosa | Come |
 |---|---|---|
-| 8:00 | `storia-aperti-natale.jpg` («Aperti anche a Natale») | Adesivo **Posizione** Frattocchie |
+| 8:00 | `storia-aperti-natale.jpg` («Aperti anche a Natale») | Adesivo **Posizione** Marino |
 | 9:00 | `feste/buon-natale-storia.jpg` | Musica natalizia allegra. Nessun adesivo |
 | 10:05 | Il post appena pubblicato | «Aggiungi alla storia», scritta «Buon Natale! 🎄» |
 | 15:00 | `storia-albero.jpg` (IMG_4142, l'albero in sala) | Adesivo **Domande** opzionale: «Com'è il tuo albero?» |

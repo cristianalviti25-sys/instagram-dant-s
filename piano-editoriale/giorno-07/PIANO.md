@@ -22,7 +22,7 @@ Niente di confezionato: si prepara in cucina e va dritto al banco.
 
 Salato o dolce, la domenica? 👇
 
-#dantescafe #frattocchie #marino #castelliromani #tavolacalda #fattoincasa #rustici #domenica #nettunense #barh24
+#dantescafe #marino #castelliromani #tavolacalda #fattoincasa #rustici #domenica #nettunense #barh24
 ```
 
 ## Le storie (5)

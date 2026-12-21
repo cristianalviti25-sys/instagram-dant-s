@@ -314,7 +314,7 @@ def scrivi_reel(r):
             out.append("")
         out += scrivi_blocco(b)
     out.append(a_capo(f"Firma{durata(FIRMA)}: logo Dantès Cafè al neon "
-                      "con la corona, «Aperti H24 · Frattocchie».",
+                      "con la corona, «Aperti H24 · Marino».",
                       mmss(r["fine"]).ljust(COLONNA), " " * COLONNA))
     if r["V"]:
         out += ["", "È VERO?"] + [a_capo(v) for v in r["V"]]
