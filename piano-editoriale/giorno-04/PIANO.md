@@ -56,7 +56,7 @@ Tagga chi passerà la Vigilia con te 👇
 
 | Ora | Cosa | Come |
 |---|---|---|
-| 7:30 | `storia-primo-caffe.jpg` (bd03622c, l'espresso) | Solo se la foto è vostra (sembra presa da internet). Adesivo **Sondaggio**: «Ne basta uno ☕» / «Almeno tre 😅» |
+| 7:30 | `storia-primo-caffe.jpg` (bd03622c, l'espresso) | Adesivo **Sondaggio**: «Ne basta uno ☕» / «Almeno tre 😅» |
 | 10:30 | `storia-checklist-vigilia.jpg` (grafica fatta da me) | Adesivo **Slider emoji** 🎄 sotto «A che punto sei?» |
 | 12:05 | Il post appena pubblicato | «Aggiungi alla storia», scritta «NUOVO POST 👀» |
 | 16:00 | `storia-cioccolata.jpg` (804a18d2, la cioccolata nel bicchiere) | Adesivo **Sondaggio**: «Con panna 😍» / «Senza panna 🍫» |

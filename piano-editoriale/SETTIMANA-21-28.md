@@ -22,7 +22,6 @@ Anche gli auguri escono una volta sola: Vigilia e Natale nel post, Santo Stefano
 ## Da confermare
 
 - **Nomi dei piatti:** pappardelle al ragù bianco e trofie con crema di noci (21), stinco al forno con patate (23), ciambella rustica (27).
-- **Foto dell'espresso (24, ore 7:30):** sembra un'immagine presa da internet. Va usata solo se è vostra o se ne avete i diritti; altrimenti si salta la storia o si scatta il caffè al bancone.
 - **Ballo dello staff:** si pubblica solo se, avvicinando il video, gratta e vinci e Lotto escono dall'inquadratura.
 
 ## Per rifare le grafiche
