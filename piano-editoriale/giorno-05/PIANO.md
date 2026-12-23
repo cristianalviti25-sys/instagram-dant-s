@@ -57,12 +57,14 @@ Da tutta la squadra Dantès ✨
 #dantescafe #marino #castelliromani #buonnatale #natale #natale2026 #alberodinatale #buonefeste #barh24
 ```
 
-## Le storie (4)
+## Le storie (6)
 
 | Ora | Cosa | Come |
 |---|---|---|
 | 8:00 | `storia-aperti-natale.jpg` («Aperti anche a Natale») | Adesivo **Posizione** Marino |
 | 10:05 | Il post appena pubblicato | «Aggiungi alla storia», scritta «Buon Natale! 🎄» |
+| 11:00 | `storia-via-appia.jpg` (indirizzo e servizi) | Adesivo **Posizione** Marino. Poi mettila in evidenza in **Dove siamo** |
+| 11:05 | `storia-via-nettunense.jpg` (indirizzo e servizi) | Adesivo **Posizione** Marino. Poi mettila in evidenza in **Dove siamo** |
 | 15:00 | **Video IMG_4143** (la sala con l'albero) | Vedi sotto |
 | 20:30 | `storia-dopo-pranzo.jpg` | Adesivo **Sondaggio** nello spazio vuoto: «Ancora un piatto 🍝» / «Solo un caffè ☕» |
 

@@ -50,7 +50,7 @@ Scegli la tua squadra: 1, 2, 3 o 4? 👇
 #dantescafe #marino #castelliromani #tavolacalda #maritozzo #rustici #domenica #nettunense #barh24
 ```
 
-## Le storie (5)
+## Le storie (6)
 
 | Ora | Cosa | Come |
 |---|---|---|
@@ -58,6 +58,7 @@ Scegli la tua squadra: 1, 2, 3 o 4? 👇
 | 12:30 | `storia-panini.jpg` (06c5ed23, i tramezzini grigliati con l'oliva) | Adesivo **Sondaggio**: «Uno, da bravo» / «Facciamo tre 😋» |
 | 16:00 | `storia-box-2027.jpg` | Adesivo **Domande** nello spazio vuoto: «Cosa vuoi trovare nel 2027?» |
 | 18:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «NUOVO POST 👀» |
+| 19:30 | `storia-entra-in-famiglia.jpg` (grafica: l'invito ai clienti) | Nessun adesivo. Poi mettila in evidenza in **Famiglia Dantès** |
 | 21:00 | **Video del ballo dello staff** (ea6595f0…) | Vedi sotto |
 
 ### Come caricare il video

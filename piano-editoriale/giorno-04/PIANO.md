@@ -59,6 +59,7 @@ Tagga chi passerà la Vigilia con te 👇
 | 7:30 | `storia-primo-caffe.jpg` (bd03622c, l'espresso) | Adesivo **Sondaggio**: «Ne basta uno ☕» / «Almeno tre 😅» |
 | 10:30 | `storia-checklist-vigilia.jpg` (grafica fatta da me) | Adesivo **Slider emoji** 🎄 sotto «A che punto sei?» |
 | 12:05 | Il post appena pubblicato | «Aggiungi alla storia», scritta «NUOVO POST 👀» |
+| 12:15 | `storia-famiglia-dantes.jpg` (grafica: benvenuti nella Famiglia Dantès) | Musica allegra. Poi mettila in evidenza in **Famiglia Dantès** |
 | 16:00 | `storia-cioccolata.jpg` (804a18d2, la cioccolata nel bicchiere) | Adesivo **Sondaggio**: «Con panna 😍» / «Senza panna 🍫» |
 | 18:00 | `storia-aperti-vigilia.jpg` («Stasera siamo accesi») | Adesivo **Posizione** e musica natalizia |
 
