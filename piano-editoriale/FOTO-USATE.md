@@ -13,6 +13,14 @@ Ogni foto e ogni video si usa **una volta sola**. Unica eccezione voluta: gli al
 | Dom 27 | 9a202dc3, 6f3d75dc, 1c65b7ca, a3c3000f, 06c5ed23, IMG_4155 | ballo dello staff (ea6595f0) |
 | Lun 28 | cb5274ab, 982cad12, 1ef1ae03 (stinco), IMG_4145, 9cd1baf5 (cioccolata in tazza) | IMG_4136 |
 
+## Tenute per la prossima settimana (dal 29 dicembre)
+
+Mandate il 23 dicembre, in `foto-dal-telefono/2026-12-23/`. Non usarle prima.
+
+- **e3e8122f:** la pizza alta in teglia con pomodoro, mozzarella e basilico, vista di lato. Orizzontale: va ritagliata. Adatta alla copertina di un post.
+- **a9ffbdcc:** pizza rossa sottile e fritti sul banco, con l'albero sullo sfondo. Tagliare in alto a destra il distributore e il cliente seduto. Se l'albero resta visibile, usarla entro il 6 gennaio.
+- **f971575f:** tre dello staff abbracciati di spalle con la felpa Dantès. **Non pubblicarla intera:** sullo sfondo si vedono sigarette, gratta e vinci e lo schermo del Lotto, a destra due clienti riconoscibili, a sinistra gli alcolici. Va scontornata su sfondo Dantès, come b9204848.
+
 ## Ancora liberi
 
 - **Con l'avviso alcol:** foto IMG_4135, IMG_4140, IMG_4152; video IMG_4154.
