@@ -31,21 +31,31 @@ Video creato con l'IA.
 
 ## Il post (verso le 18:30)
 
-Carosello di 3 foto 1080 × 1350: `post-1.jpg` … `post-3.jpg`. Lo stinco con le patate davanti all'albero di Natale, l'ultima con la ragazza dello staff che lo porta al tavolo.
+Lo stinco previsto oggi è spostato a lunedì 28: oggi escono i segreti del cappuccino.
 
-**Luogo:** Via Nettunense (Marino).
+Carosello di 5 grafiche 1080 × 1350: `post-1.jpg` … `post-5.jpg`. Tutto fatto da me, nessuna foto.
 
-**Didascalia** (controlla che il piatto si chiami così da voi):
+1. «3 segreti del cappuccino perfetto»
+2. La schiuma è lucida
+3. Si beve subito
+4. Il disegno non mente
+5. «Mettici alla prova», con i due indirizzi
+
+**Didascalia:**
 
 ```
-Lo stinco al forno con le patate. 🍖🎄
+3 segreti per riconoscere un cappuccino fatto bene. ☕
 
-Cotto piano, finché la carne si stacca dall'osso, e portato in tavola davanti all'albero.
-Lo trovi alla tavola calda di Via Nettunense km 1, insieme ai piatti espressi e, ogni mercoledì, alla cucina romana.
+1️⃣ La schiuma è lucida e liscia, senza bolle grandi
+2️⃣ È caldo ma non bollente: si beve subito
+3️⃣ Il disegno riesce solo con un buon espresso sotto e il latte giusto
 
-Chi viene a pranzo? 👇
+Salva il post e la prossima volta controlla il tuo cappuccino 😉
+Poi vieni a provare il nostro e dicci se li abbiamo rispettati tutti e tre.
 
-#dantescafe #marino #castelliromani #tavolacalda #pranzo #stinco #cucinaromana #nettunense #barh24
+📍 Via Appia Nuova km 19,700 · Via Nettunense km 1 · Marino
+
+#dantescafe #marino #castelliromani #cappuccino #caffè #latteart #barista #colazione #barh24
 ```
 
 ## Le storie (6)
@@ -55,7 +65,7 @@ Chi viene a pranzo? 👇
 | 8:00 | `storia-sfoglie.jpg` (d4899b54, vetrina di sfoglie e treccine) | Adesivo **Slider emoji** con 🥐 nello spazio sotto la scritta |
 | 11:30 | `storia-mercoledi-romano.jpg` (grafica, Via Nettunense) | Adesivo **Sondaggio** nello spazio vuoto: «Carbonara» / «Amatriciana» / «Cacio e pepe» (tocca «Aggiungi opzione» per la terza) |
 | 12:30 | **Video lungo della tavola calda** (5060c869…), primo pezzo | Vedi sotto |
-| 18:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «NUOVO POST 👀» |
+| 18:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «Salvalo 📌» |
 | 19:30 | **Video IMG_4144** (buffet dell'aperitivo) | Vedi sotto |
 | 21:30 | `storia-conto-alla-rovescia.jpg` («Mancano 2 giorni a Natale») | Adesivo **Conto alla rovescia** «Natale da Dantès» e adesivo **Sondaggio** «Panettone» / «Pandoro» |
 
@@ -76,10 +86,9 @@ Chi viene a pranzo? 👇
 
 ## Foto usate e scartate oggi
 
-- **Usate:** cb5274ab, 982cad12, 1ef1ae03 (stinco), d4899b54 (vetrina).
+- **Usate:** d4899b54 (vetrina).
 - **Da chiarire, non usata:** 8ff447e3 (tavolata in una trattoria: non sembra un locale Dantès).
 
 ## Video che mi servirebbero
 
-**Lo stinco che esce dal forno** (Via Nettunense): la teglia che viene tirata fuori e lo stinco messo nel piatto con le patate. 10-15 secondi, verticale, telefono fermo all'altezza del piatto, 1080p a 30 fps. L'audio originale (lo sfrigolio) va benissimo. Lo userei per un reel o per il prossimo mercoledì.
-
+**Il cappuccino col cuore** (uno dei due bar): ripresa dall'alto della tazza mentre il barista versa il latte e disegna il cuore. 8-12 secondi, verticale, telefono fermo sopra la tazza, 1080p a 30 fps, audio originale. Starebbe benissimo come storia alle 18:35, subito dopo il post dei 3 segreti.

@@ -6,12 +6,12 @@ Ogni foto e ogni video si usa **una volta sola**. Unica eccezione voluta: gli al
 |---|---|---|
 | Lun 21 | IMG_4149, b00ab73d, 4f536320, 21846507, 5a9f1e3c, IMG_4153 | — |
 | Mar 22 | c8c4925b, d29d8682, IMG_4147, IMG_4133 | IMG_4134, IMG_4130 |
-| Mer 23 | cb5274ab, 982cad12, 1ef1ae03, d4899b54 | video lungo della tavola calda (5060c869), IMG_4144 |
+| Mer 23 | d4899b54 | video lungo della tavola calda (5060c869), IMG_4144 |
 | Gio 24 | cbc9173f, b9204848 (scontornata), bd03622c (espresso), 804a18d2 (cioccolata nel bicchiere) | — |
 | Ven 25 | IMG_4142, IMG_4133 (i due alberi) | IMG_4143 |
 | Sab 26 | IMG_4132, IMG_4156 (ritagliate), 04bf618d (lime e menta, con avviso alcol) | contorni gratinati (ff4d7dbc) |
 | Dom 27 | 9a202dc3, 6f3d75dc, 1c65b7ca, a3c3000f, 06c5ed23, IMG_4155 | ballo dello staff (ea6595f0) |
-| Lun 28 | IMG_4145, 9cd1baf5 (cioccolata in tazza) | IMG_4136 |
+| Lun 28 | cb5274ab, 982cad12, 1ef1ae03 (stinco), IMG_4145, 9cd1baf5 (cioccolata in tazza) | IMG_4136 |
 
 ## Ancora liberi
 
