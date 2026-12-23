@@ -1,6 +1,6 @@
-# Giorno 7 · Domenica 27 dicembre · Fatto da noi
+# Giorno 7 · Domenica 27 dicembre · Salato o dolce
 
-La domenica dei piatti fatti in casa e un po' di allegria dello staff. 1 post carosello e 4-5 storie, 1 con un tuo video.
+La domenica della scelta più difficile e un po' di allegria dello staff. 1 post carosello e 5 storie, 1 con un tuo video.
 
 ## Il reel di Ugo e Cornelio (verso le 13:00)
 
@@ -29,23 +29,25 @@ Video creato con l'IA.
 
 ## Il post (verso le 18:30)
 
-Carosello di 3 immagini 1080 × 1350: `post-1.jpg` … `post-3.jpg`.
+Carosello di 4 foto 1080 × 1350: `post-1.jpg` … `post-4.jpg`.
 
-1. La ciambella rustica nello stampo, «Fatto da noi»
+1. La ciambella rustica nello stampo, «Salato o dolce?»
 2. I finocchi gratinati
-3. Grafica «Salata o dolce?»
+3. La sfoglia e la ciambella zuccherata (1c65b7ca)
+4. I maritozzi con la panna (a3c3000f)
 
 **Didascalia** (dimmi come la chiamate voi, «ciambella rustica» è il mio nome provvisorio):
 
 ```
-Fatto da noi. 🍅🫒
+Domenica: salato o dolce? 🍅🥐
 
-La ciambella rustica con pomodoro e olive, appena uscita dallo stampo, e i finocchi gratinati della tavola calda.
-Niente di confezionato: si prepara in cucina e va dritto al banco.
+Da una parte la ciambella rustica con pomodoro e olive e i finocchi gratinati della tavola calda.
+Dall'altra la sfoglia, la ciambella zuccherata e il maritozzo con la panna.
 
-Salato o dolce, la domenica? 👇
+Scegli la tua squadra: 1, 2, 3 o 4? 👇
+(Vale anche rispondere «tutti».)
 
-#dantescafe #marino #castelliromani #tavolacalda #fattoincasa #rustici #domenica #nettunense #barh24
+#dantescafe #marino #castelliromani #tavolacalda #maritozzo #rustici #domenica #nettunense #barh24
 ```
 
 ## Le storie (5)
@@ -53,12 +55,10 @@ Salato o dolce, la domenica? 👇
 | Ora | Cosa | Come |
 |---|---|---|
 | 9:30 | `storia-dehor.jpg` | Adesivo **Sondaggio** in alto a destra: «Lo so già 😎» / «Non lo so 👀» |
-| 12:30 | La foto del pranzo di oggi, se ne scatti una | Facoltativa: una teglia della tavola calda, con **Posizione** |
+| 12:30 | `storia-panini.jpg` (06c5ed23, i tramezzini grigliati con l'oliva) | Adesivo **Sondaggio**: «Uno, da bravo» / «Facciamo tre 😋» |
 | 16:00 | `storia-box-2027.jpg` | Adesivo **Domande** nello spazio vuoto: «Cosa vuoi trovare nel 2027?» |
 | 18:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «NUOVO POST 👀» |
 | 21:00 | **Video del ballo dello staff** (ea6595f0…) | Vedi sotto |
-
-Se non hai la foto del pranzo, le storie sono 4: va bene lo stesso.
 
 ### Come caricare il video
 
@@ -70,7 +70,7 @@ Se non hai la foto del pranzo, le storie sono 4: va bene lo stesso.
 
 ## Foto usate oggi
 
-9a202dc3 (ciambella nello stampo), 6f3d75dc (finocchi gratinati), IMG_4155 (il cancello del Dehor).
+9a202dc3 (ciambella nello stampo), 6f3d75dc (finocchi gratinati), 1c65b7ca (sfoglia e ciambella), a3c3000f (maritozzi), 06c5ed23 (tramezzini grigliati, tagliata: le bottiglie di vino restano fuori), IMG_4155 (il cancello del Dehor).
 
 ## Video che mi servirebbero
 
@@ -78,4 +78,4 @@ Se non hai la foto del pranzo, le storie sono 4: va bene lo stesso.
 
 ## Proposte fatte da me
 
-- Se vuoi più interazione, aggiungi alle 11:00 `giorno-03/proposte/questo-o-quello.jpg` (se non l'hai già pubblicata).
+- Se il video del ballo non si può pubblicare, usa alle 11:00 `giorno-03/proposte/questo-o-quello.jpg` (se non l'hai già pubblicata).

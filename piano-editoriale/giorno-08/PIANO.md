@@ -2,7 +2,7 @@
 
 Nota: mi avevi scritto «domenica 28», ma il 28 dicembre è **lunedì**. Ho preparato fino al 28 compreso.
 
-Un post utile, fatto da me, e si comincia a guardare a Capodanno. 1 post carosello e 5 storie, 2 con i tuoi video.
+Un post utile, fatto da me, e si comincia a guardare a Capodanno. 1 post carosello e 6 storie, 2 con i tuoi video.
 
 ## Il reel di Ugo e Cornelio (verso le 13:00)
 
@@ -59,12 +59,13 @@ Poi vieni a provare il nostro e dicci se li abbiamo rispettati tutti e tre.
 #dantescafe #marino #castelliromani #cappuccino #caffè #latteart #barista #colazione #barh24
 ```
 
-## Le storie (5)
+## Le storie (6)
 
 | Ora | Cosa | Come |
 |---|---|---|
 | 7:30 | `storia-tramezzini.jpg` (IMG_4145, ritagliata: la bottiglia di vino resta fuori) | Adesivo **Domande** in basso: «Il tuo tramezzino preferito?» |
 | 12:15 | `giorno-01/proposte/sondaggio-colazione-o-notte.jpg` (grafica fatta da me; saltala se l'hai già pubblicata) | Adesivo **Sondaggio** «☀️ Colazione all'alba» / «🌙 Caffè alle 3 di notte» |
+| 16:00 | `storia-tazza-cioccolata.jpg` (9cd1baf5, la cioccolata in tazza) | Adesivo **Slider emoji** 🍫 nello spazio in basso |
 | 18:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «Salvalo 📌» |
 | 19:30 | **Video IMG_4136** (la bottigliera di Natale) | Vedi sotto |
 | 21:30 | `feste/capodanno-conto-alla-rovescia-storia.jpg` («Mancano 4 giorni al 2027») | Adesivo **Conto alla rovescia** «Capodanno 2027», data 1 gennaio |

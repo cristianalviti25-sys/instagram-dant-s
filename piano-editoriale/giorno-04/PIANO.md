@@ -1,6 +1,6 @@
 # Giorno 4 · Giovedì 24 dicembre · La Vigilia
 
-Oggi si fanno gli auguri e si mostra la squadra. 1 post carosello e 4 storie.
+Oggi si fanno gli auguri e si mostra la squadra. 1 post carosello e 6 storie.
 
 **Aperti:** mi hai confermato che il 24 sera, il 25 e il 26 siete aperti, quindi ogni giorno c'è una storia che lo dice. Riportano tutti e due gli indirizzi: se uno dei due bar resta chiuso, dimmelo e lo tolgo.
 
@@ -52,17 +52,19 @@ Tagga chi passerà la Vigilia con te 👇
 #dantescafe #marino #castelliromani #barh24 #vigiliadinatale #buonavigilia #natale #buonefeste #staff
 ```
 
-## Le storie (4)
+## Le storie (6)
 
 | Ora | Cosa | Come |
 |---|---|---|
+| 7:30 | `storia-primo-caffe.jpg` (bd03622c, l'espresso) | Solo se la foto è vostra (sembra presa da internet). Adesivo **Sondaggio**: «Ne basta uno ☕» / «Almeno tre 😅» |
 | 10:30 | `storia-checklist-vigilia.jpg` (grafica fatta da me) | Adesivo **Slider emoji** 🎄 sotto «A che punto sei?» |
 | 12:05 | Il post appena pubblicato | «Aggiungi alla storia», scritta «NUOVO POST 👀» |
+| 16:00 | `storia-cioccolata.jpg` (804a18d2, la cioccolata nel bicchiere) | Adesivo **Sondaggio**: «Con panna 😍» / «Senza panna 🍫» |
 | 18:00 | `storia-aperti-vigilia.jpg` («Stasera siamo accesi») | Adesivo **Posizione** e musica natalizia |
 
 ## Video che mi servirebbero
 
-**Gli auguri della squadra**: tutto lo staff in fila dietro al bancone che dice insieme «Buone feste da Dantès!» e saluta. 5-8 secondi, verticale, telefono fermo all'altezza del viso, 1080p a 30 fps, audio originale (serve la voce). **Inquadratura:** controlla che dietro non si vedano gratta e vinci, Lotto o sigarette. Se arriva entro il 24 mattina, lo aggiungo come storia alle 19:00.
+**Gli auguri della squadra**: tutto lo staff in fila dietro al bancone che dice insieme «Buone feste da Dantès!» e saluta. 5-8 secondi, verticale, telefono fermo all'altezza del viso, 1080p a 30 fps, audio originale (serve la voce). **Inquadratura:** controlla che dietro non si vedano gratta e vinci, Lotto o sigarette. Se arriva entro il 24 mattina, lo metto al posto della storia delle 16:00 (il massimo è 6 al giorno).
 
 ## Proposte fatte da me
 

@@ -1,6 +1,6 @@
 # Giorno 6 · Sabato 26 dicembre · Santo Stefano
 
-Una sfida simpatica fra le due decorazioni all'esterno dei bar. 1 post carosello e 5 storie, 1 con un tuo video.
+Una sfida simpatica fra le due decorazioni all'esterno dei bar. 1 post carosello e 6 storie, 1 con un tuo video.
 
 ## Il reel di Ugo e Cornelio (verso le 13:00)
 
@@ -50,7 +50,7 @@ Chi si merita il caffè offerto? Vota 1 o 2 nei commenti 👇
 #dantescafe #marino #castelliromani #santostefano #babbonatale #natale #buonefeste #barh24 #appianuova
 ```
 
-## Le storie (5)
+## Le storie (6)
 
 | Ora | Cosa | Come |
 |---|---|---|
@@ -58,6 +58,7 @@ Chi si merita il caffè offerto? Vota 1 o 2 nei commenti 👇
 | 10:00 | `feste/santo-stefano-storia.jpg` | Adesivo **Sondaggio** nello spazio vuoto: «Ancora a tavola 🍽️» / «Divano e avanzi 🛋️» |
 | 12:30 | **Video dei contorni gratinati** (ff4d7dbc…, orizzontale) | Vedi sotto |
 | 18:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «Tu di che team sei? 👀» |
+| 19:30 | `storia-aperitivo.jpg` (04bf618d, due bicchieri con lime e menta) | Adesivo **Posizione** del bar. L'avviso «Bevi responsabilmente · Se guidi, non bere» è già scritto: non coprirlo e non aggiungere prezzi |
 | 21:00 | `storia-box-regalo.jpg` | Adesivo **Domande** nello spazio vuoto: «Il regalo più bello di quest'anno?» |
 
 ### Come caricare i video
