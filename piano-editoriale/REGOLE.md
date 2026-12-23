@@ -10,7 +10,8 @@ Quando il titolare chiede «piano di oggi» (o «prepara la giornata»), Claude 
 
 ## Materiale
 
-- **Foto:** quelle caricate in `foto-dal-telefono/`. Si scartano solo le copie identiche (`strumenti/doppioni.py`); le foto simili restano.
+- **Foto:** quelle caricate in `foto-dal-telefono/`. **Ogni foto e ogni video si usa una volta sola**, in un solo post o in una sola storia, mai di nuovo nei giorni dopo (nemmeno un altro pezzo dello stesso video). Fra scatti quasi uguali se ne usa uno solo. Prima di scegliere si guarda `FOTO-USATE.md` e dopo lo si aggiorna. Le copie identiche si trovano con `strumenti/doppioni.py`.
+- **Anche le grafiche e i sondaggi non si ripetono:** lo stesso augurio o la stessa domanda esce una volta sola.
 - Per ogni foto scelta Claude decide se va nel post o in una storia e se va ritoccata (taglio, luce, colori, testo sopra).
 - **Video:** li gestisce il titolare. A ogni piano Claude **chiede se servono video** e, per ognuno, spiega com'è il video ideale, così il titolare lo carica se ce l'ha:
   - cosa si vede e in quale bar;

@@ -2,7 +2,32 @@
 
 È mercoledì, il giorno della cucina romana a Via Nettunense. 1 post carosello e 6 storie, 3 con i tuoi video.
 
-**Reel di Ugo e Cornelio:** lo carichi tu verso le **13:00**.
+## Il reel di Ugo e Cornelio (verso le 13:00)
+
+Video: `reel/settimana-22-28/video/reel-23-carbonara.mp4` · copertina: `reel/settimana-22-28/copertine/reel-23-carbonara.jpg`. Lo carichi tu, senza musica aggiunta.
+
+**Luogo:** Marino.
+
+**Didascalia:**
+
+```
+Carbonara con la panna? Ugo è svenuto. 🍝😵
+
+È mercoledì, si cucina romano, e Cornelio voleva farla «cremosa». Per fortuna c'era il pecorino per farlo rinvenire.
+La cremina viene dalla tecnica, non dalla panna:
+1️⃣ guanciale senza olio, finché è croccante (il grasso non si butta)
+2️⃣ tuorli, pecorino romano e tanto pepe
+3️⃣ fuoco spento: pasta nel guanciale, poi le uova e un goccio d'acqua di cottura
+
+A fuoco alto? Viene una frittata di spaghetti. Compatta come una legione. 🛡️
+
+Il mercoledì la cucina romana è alla tavola calda di Dantès, Via Nettunense km 1. Senza panna. Giurato.
+
+Tagga chi ci mette la panna 👇
+
+Video creato con l'IA.
+#dantescafe #ugoecornelio #marino #castelliromani #carbonara #cucinaromana #tavolacalda #mercoledìromano #barh24 #cartoni
+```
 
 ## Il post (verso le 18:30)
 
@@ -58,6 +83,3 @@ Chi viene a pranzo? 👇
 
 **Lo stinco che esce dal forno** (Via Nettunense): la teglia che viene tirata fuori e lo stinco messo nel piatto con le patate. 10-15 secondi, verticale, telefono fermo all'altezza del piatto, 1080p a 30 fps. L'audio originale (lo sfrigolio) va benissimo. Lo userei per un reel o per il prossimo mercoledì.
 
-## Proposte fatte da me
-
-- `proposte/questo-o-quello.jpg`: tre domande «Cornetto vuoto vs ripieno», «Caffè vs cappuccino», «Dolce vs salato». Metti un **Sondaggio** sotto ciascuna riga (3 adesivi). Va bene in qualsiasi giorno, anche al posto della storia delle 8:00.

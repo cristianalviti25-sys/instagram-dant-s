@@ -1,10 +1,31 @@
 # Giorno 4 · Giovedì 24 dicembre · La Vigilia
 
-Oggi si fanno gli auguri e si mostra la squadra. 1 post carosello e 6 storie, 1 con un tuo video.
-
-**Reel di Ugo e Cornelio:** lo carichi tu verso le **13:00**.
+Oggi si fanno gli auguri e si mostra la squadra. 1 post carosello e 4 storie.
 
 **Aperti:** mi hai confermato che il 24 sera, il 25 e il 26 siete aperti, quindi ogni giorno c'è una storia che lo dice. Riportano tutti e due gli indirizzi: se uno dei due bar resta chiuso, dimmelo e lo tolgo.
+
+## Il reel di Ugo e Cornelio (verso le 13:00)
+
+Video: `reel/settimana-22-28/video/reel-24-chi-entra-alle-tre.mp4` · copertina: `reel/settimana-22-28/copertine/reel-24-chi-entra-alle-tre.jpg`. Lo carichi tu, senza musica aggiunta.
+
+**Luogo:** Marino.
+
+**Didascalia:**
+
+```
+Sono le tre di notte. La porta si apre. E un cornetto ha paura. 🌙🥐
+
+Cornelio era pronto a difendersi con due grissini… ma era zia Maritozza, appena uscita dal forno: la notte prima della Vigilia si impasta fino all'alba.
+Ugo aveva già pronto il suo caffè: ristretto, zucchero di canna. Come tutte le notti di dicembre, alle tre e cinque.
+
+I vampiri non esistono. Esistono i fornai, gli infermieri, i camionisti: quelli che tengono accesa la notte. ✨
+Per loro da Dantès la luce è sempre accesa. Anche stanotte, anche la Vigilia: Via Appia Nuova km 19,700 e Via Nettunense km 1.
+
+Tagga chi lavora quando gli altri dormono 👇
+
+Video creato con l'IA.
+#dantescafe #ugoecornelio #marino #castelliromani #barh24 #turnodinotte #vigiliadinatale #apertih24 #caffè #cartoni
+```
 
 ## Il post (verso le 12:00)
 
@@ -14,7 +35,7 @@ Carosello di 3 immagini 1080 × 1350:
 
 1. `post-1-buona-vigilia.jpg`: la grafica «Buona Vigilia» con le lucine
 2. `post-2.jpg`: il selfie dei due colleghi con la felpa Dantès (ho ribaltato la foto, ora la scritta si legge dritta)
-3. `post-3.jpg`: i due ragazzi al bancone (IMG_4153)
+3. `post-3.jpg`: i tre ragazzi dello staff (b9204848), scontornati: dietro c'erano gratta e vinci, Lotto e sigarette, ora non si vedono più
 
 **Luogo:** Marino.
 
@@ -31,32 +52,17 @@ Tagga chi passerà la Vigilia con te 👇
 #dantescafe #marino #castelliromani #barh24 #vigiliadinatale #buonavigilia #natale #buonefeste #staff
 ```
 
-## Le storie (6)
+## Le storie (4)
 
 | Ora | Cosa | Come |
 |---|---|---|
-| 7:30 | `storia-cornetti.jpg` (aa8ec85c, cornetti ripieni) | Adesivo **Sondaggio**: «Crema 🍮» / «Cioccolato 🍫» |
 | 10:30 | `storia-checklist-vigilia.jpg` (grafica fatta da me) | Adesivo **Slider emoji** 🎄 sotto «A che punto sei?» |
 | 12:05 | Il post appena pubblicato | «Aggiungi alla storia», scritta «NUOVO POST 👀» |
-| 16:00 | **Video IMG_4143** (la sala con l'albero) | Vedi sotto |
 | 18:00 | `storia-aperti-vigilia.jpg` («Stasera siamo accesi») | Adesivo **Posizione** e musica natalizia |
-| 19:00 | `feste/buona-vigilia-storia.jpg` | Musica natalizia. Nessun adesivo: è un augurio |
-
-### Come caricare il video
-
-**16:00 · IMG_4143, la sala con l'albero**
-- Storia → video intero (8 secondi).
-- **Audio:** l'originale è quasi muto: metti una musica natalizia lenta (cerca «Christmas jazz»).
-- **Testo** in alto: `Al caldo, con l'albero acceso 🎄`.
-- **Adesivo Posizione** del bar.
-
-## Contenuto delle feste: storia o post?
-
-La Vigilia c'è in tutti e due i formati: il **post** (`post-1-buona-vigilia.jpg`, prima immagine del carosello) e la **storia** (`feste/buona-vigilia-storia.jpg`). Se preferisci un post solo con lo staff, togli la prima immagine e pubblica la grafica solo come storia.
 
 ## Video che mi servirebbero
 
-**Gli auguri della squadra**: tutto lo staff in fila dietro al bancone che dice insieme «Buone feste da Dantès!» e saluta. 5-8 secondi, verticale, telefono fermo all'altezza del viso, 1080p a 30 fps, audio originale (serve la voce). **Inquadratura:** controlla che dietro non si vedano gratta e vinci, Lotto o sigarette. Se arriva entro il 24 mattina, lo metto al posto della storia delle 19:00.
+**Gli auguri della squadra**: tutto lo staff in fila dietro al bancone che dice insieme «Buone feste da Dantès!» e saluta. 5-8 secondi, verticale, telefono fermo all'altezza del viso, 1080p a 30 fps, audio originale (serve la voce). **Inquadratura:** controlla che dietro non si vedano gratta e vinci, Lotto o sigarette. Se arriva entro il 24 mattina, lo aggiungo come storia alle 19:00.
 
 ## Proposte fatte da me
 

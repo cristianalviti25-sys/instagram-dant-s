@@ -4,7 +4,33 @@ Nota: mi avevi scritto «domenica 28», ma il 28 dicembre è **lunedì**. Ho pre
 
 Un post utile, fatto da me, e si comincia a guardare a Capodanno. 1 post carosello e 5 storie, 2 con i tuoi video.
 
-**Reel di Ugo e Cornelio:** lo carichi tu verso le **13:00**.
+## Il reel di Ugo e Cornelio (verso le 13:00)
+
+Video: `reel/settimana-22-28/video/reel-28-cose-alle-tre.mp4` · copertina: `reel/settimana-22-28/copertine/reel-28-cose-alle-tre.jpg`. Lo carichi tu, senza musica aggiunta.
+
+**Luogo:** Marino.
+
+**Didascalia:**
+
+```
+Cose che senti solo in un bar aperto alle tre di notte. 🌙☕
+
+Cornelio ha preso appunti come un cronista:
+1️⃣ «Siete aperti?» Sì. Da sempre.
+2️⃣ «Un caffè, ma leggero, che poi devo dormire.»
+3️⃣ «Il solito.» Detto da uno che hai visto una volta sola.
+4️⃣ «Colazione o cena?» Tutte e due.
+5️⃣ «Grazie che ci siete.» Quella la senti più di tutte. ❤️
+
+E all'alba? «Buongiorno.» E si ricomincia.
+
+Da Dantès, giorno e notte, in Via Appia Nuova km 19,700 e Via Nettunense km 1. Quando gli altri chiudono, noi accendiamo le luci. ✨
+
+Qual è la frase che dici tu alle tre? 👇
+
+Video creato con l'IA.
+#dantescafe #ugoecornelio #marino #castelliromani #barh24 #apertih24 #notte #caffè #baristalife #cartoni
+```
 
 ## Il post (verso le 18:30)
 
@@ -38,7 +64,7 @@ Poi vieni a provare il nostro e dicci se li abbiamo rispettati tutti e tre.
 | Ora | Cosa | Come |
 |---|---|---|
 | 7:30 | `storia-tramezzini.jpg` (IMG_4145, ritagliata: la bottiglia di vino resta fuori) | Adesivo **Domande** in basso: «Il tuo tramezzino preferito?» |
-| 12:15 | `giorno-01/proposte/sondaggio-colazione-o-notte.jpg` (grafica fatta da me) | Adesivo **Sondaggio** «☀️ Colazione all'alba» / «🌙 Caffè alle 3 di notte» |
+| 12:15 | `giorno-01/proposte/sondaggio-colazione-o-notte.jpg` (grafica fatta da me; saltala se l'hai già pubblicata) | Adesivo **Sondaggio** «☀️ Colazione all'alba» / «🌙 Caffè alle 3 di notte» |
 | 18:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «Salvalo 📌» |
 | 19:30 | **Video IMG_4136** (la bottigliera di Natale) | Vedi sotto |
 | 21:30 | `feste/capodanno-conto-alla-rovescia-storia.jpg` («Mancano 4 giorni al 2027») | Adesivo **Conto alla rovescia** «Capodanno 2027», data 1 gennaio |
@@ -53,10 +79,6 @@ Poi vieni a provare il nostro e dicci se li abbiamo rispettati tutti e tre.
 - Niente prezzi né promozioni sugli alcolici nella storia.
 
 IMG_4154 (bancone con bottiglia di vino) resta per un'altra sera, sempre con lo stesso avviso.
-
-## Contenuto delle feste: storia o post?
-
-Il conto alla rovescia a Capodanno è pronto in tutti e due i formati: la **storia** `feste/capodanno-conto-alla-rovescia-storia.jpg` (nel piano) e il **post** `feste/capodanno-conto-alla-rovescia-post.jpg`. Valgono solo se pubblicati il 28 (mancano 4 giorni).
 
 ## Video che mi servirebbero
 

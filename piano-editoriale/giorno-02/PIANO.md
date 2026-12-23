@@ -2,7 +2,33 @@
 
 Oggi parliamo della cosa per cui si entra da Dantès la mattina: cornetti e caffè. 1 post carosello e 5 storie, 2 con i tuoi video.
 
-**Reel di Ugo e Cornelio:** lo carichi tu verso le **13:00**.
+## Il reel di Ugo e Cornelio (verso le 13:00)
+
+Video: `reel/settimana-22-28/video/reel-22-zucchero.mp4` · copertina: `reel/settimana-22-28/copertine/reel-22-zucchero.jpg`. Lo carichi tu, senza musica aggiunta.
+
+**Luogo:** Marino.
+
+**Didascalia:**
+
+```
+Vuoi sapere se un bar fa un buon caffè? Guarda lo zucchero. ☕
+
+Cornelio ha fatto un caffè in tre secondi (record dell'Impero) e lo zucchero è affondato subito: niente crema.
+La prova di Ugo:
+1️⃣ 7 grammi, macinati al momento e pressati dritti
+2️⃣ 25 secondi, che scenda lento come il miele
+3️⃣ la crema regge lo zucchero qualche secondo e, aperta col cucchiaino, si richiude da sola
+
+Non è magia. È pazienza. ⏱️
+
+La prova dello zucchero falla da Dantès, a qualsiasi ora: Via Appia Nuova km 19,700 e Via Nettunense km 1.
+
+Salvalo e provalo al prossimo caffè 📌
+Il tuo caffè di stamattina avrebbe passato la prova? 👇
+
+Video creato con l'IA.
+#dantescafe #ugoecornelio #marino #castelliromani #barh24 #caffè #espresso #cremadelcaffè #baristalife #cartoni
+```
 
 ## Il post (verso le 18:30)
 

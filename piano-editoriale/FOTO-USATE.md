@@ -1,0 +1,25 @@
+# Foto e video già usati
+
+Ogni foto e ogni video si usa **una volta sola**. Unica eccezione voluta: gli alberi di Natale, insieme nel post del 25.
+
+| Giorno | Foto | Video |
+|---|---|---|
+| Lun 21 | IMG_4149, b00ab73d, 4f536320, 21846507, 5a9f1e3c, IMG_4153 | — |
+| Mar 22 | c8c4925b, d29d8682, IMG_4147, IMG_4133 | IMG_4134, IMG_4130 |
+| Mer 23 | cb5274ab, 982cad12, 1ef1ae03, d4899b54 | video lungo della tavola calda (5060c869), IMG_4144 |
+| Gio 24 | cbc9173f, b9204848 (scontornata) | — |
+| Ven 25 | IMG_4142, IMG_4133 (i due alberi) | IMG_4143 |
+| Sab 26 | IMG_4132, IMG_4156 (ritagliate) | contorni gratinati (ff4d7dbc) |
+| Dom 27 | 9a202dc3, 6f3d75dc, IMG_4155 | ballo dello staff (ea6595f0) |
+| Lun 28 | IMG_4145 | IMG_4136 |
+
+## Ancora liberi
+
+- **Con l'avviso alcol:** foto IMG_4135, IMG_4140, IMG_4152; video IMG_4154.
+- **Video IMG_4137:** esterno, ultima scelta.
+
+## Da non usare
+
+- **Quasi uguali a foto già uscite:** aa8ec85c (come c8c4925b), IMG_4148, IMG_4150, IMG_4151 (come IMG_4149).
+- **Tabacchi in vista:** IMG_4141, IMG_4131.
+- **Da chiarire:** 8ff447e3 (la tavolata in trattoria).
