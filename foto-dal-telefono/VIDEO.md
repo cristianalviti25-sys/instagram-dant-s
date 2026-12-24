@@ -14,3 +14,5 @@ I video li pubblica il titolare dal telefono, con l'originale. Qui c'è solo la 
 | IMG_4136 | 8,9 s | verticale | La bottigliera decorata per Natale | Storia serale o del weekend | Alcol: stesso avviso |
 | IMG_4137 | 8,1 s | **orizzontale** | Panoramica esterna: distributore, gazebo e strada (Via Nettunense) | Solo come sfondo di una storia «Dove siamo» | Orizzontale e poco Dantès: ultima scelta |
 | Ballo dello staff (ea6595f0…) | 6,7 s | verticale | Lo staff che balla dietro al bancone | Storia o reel divertente, consenso dello staff dato | Sullo sfondo gratta e vinci e schermo del Lotto: zoom sulle persone. Arrivato compresso |
+| Tavola calda del 24 dicembre (f062760d…) | 40 s | verticale | Tutto il banco di Via Nettunense: gamberoni, insalate di mare, secondi, primi, contorni | Usato nella storia del 24, secondi 0-15 | Arrivato compresso: usare l'originale |
+| Gamberoni del 24 dicembre (c087ea18…) | 2 s | **orizzontale** | Il piatto di gamberoni | Non serve: uguale alla foto 602757e5 | Troppo corto |

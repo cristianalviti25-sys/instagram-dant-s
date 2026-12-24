@@ -7,7 +7,7 @@ Fino a domenica 20 non si pubblica nulla: si raccolgono i follower col passaparo
 | Lun 21 | `giorno-01` | Lancio: «Siamo accesi», 5 grafiche (18:30) | 6 | — | 13:00 |
 | Mar 22 | `giorno-02` | La colazione, 4 immagini (18:30) | 5 | IMG_4134, IMG_4130 | 13:00 |
 | Mer 23 | `giorno-03` | 3 segreti del cappuccino, 5 grafiche (18:30) | 6 | video lungo tavola calda 0-15 s, IMG_4144 | 13:00 |
-| Gio 24 · Vigilia | `giorno-04` | Buona Vigilia + lo staff, 3 immagini (12:00) | 6 | — | 13:00 |
+| Gio 24 · Vigilia | `giorno-04` | Vigilia di pesce alla tavola calda, 3 foto (12:45) | 5 | video di oggi della tavola calda, 0-15 s | 12:05 |
 | Ven 25 · Natale | `giorno-05` | Buon Natale + i due alberi, 3 immagini (10:00) | 4 | IMG_4143 | 17:00 |
 | Sab 26 · Santo Stefano | `giorno-06` | Team pinguino o Babbo Natale, 3 immagini (18:30) | 6 | contorni gratinati | 13:00 |
 | Dom 27 | `giorno-07` | Salato o dolce?, 4 foto (18:30) | 5 | ballo dello staff (solo se si tolgono gratta e vinci e Lotto) | 13:00 |

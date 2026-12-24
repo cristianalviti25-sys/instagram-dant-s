@@ -18,10 +18,10 @@ Sono i cerchi sotto la bio: chi apre il profilo li tocca per primi. Sette in tut
 
 Sono storie già nel calendario: si pubblicano una volta e poi si aggiungono all'evidenza. Non serve ripubblicarle.
 
-- **Famiglia Dantès:** «La squadra è in turno» (21), `storia-famiglia-dantes.jpg` (24, ore 12:15), `storia-entra-in-famiglia.jpg` (27, ore 19:30), video del ballo dello staff (27). Dal 29: i tre abbracciati di spalle, con lo sfondo tolto, e le foto dei clienti.
+- **Famiglia Dantès:** «La squadra è in turno» (21), `storia-famiglia-dantes.jpg` (24, ore 15:30), `storia-entra-in-famiglia.jpg` (27, ore 19:30), video del ballo dello staff (27). Dal 29: i tre abbracciati di spalle, con lo sfondo tolto, e le foto dei clienti.
 - **Dove siamo:** `storia-via-appia.jpg` e `storia-via-nettunense.jpg` (25, ore 11:00 e 11:05), il dehor (27).
-- **Colazione:** cappuccino con l'albero (21), vetrina (22), sfoglie (23), primo caffè e cioccolata (24), tazza di cioccolata (28).
-- **Tavola calda:** «A pranzo si mangia così» (21), video del banco (22), mercoledì romano e video lungo (23), contorni (26), panini (27), tramezzini (28).
+- **Colazione:** cappuccino con l'albero (21), vetrina (22), sfoglie (23), tazza di cioccolata (28).
+- **Tavola calda:** «A pranzo si mangia così» (21), video del banco (22), mercoledì romano e video lungo (23), video della Vigilia e couscous o risotto (24), contorni (26), panini (27), tramezzini (28).
 - **Natale:** buongiorno con l'albero (22), aperti alla Vigilia (24), aperti a Natale e video della sala (25), aperti a Santo Stefano (26). **Toglila dopo il 6 gennaio.**
 - **Aperitivo:** buffet (23), aperitivo di Santo Stefano (26), bottigliera (28). Se si vede l'alcol, scrivi «Bevi responsabilmente · Se guidi, non bere».
 - **Ugo e Cornelio:** condividi un reel nella storia, uno al giorno e solo quando le storie sono meno di 6, poi aggiungilo qui.
