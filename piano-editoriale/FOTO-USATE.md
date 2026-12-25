@@ -27,6 +27,14 @@ Quelle mandate il 24 dicembre, in `foto-dal-telefono/2026-12-24/` (tavola calda 
 - **5640f010:** tortellini con piselli e funghi. Adatta alla copertina di un post.
 - **e6ac7b9e:** polpette in salsa e arrosto ripieno.
 
+Dolci e colazione, mandate il 25 dicembre, in `foto-dal-telefono/2026-12-25/`:
+
+- **1d2fb975:** ciambellone con gocce di cioccolato, primo piano. Verticale, adatta a una storia o alla copertina di un post.
+- **1c08653a:** la vetrina con ciambelle, bomboloni farciti e cornetti. Tagliare la parte alta (riflessi e scaffali).
+- **c1dd7ace:** dolci a strisce di cioccolato, fette di cheesecake ai frutti rossi, maritozzi e babà. Adatta alla copertina di un post.
+- **9955512a:** sfoglie con crema e frutti rossi, trecce con le noci. Tagliare in basso a destra (pavimento).
+- **2108d517:** ventagli di sfoglia con zucchero a velo, babà, cheesecake e biscotti. **Tagliare la parte alta:** la decorazione è autunnale, con zucche e foglie.
+
 Tolte dal piano del 24, con le grafiche già pronte in `prossima-settimana/`:
 
 - **cbc9173f** (selfie dei due colleghi) e **b9204848** (i tre dello staff, scontornati): togliere il numero di pagina e le lucine se escono dopo le feste.
