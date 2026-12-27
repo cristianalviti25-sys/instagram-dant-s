@@ -10,9 +10,15 @@ Quando il titolare dice «prepara la settimana», Claude fa **tutto questo da so
 2. **Reel di Ugo e Cornelio, uno al giorno:** scenette nuove, mai già registrate (guardare i `COPIONI.md` in `reel/settimana-*`), voci con ElevenLabs via MCP (consenso ai crediti già dato; mai rilanciare una voce già generata), animazione con `reel/cartone/`, montaggio, **copertina** e didascalia. Tutto in `reel/settimana-GG-GG/`.
 3. **Storie in evidenza:** aggiorna `storie-in-evidenza/PIANO.md` e scrive cosa mettere in ogni cerchio.
 4. **App (artifact «Plancia personale»):** pubblica lì tutta la settimana, ordinata per giorno: foto e video da scaricare, didascalie da copiare, reel con la copertina accanto, evidenze. Strumenti in `strumenti/app/` (`calendario.py`, `file.py`, `evidenze.py`). Le spunte già messe non si toccano.
+   - **Settimana nuova, app pulita:** si tolgono dall'app tutte le foto e tutti i video della settimana precedente (restano nel repository), poi si caricano i nuovi.
+   - **Sempre massima qualità:** foto e video originali, mai copie leggere. Solo se un reel supera i 32 MB per file si ricodifica senza perdita visibile (lo fa `file.py`).
 5. **Consegna:** commit e push, poi un messaggio breve con cosa è pronto, cosa avanza e le poche cose da confermare.
 
-I limiti di legge e di buon senso restano: niente tabacchi e slot, alcol sempre con l'avviso, clienti solo con il consenso oppure con il volto oscurato (`strumenti/oscura_volti.py`).
+**Tabacchi nelle foto:** se la foto è bella si mette nel piano e nell'app lo stesso, segnalandolo: ci pensa il titolare a non farli vedere quando pubblica.
+
+**Stesse persone, stesso giorno:** foto della stessa serata o delle stesse persone non si mettono in giorni diversi.
+
+I limiti di legge e di buon senso restano: alcol sempre con l'avviso, clienti solo con il consenso oppure con il volto oscurato (`strumenti/oscura_volti.py`).
 
 ## Limiti
 

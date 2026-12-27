@@ -1,6 +1,6 @@
 # Giorno 9 · Martedì 29 dicembre · La colazione
 
-Si parla di cornetti dalla mattina alla sera. 1 post carosello e 5 storie, 1 con il tuo video.
+Si parla di cornetti dalla mattina alla sera. 1 post carosello e 6 storie, 1 con il tuo video.
 
 ## Il reel di Ugo e Cornelio (verso le 13:00)
 
@@ -50,7 +50,7 @@ Se potessi sceglierne uno solo? 👇
 #dantescafe #marino #castelliromani #colazione #bomboloni #ciambelle #cornetteria #dolci #barh24 #appianuova
 ```
 
-## Le storie (5)
+## Le storie (6)
 
 | Ora | Cosa | Come |
 |---|---|---|
@@ -59,6 +59,7 @@ Se potessi sceglierne uno solo? 👇
 | 13:05 | Il reel di Ugo e Cornelio appena pubblicato | «Aggiungi alla storia». Poi salvala nell'evidenza **Ugo e Cornelio** |
 | 18:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «Quale prendi? 👀» |
 | 21:00 | `storia-quattro-amiche.jpg` «Le quattro amiche» (dff980dc, le ragazze hanno dato il consenso) | Tagga le ragazze se vogliono. Adesivo **Posizione** Marino. Poi salvala nell'evidenza **Famiglia Dantès** |
+| 21:05 | `storia-cin-cin.jpg` «Cin cin, ragazze!» (ad771d64, stesse ragazze, consenso dato) | Subito dopo la precedente. L'avviso «Bevi responsabilmente» è già scritto: non coprirlo e non aggiungere prezzi. Poi salvala nell'evidenza **Aperitivo** |
 
 ### Come caricare i video
 

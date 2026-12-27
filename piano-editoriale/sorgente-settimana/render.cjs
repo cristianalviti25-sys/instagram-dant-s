@@ -15,7 +15,7 @@ const path = require("path");
     for (const [id, name] of items) {
       const out = path.join(__dirname, "..", name + ".jpg");
       require("fs").mkdirSync(path.dirname(out), { recursive: true });
-      await page.locator("#" + id).screenshot({ path: out, type: "jpeg", quality: 92 });
+      await page.locator("#" + id).screenshot({ path: out, type: "jpeg", quality: 96 });
       console.log(out);
     }
   }

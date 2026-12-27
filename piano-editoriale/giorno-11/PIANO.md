@@ -27,22 +27,20 @@ Video creato con l'IA.
 
 ## Il post (verso le 17:30)
 
-Carosello di 2 immagini 1080 × 1350: `post-1.jpg` … `post-2.jpg`. Grafica «Ciao 2026, buon 2027» e la foto delle due ragazze con il cocktail (ad771d64, consenso dato). L'avviso «Bevi responsabilmente» è già scritto sulla foto: non toglierlo. Chi si vede dietro è sfocata.
+Carosello di 2 immagini 1080 × 1350: `post-1.jpg` … `post-2.jpg`. Grafica «Ciao 2026, buon 2027» e la fila alla cassa (e9e73e24): foto a tutta larghezza, volti dei clienti oscurati, titolo in basso sopra il banco dei tabacchi. **Prima di pubblicare** il titolare controlla che non si veda nulla dei tabacchi.
 
 **Luogo:** Marino.
 
 **Didascalia:**
 
 ```
-Ciao 2026. Buon 2027! 🥂
+Ciao 2026. Buon 2027! ✨
 
-Grazie a chi è passato all'alba, a chi è passato alle tre di notte e a chi ormai entra e dice solo «il solito».
+Grazie a chi è passato all'alba, a chi è passato alle tre di notte e a chi ormai entra e dice solo «il solito». E a chi ha fatto la fila sorridendo. ❤️
 
 L'anno nuovo comincia come è finito questo: con la luce accesa.
 
-Tagga la persona con cui brindi stasera 👇
-
-Bevi responsabilmente. Se guidi, non bere.
+Tagga la persona con cui hai preso più caffè quest'anno 👇
 
 #dantescafe #marino #castelliromani #capodanno #sansilvestro #buon2027 #buonanno #barh24
 ```

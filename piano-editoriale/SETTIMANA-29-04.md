@@ -1,10 +1,10 @@
 # Settimana 29 dicembre - 4 gennaio
 
-Ogni giorno: 1 post, 1 reel di Ugo e Cornelio (con la sua copertina) e 4-5 storie. Ogni cartella ha `PIANO.md` (orari, didascalie, adesivi, come caricare i video) e le immagini pronte.
+Ogni giorno: 1 post, 1 reel di Ugo e Cornelio (con la sua copertina) e 4-6 storie. Ogni cartella ha `PIANO.md` (orari, didascalie, adesivi, come caricare i video) e le immagini pronte.
 
 | Giorno | Cartella | Post | Storie | Video tuoi da caricare | Reel Ugo e Cornelio |
 |---|---|---|---|---|---|
-| Mar 29 | `giorno-09` | La vetrina delle coccole, 3 foto (18:30) | 5 | vetrina dei cornetti 0-15 s | 13:00 |
+| Mar 29 | `giorno-09` | La vetrina delle coccole, 3 foto (18:30) | 6 | vetrina dei cornetti 0-15 s | 13:00 |
 | Mer 30 | `giorno-10` | Tavola calda, 3 foto (12:00) | 5 | — | 13:00 |
 | Gio 31 · San Silvestro | `giorno-11` | Ciao 2026, buon 2027, 2 immagini (17:30) | 5 | — | 13:00 |
 | Ven 1 · Capodanno | `giorno-12` | Il primo caffè del 2027, 2 foto (10:30) | 5 | — | 13:00 |
