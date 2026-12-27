@@ -2,11 +2,23 @@
 
 Quando il titolare chiede «piano di oggi» (o «prepara la giornata»), Claude segue queste regole.
 
+## Prepara la settimana (regola permanente del titolare, 27 dicembre 2026)
+
+Quando il titolare dice «prepara la settimana», Claude fa **tutto questo da solo, senza chiedere conferme**:
+
+1. **Foto e video:** sceglie fra il materiale nuovo e quello tenuto da parte (`FOTO-USATE.md`), prepara le grafiche e scrive un `giorno-NN/PIANO.md` al giorno con orari e didascalie, più `SETTIMANA-GG-GG.md`. Non serve usare tutto: **quello che avanza passa alla settimana dopo**.
+2. **Reel di Ugo e Cornelio, uno al giorno:** scenette nuove, mai già registrate (guardare i `COPIONI.md` in `reel/settimana-*`), voci con ElevenLabs via MCP (consenso ai crediti già dato; mai rilanciare una voce già generata), animazione con `reel/cartone/`, montaggio, **copertina** e didascalia. Tutto in `reel/settimana-GG-GG/`.
+3. **Storie in evidenza:** aggiorna `storie-in-evidenza/PIANO.md` e scrive cosa mettere in ogni cerchio.
+4. **App (artifact «Plancia personale»):** pubblica lì tutta la settimana, ordinata per giorno: foto e video da scaricare, didascalie da copiare, reel con la copertina accanto, evidenze. Strumenti in `strumenti/app/` (`calendario.py`, `file.py`, `evidenze.py`). Le spunte già messe non si toccano.
+5. **Consegna:** commit e push, poi un messaggio breve con cosa è pronto, cosa avanza e le poche cose da confermare.
+
+I limiti di legge e di buon senso restano: niente tabacchi e slot, alcol sempre con l'avviso, clienti solo con il consenso oppure con il volto oscurato (`strumenti/oscura_volti.py`).
+
 ## Limiti
 
 - **Post:** al massimo 1 al giorno (va bene anche un carosello).
 - **Storie:** da 3 a 6 al giorno.
-- **Reel:** 1 al giorno della serie di Ugo e Cornelio, lo carica il titolare. Claude non li mette nel piano.
+- **Reel:** 1 al giorno della serie di Ugo e Cornelio, lo prepara Claude (video, copertina e didascalia) e lo carica il titolare. È nel piano e nell'app.
 
 ## Materiale
 

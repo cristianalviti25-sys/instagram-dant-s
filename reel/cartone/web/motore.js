@@ -61,7 +61,7 @@ function renderFrame(f) {
   c.setTransform(1, 0, 0, 1, 0, 0); c.filter = "none"; c.globalAlpha = 1;
   c.fillStyle = "#0b0810"; c.fillRect(0, 0, W, H);
   if (shot.insert) {
-    shot.insert(c, t, (t - shot.t));
+    c.save(); shot.insert(c, t, (t - shot.t)); c.restore(); c.setTransform(1, 0, 0, 1, 0, 0);
   } else {
     // parete (sfocata nei primi piani)
     bgc.setTransform(1, 0, 0, 1, 0, 0); bgc.clearRect(0, 0, W, H); bgc.save(); applyCam(bgc, cam); drawBack(bgc, t); if (STORY.back) STORY.back(bgc, t); bgc.restore();

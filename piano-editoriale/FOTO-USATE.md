@@ -12,48 +12,24 @@ Ogni foto e ogni video si usa **una volta sola**. Unica eccezione voluta: gli al
 | Sab 26 | IMG_4132, IMG_4156 (ritagliate), 04bf618d (lime e menta, con avviso alcol) | contorni gratinati (ff4d7dbc) |
 | Dom 27 | 9a202dc3, 6f3d75dc, 1c65b7ca, a3c3000f, 06c5ed23, IMG_4155 | ballo dello staff (ea6595f0) |
 | Lun 28 | cb5274ab, 982cad12, 1ef1ae03 (stinco), IMG_4145, 9cd1baf5 (cioccolata in tazza) | IMG_4136 |
+| Mar 29 | 1c08653a, 9955512a, 1d2fb975 (dolci), dff980dc (quattro amiche, consenso dato) | vetrina dei cornetti (7ac0392b) |
+| Mer 30 | 5640f010, 2fd75894, e6ac7b9e (tavola calda), bd03622c (espresso) | — |
+| Gio 31 | ad771d64 (cocktail, consenso dato, avviso alcol), 50288cba (bancone, volti oscurati) | — |
+| Ven 1 gen | 190720a9, 40b025a8 (caffè decorati) | — |
+| Sab 2 gen | f971575f, b9204848 (scontornate), cbc9173f (selfie) | IMG_4154 |
+| Dom 3 gen | c1dd7ace, 2108d517 (dolci), 804a18d2 (cioccolata) | — |
+| Lun 4 gen | e3e8122f, a9ffbdcc (pizza) | — |
 
-## Tenute per la prossima settimana (dal 29 dicembre)
+Reel, copertine e grafiche non si ripetono: i titoli già usciti sono nei `COPIONI.md` di `reel/settimana-*`.
 
-Non usarle prima. Quelle mandate il 23 dicembre, in `foto-dal-telefono/2026-12-23/`:
+## Avanza per la settimana dal 5 gennaio
 
-- **e3e8122f:** la pizza alta in teglia con pomodoro, mozzarella e basilico, vista di lato. Orizzontale: va ritagliata. Adatta alla copertina di un post.
-- **a9ffbdcc:** pizza rossa sottile e fritti sul banco, con l'albero sullo sfondo. Tagliare in alto a destra il distributore e il cliente seduto. Se l'albero resta visibile, usarla entro il 6 gennaio.
-- **f971575f:** tre dello staff abbracciati di spalle con la felpa Dantès. **Non pubblicarla intera:** sullo sfondo si vedono sigarette, gratta e vinci e lo schermo del Lotto, a destra due clienti riconoscibili, a sinistra gli alcolici. Va scontornata su sfondo Dantès, come b9204848.
-
-Quelle mandate il 24 dicembre, in `foto-dal-telefono/2026-12-24/` (tavola calda di Via Nettunense):
-
-- **2fd75894:** la teglia gratinata dorata. **Tagliare la parte alta:** dietro ci sono dei bambini al tavolo.
-- **5640f010:** tortellini con piselli e funghi. Adatta alla copertina di un post.
-- **e6ac7b9e:** polpette in salsa e arrosto ripieno.
-
-Dolci e colazione, mandate il 25 dicembre, in `foto-dal-telefono/2026-12-25/`:
-
-- **1d2fb975:** ciambellone con gocce di cioccolato, primo piano. Verticale, adatta a una storia o alla copertina di un post.
-- **1c08653a:** la vetrina con ciambelle, bomboloni farciti e cornetti. Tagliare la parte alta (riflessi e scaffali).
-- **c1dd7ace:** dolci a strisce di cioccolato, fette di cheesecake ai frutti rossi, maritozzi e babà. Adatta alla copertina di un post.
-- **9955512a:** sfoglie con crema e frutti rossi, trecce con le noci. Tagliare in basso a destra (pavimento).
-- **2108d517:** ventagli di sfoglia con zucchero a velo, babà, cheesecake e biscotti. **Tagliare la parte alta:** la decorazione è autunnale, con zucche e foglie.
-
-Mandate il 27 dicembre, in `foto-dal-telefono/2026-12-27/`. Confermate dal titolare per la prossima settimana, dal 29 dicembre.
-
-- **40b025a8:** vassoio con maritozzo, due caffè decorati al cioccolato e biscotti.
-- **190720a9:** gli stessi due caffè decorati, da vicino. Stesso vassoio di 40b025a8: non usarle in due post diversi.
-- **dff980dc:** quattro ragazze in sala. Serve il loro consenso.
-- **ad771d64:** due ragazze con il cocktail. Serve il consenso, anche di chi si vede dietro, e l'avviso alcol.
-- **50288cba:** il bancone pieno di clienti. Volti riconoscibili: serve il consenso, oppure ritagliare sulle lampadine.
-- **e9e73e24:** la fila alla cassa. Volti riconoscibili e scatole KIWI in primo piano: così com'è non va pubblicata.
-- **Video 9e96b420 e 7ac0392b:** vedi `foto-dal-telefono/VIDEO.md`.
-
-Tolte dal piano del 24, con le grafiche già pronte in `prossima-settimana/`:
-
-- **cbc9173f** (selfie dei due colleghi) e **b9204848** (i tre dello staff, scontornati): togliere il numero di pagina e le lucine se escono dopo le feste.
-- **bd03622c** (espresso): cambiare la scritta «della Vigilia».
-- **804a18d2** (cioccolata nel bicchiere): pronta così.
+- **Video 9e96b420** (bancone affollato, 10 s): di pubblicabile restano 2-3 secondi, il resto mostra volti di clienti. Se il titolare ne rifà uno più lungo dal lato vuoto del bancone, è meglio.
+- **e9e73e24** (la fila alla cassa): non va usata così, si leggono le scatole KIWI in primo piano. Solo ritagliando il tabacco e oscurando i volti.
 
 ## Ancora liberi
 
-- **Con l'avviso alcol:** foto IMG_4135, IMG_4140, IMG_4152; video IMG_4154.
+- **Con l'avviso alcol:** foto IMG_4135, IMG_4140, IMG_4152.
 - **Video IMG_4137:** esterno, ultima scelta.
 
 ## Da non usare

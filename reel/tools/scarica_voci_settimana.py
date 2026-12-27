@@ -1,12 +1,14 @@
 """Scarica le voci dei reel 22-28 generate su ElevenLabs.
 
 Uso: python3 -I tools/scarica_voci_settimana.py <reel> <stato.json> [...]
+Per un altra settimana: SETTIMANA=settimana-29-04 davanti al comando.
 Riconosce ogni generazione dal testo (prompt) confrontato con settimana-22-28/voci.json
 e la salva in settimana-22-28/voci/<reel>/<codice>-<personaggio>.mp3.
 """
 import json, subprocess, sys
 from pathlib import Path
-DIR = Path(__file__).resolve().parent.parent / "settimana-22-28"
+import os
+DIR = Path(__file__).resolve().parent.parent / os.environ.get("SETTIMANA", "settimana-22-28")
 reel, stati = sys.argv[1], sys.argv[2:]
 per_prompt = {b["prompt"]: b for b in json.loads((DIR / "voci.json").read_text()) if b["reel"] == reel}
 arrivo = DIR / "voci" / reel

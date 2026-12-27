@@ -12,7 +12,14 @@ const C = [
   ["26", "reel-26-santo-stefano", ["IL CAFFÈ"], "FA DIGERIRE?"],
   ["27", "reel-27-offro-io", ["LA GUERRA", "DELL'«OFFRO IO»"], "AL BAR"],
   ["28", "reel-28-cose-alle-tre", ["COSE CHE SENTI", "SOLO IN UN BAR"], "ALLE 3 DI NOTTE"],
-];
+  ["29", "reel-29-cornetto", ["IL CORNETTO:"], "DA DOVE INIZI?"],
+  ["30", "reel-30-cacio-e-pepe", ["CACIO E PEPE"], "SENZA GRUMI"],
+  ["31", "reel-31-lenticchie", ["LE LENTICCHIE"], "DELLA FORTUNA"],
+  ["g01", "reel-01-gen-propositi", ["I BUONI PROPOSITI"], "DI CORNELIO"],
+  ["g02", "reel-02-gen-un-caffe", ["«UN CAFFÈ»"], "NON ESISTE"],
+  ["g03", "reel-03-gen-maritozzo", ["IL MARITOZZO"], "E L'ANELLO"],
+  ["g04", "reel-04-gen-befana", ["LA ZIA"], "È LA BEFANA?"],
+].filter((x) => fs.existsSync(path.join(src, x[0]))); // solo i reel che hanno il fotogramma
 const css = `@font-face{font-family:Chewy;src:url(file://${fonts}/chewy-latin.woff2)}
 body{margin:0;width:1080px;height:1920px;overflow:hidden}
 .bg{position:absolute;inset:0;background-size:cover}

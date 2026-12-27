@@ -1,0 +1,946 @@
+[
+ {
+  "reel": "29",
+  "codice": "R29-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "C'è una domanda che divide l'Italia: il cornetto, da dove si comincia?",
+  "prompt": "[calm, deadpan] C'è una domanda che divide l'Italia: il cornetto, da dove si comincia?"
+ },
+ {
+  "reel": "29",
+  "codice": "R29-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo… perché me lo chiedi con quella faccia?",
+  "prompt": "[worried] Ugo… perché me lo chiedi con quella faccia?"
+ },
+ {
+  "reel": "29",
+  "codice": "R29-03",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "È scienza. Prima squadra: dalla punta. La parte più croccante.",
+  "prompt": "[calm, deadpan] È scienza. Prima squadra: dalla punta. La parte più croccante."
+ },
+ {
+  "reel": "29",
+  "codice": "R29-04",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "La punta è il mio braccio!",
+  "prompt": "[whining] La punta è il mio braccio!"
+ },
+ {
+  "reel": "29",
+  "codice": "R29-05",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Seconda squadra: dal centro. Subito il ripieno.",
+  "prompt": "[calm, deadpan] Seconda squadra: dal centro. Subito il ripieno."
+ },
+ {
+  "reel": "29",
+  "codice": "R29-06",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Il centro è la mia pancia! Sono circondato!",
+  "prompt": "[whining] Il centro è la mia pancia! Sono circondato!"
+ },
+ {
+  "reel": "29",
+  "codice": "R29-07",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Terza squadra: inzuppato nel cappuccino.",
+  "prompt": "[calm, deadpan] Terza squadra: inzuppato nel cappuccino."
+ },
+ {
+  "reel": "29",
+  "codice": "R29-08",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Un bagno caldo? Questa mi piace!",
+  "prompt": "[excited] Un bagno caldo? Questa mi piace!"
+ },
+ {
+  "reel": "29",
+  "codice": "R29-09",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Due secondi, non di più. Poi la sfoglia si scioglie.",
+  "prompt": "[calm, deadpan] Due secondi, non di più. Poi la sfoglia si scioglie."
+ },
+ {
+  "reel": "29",
+  "codice": "R29-10",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo… mi si sta staccando l'elmo.",
+  "prompt": "[worried] Ugo… mi si sta staccando l'elmo."
+ },
+ {
+  "reel": "29",
+  "codice": "R29-11",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "E poi c'è chi lo spezza in due e ne offre metà.",
+  "prompt": "[calm, deadpan] E poi c'è chi lo spezza in due e ne offre metà."
+ },
+ {
+  "reel": "29",
+  "codice": "R29-12",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Metà? E a chi?",
+  "prompt": "[curious] Metà? E a chi?"
+ },
+ {
+  "reel": "29",
+  "codice": "R29-13",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "A chi ha dimenticato di fare colazione.",
+  "prompt": "[calm, deadpan] A chi ha dimenticato di fare colazione."
+ },
+ {
+  "reel": "29",
+  "codice": "R29-14",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Per Giove. Questa è la squadra più coraggiosa.",
+  "prompt": "[excited] Per Giove. Questa è la squadra più coraggiosa."
+ },
+ {
+  "reel": "29",
+  "codice": "R29-15",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Da Dantès i cornetti ci sono giorno e notte. Tu da dove cominci?",
+  "prompt": "[calm, deadpan] Da Dantès i cornetti ci sono giorno e notte. Tu da dove cominci?"
+ },
+ {
+  "reel": "29",
+  "codice": "R29-16",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Da un altro, per favore!",
+  "prompt": "[whining] Da un altro, per favore!"
+ },
+ {
+  "reel": "30",
+  "codice": "R30-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Cacio e pepe. Tre ingredienti. E un cornetto è riuscito a sbagliarli tutti.",
+  "prompt": "[calm, deadpan] Cacio e pepe. Tre ingredienti. E un cornetto è riuscito a sbagliarli tutti."
+ },
+ {
+  "reel": "30",
+  "codice": "R30-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ave Ugo! Cacio e pepe pronta! È venuta… robusta.",
+  "prompt": "[excited] Ave Ugo! Cacio e pepe pronta! È venuta… robusta."
+ },
+ {
+  "reel": "30",
+  "codice": "R30-03",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Quello è un sasso.",
+  "prompt": "[calm, deadpan] Quello è un sasso."
+ },
+ {
+  "reel": "30",
+  "codice": "R30-04",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "È pecorino fortificato!",
+  "prompt": "[excited] È pecorino fortificato!"
+ },
+ {
+  "reel": "30",
+  "codice": "R30-05",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Cornelio mio, con quello ci ripari le mura di Roma.",
+  "prompt": "[teasing, strong Roman accent] Cornelio mio, con quello ci ripari le mura di Roma."
+ },
+ {
+  "reel": "30",
+  "codice": "R30-06",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "L'errore è uno solo: il fuoco. Il pecorino troppo caldo fa i grumi.",
+  "prompt": "[calm, deadpan] L'errore è uno solo: il fuoco. Il pecorino troppo caldo fa i grumi."
+ },
+ {
+  "reel": "30",
+  "codice": "R30-07",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Uno: il pepe si tosta in padella, da solo.",
+  "prompt": "[calm, deadpan] Uno: il pepe si tosta in padella, da solo."
+ },
+ {
+  "reel": "30",
+  "codice": "R30-08",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Due: pecorino grattugiato fino e acqua di cottura tiepida. Poca alla volta.",
+  "prompt": "[calm, deadpan] Due: pecorino grattugiato fino e acqua di cottura tiepida. Poca alla volta."
+ },
+ {
+  "reel": "30",
+  "codice": "R30-09",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Deve diventare una crema. Non una zuppa, non il cemento.",
+  "prompt": "[warm, strong Roman accent] Deve diventare una crema. Non una zuppa, non il cemento."
+ },
+ {
+  "reel": "30",
+  "codice": "R30-10",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Tre: padella fuori dal fuoco. Pasta, crema, e si gira veloce.",
+  "prompt": "[calm, deadpan] Tre: padella fuori dal fuoco. Pasta, crema, e si gira veloce."
+ },
+ {
+  "reel": "30",
+  "codice": "R30-11",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Girare veloce? È il mio addestramento!",
+  "prompt": "[excited] Girare veloce? È il mio addestramento!"
+ },
+ {
+  "reel": "30",
+  "codice": "R30-12",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Piano, che decolli!",
+  "prompt": "[shouting, strong Roman accent] Piano, che decolli!"
+ },
+ {
+  "reel": "30",
+  "codice": "R30-13",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "È liscia! Ugo, è liscia come uno scudo!",
+  "prompt": "[amazed] È liscia! Ugo, è liscia come uno scudo!"
+ },
+ {
+  "reel": "30",
+  "codice": "R30-14",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Zero panna. Zero burro.",
+  "prompt": "[calm, deadpan] Zero panna. Zero burro."
+ },
+ {
+  "reel": "30",
+  "codice": "R30-15",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "E zero avanzi.",
+  "prompt": "[laughs softly, strong Roman accent] E zero avanzi."
+ },
+ {
+  "reel": "30",
+  "codice": "R30-16",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Il mercoledì è romano, alla tavola calda di Dantès, sulla Nettunense.",
+  "prompt": "[calm, deadpan] Il mercoledì è romano, alla tavola calda di Dantès, sulla Nettunense."
+ },
+ {
+  "reel": "31",
+  "codice": "R31-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Ultimo giorno dell'anno. E un cornetto sta contando le lenticchie.",
+  "prompt": "[calm, deadpan] Ultimo giorno dell'anno. E un cornetto sta contando le lenticchie."
+ },
+ {
+  "reel": "31",
+  "codice": "R31-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Quattrocentododici, quattrocentotredici… zia, non parlarmi!",
+  "prompt": "[whispers] Quattrocentododici, quattrocentotredici… zia, non parlarmi!"
+ },
+ {
+  "reel": "31",
+  "codice": "R31-03",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Cornelio, le lenticchie si mangiano. Non si contano.",
+  "prompt": "[teasing, strong Roman accent] Cornelio, le lenticchie si mangiano. Non si contano."
+ },
+ {
+  "reel": "31",
+  "codice": "R31-04",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ma ogni lenticchia è una moneta! Lo dicevano i Romani!",
+  "prompt": "[excited] Ma ogni lenticchia è una moneta! Lo dicevano i Romani!"
+ },
+ {
+  "reel": "31",
+  "codice": "R31-05",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Si racconta che le regalassero in un sacchetto, come augurio.",
+  "prompt": "[calm, deadpan] Si racconta che le regalassero in un sacchetto, come augurio."
+ },
+ {
+  "reel": "31",
+  "codice": "R31-06",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "La forma ricorda una monetina. Più ne mangi, più fortuna porta.",
+  "prompt": "[calm, deadpan] La forma ricorda una monetina. Più ne mangi, più fortuna porta."
+ },
+ {
+  "reel": "31",
+  "codice": "R31-07",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Allora le mangio tutte. Divento imperatore!",
+  "prompt": "[excited] Allora le mangio tutte. Divento imperatore!"
+ },
+ {
+  "reel": "31",
+  "codice": "R31-08",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "È già al terzo piatto.",
+  "prompt": "[sighs, strong Roman accent] È già al terzo piatto."
+ },
+ {
+  "reel": "31",
+  "codice": "R31-09",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo… mi sento ricchissimo. E molto pesante.",
+  "prompt": "[tired] Ugo… mi sento ricchissimo. E molto pesante."
+ },
+ {
+  "reel": "31",
+  "codice": "R31-10",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "La fortuna, a volte, è alzarsi da tavola in tempo.",
+  "prompt": "[calm, deadpan] La fortuna, a volte, è alzarsi da tavola in tempo."
+ },
+ {
+  "reel": "31",
+  "codice": "R31-11",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Zitti tutti! Ci siamo!",
+  "prompt": "[excited, strong Roman accent] Zitti tutti! Ci siamo!"
+ },
+ {
+  "reel": "31",
+  "codice": "R31-12",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Tre! Due! Uno!",
+  "prompt": "[shouting] Tre! Due! Uno!"
+ },
+ {
+  "reel": "31",
+  "codice": "R31-13",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Buon anno, ragazzi miei!",
+  "prompt": "[happy, strong Roman accent] Buon anno, ragazzi miei!"
+ },
+ {
+  "reel": "31",
+  "codice": "R31-14",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Buon anno. Il primo caffè lo offro io.",
+  "prompt": "[calm, deadpan] Buon anno. Il primo caffè lo offro io."
+ },
+ {
+  "reel": "31",
+  "codice": "R31-15",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Offri tu? Allora le lenticchie funzionano davvero!",
+  "prompt": "[amazed] Offri tu? Allora le lenticchie funzionano davvero!"
+ },
+ {
+  "reel": "31",
+  "codice": "R31-16",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Quando gli altri chiudono, noi accendiamo le luci. Buon duemilaventisette da Dantès.",
+  "prompt": "[calm, deadpan] Quando gli altri chiudono, noi accendiamo le luci. Buon duemilaventisette da Dantès."
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Primo gennaio. Un cornetto ha scritto i buoni propositi.",
+  "prompt": "[calm, deadpan] Primo gennaio. Un cornetto ha scritto i buoni propositi."
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Tutti scolpiti nel marmo! Così non si cancellano!",
+  "prompt": "[excited] Tutti scolpiti nel marmo! Così non si cancellano!"
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-03",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Uno: sveglia all'alba, tutti i giorni.",
+  "prompt": "[excited] Uno: sveglia all'alba, tutti i giorni."
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-04",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "È mezzogiorno.",
+  "prompt": "[calm, deadpan] È mezzogiorno."
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-05",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Due: cento flessioni prima di colazione.",
+  "prompt": "[excited] Due: cento flessioni prima di colazione."
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-06",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Quante ne hai fatte?",
+  "prompt": "[calm, deadpan] Quante ne hai fatte?"
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-07",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ho fatto… colazione.",
+  "prompt": "[embarrassed] Ho fatto… colazione."
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-08",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Tre: non rubare più la schiuma dei cappuccini!",
+  "prompt": "[excited] Tre: non rubare più la schiuma dei cappuccini!"
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-09",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Hai i baffi.",
+  "prompt": "[calm, deadpan] Hai i baffi."
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-10",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "È… neve.",
+  "prompt": "[embarrassed] È… neve."
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-11",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Un consiglio, Cornelio. I propositi piccoli durano. Quelli di marmo cadono.",
+  "prompt": "[calm, deadpan] Un consiglio, Cornelio. I propositi piccoli durano. Quelli di marmo cadono."
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-12",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "E allora quale tengo?",
+  "prompt": "[sad] E allora quale tengo?"
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-13",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Uno solo. Cinque minuti al giorno, per un caffè con qualcuno a cui vuoi bene.",
+  "prompt": "[calm, deadpan] Uno solo. Cinque minuti al giorno, per un caffè con qualcuno a cui vuoi bene."
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-14",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Anche con te?",
+  "prompt": "[softly] Anche con te?"
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-15",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Siediti.",
+  "prompt": "[calm, deadpan] Siediti."
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-16",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo… questo è il proposito più bello dell'Impero.",
+  "prompt": "[moved] Ugo… questo è il proposito più bello dell'Impero."
+ },
+ {
+  "reel": "g01",
+  "codice": "Rg01-17",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Il primo caffè dell'anno si prende in compagnia. Buon anno da Dantès.",
+  "prompt": "[calm, deadpan] Il primo caffè dell'anno si prende in compagnia. Buon anno da Dantès."
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "In Italia dici «un caffè». E non hai ancora detto niente.",
+  "prompt": "[calm, deadpan] In Italia dici «un caffè». E non hai ancora detto niente."
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo, oggi le ordinazioni le prendo io! Tavoletta pronta!",
+  "prompt": "[excited] Ugo, oggi le ordinazioni le prendo io! Tavoletta pronta!"
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-03",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Uno ristretto, uno lungo, uno macchiato caldo.",
+  "prompt": "[calm, deadpan] Uno ristretto, uno lungo, uno macchiato caldo."
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-04",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ristretto, lungo, macchiato… facile!",
+  "prompt": "[excited] Ristretto, lungo, macchiato… facile!"
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-05",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Uno macchiato freddo. Uno al vetro. Uno in tazza grande.",
+  "prompt": "[calm, deadpan] Uno macchiato freddo. Uno al vetro. Uno in tazza grande."
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-06",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "In tazza grande? Ma il caffè è piccolo!",
+  "prompt": "[confused] In tazza grande? Ma il caffè è piccolo!"
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-07",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Non si chiede.",
+  "prompt": "[calm, deadpan] Non si chiede."
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-08",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Un decaffeinato, un orzo, un ginseng. E uno «come lo fai tu».",
+  "prompt": "[calm, deadpan] Un decaffeinato, un orzo, un ginseng. E uno «come lo fai tu»."
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-09",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "E tu come lo fai?",
+  "prompt": "[confused] E tu come lo fai?"
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-10",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Dipende da chi lo chiede.",
+  "prompt": "[calm, deadpan] Dipende da chi lo chiede."
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-11",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Aiuto! La tavoletta è finita! Era più facile conquistare la Gallia!",
+  "prompt": "[panicking] Aiuto! La tavoletta è finita! Era più facile conquistare la Gallia!"
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-12",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Il trucco del mestiere: guarda la persona, non la tazzina.",
+  "prompt": "[calm, deadpan] Il trucco del mestiere: guarda la persona, non la tazzina."
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-13",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Chi ha fretta, ristretto. Chi vuole parlare, lungo. Chi sbadiglia, doppio.",
+  "prompt": "[calm, deadpan] Chi ha fretta, ristretto. Chi vuole parlare, lungo. Chi sbadiglia, doppio."
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-14",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "E io?",
+  "prompt": "[yawns] E io?"
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-15",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Latte caldo. E a nanna.",
+  "prompt": "[calm, deadpan] Latte caldo. E a nanna."
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-16",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ma sono un legionario!",
+  "prompt": "[whining] Ma sono un legionario!"
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-17",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Con il cacao sopra.",
+  "prompt": "[calm, deadpan] Con il cacao sopra."
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-18",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Affare fatto.",
+  "prompt": "[happy] Affare fatto."
+ },
+ {
+  "reel": "g02",
+  "codice": "Rg02-19",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "E tu, come lo prendi? Da Dantès ce lo ricordiamo.",
+  "prompt": "[calm, deadpan] E tu, come lo prendi? Da Dantès ce lo ricordiamo."
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Domenica. Oggi si parla del dolce più romantico di Roma.",
+  "prompt": "[calm, deadpan] Domenica. Oggi si parla del dolce più romantico di Roma."
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-02",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Finalmente qualcuno che se ne intende.",
+  "prompt": "[flattered, strong Roman accent] Finalmente qualcuno che se ne intende."
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-03",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Zia, ma è vero che il nome viene da «marito»?",
+  "prompt": "[curious] Zia, ma è vero che il nome viene da «marito»?"
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-04",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Si racconta che i fidanzati lo regalassero alle ragazze. Maritozzo: quasi marito.",
+  "prompt": "[warm, strong Roman accent] Si racconta che i fidanzati lo regalassero alle ragazze. Maritozzo: quasi marito."
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-05",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "E dentro, a volte, ci nascondevano un anello.",
+  "prompt": "[calm, deadpan] E dentro, a volte, ci nascondevano un anello."
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-06",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Un anello? Nella panna? All'attacco!",
+  "prompt": "[excited] Un anello? Nella panna? All'attacco!"
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-07",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Cornelio! Non in pubblico!",
+  "prompt": "[shouting, strong Roman accent] Cornelio! Non in pubblico!"
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-08",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "L'ho trovato! Ah, no. È un'uvetta.",
+  "prompt": "[excited] L'ho trovato! Ah, no. È un'uvetta."
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-09",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Ora la parte difficile: mangiarlo senza sporcarsi il naso.",
+  "prompt": "[calm, deadpan] Ora la parte difficile: mangiarlo senza sporcarsi il naso."
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-10",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Un legionario attacca frontalmente!",
+  "prompt": "[excited] Un legionario attacca frontalmente!"
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-11",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Errore numero uno.",
+  "prompt": "[calm, deadpan] Errore numero uno."
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-12",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Si parte dal bordo, a piccoli morsi. E la panna si spinge piano verso il centro.",
+  "prompt": "[warm, strong Roman accent] Si parte dal bordo, a piccoli morsi. E la panna si spinge piano verso il centro."
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-13",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Fatto! Ugo, ho ancora la panna sul naso?",
+  "prompt": "[curious] Fatto! Ugo, ho ancora la panna sul naso?"
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-14",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Sul naso, sull'elmo e sul mantello.",
+  "prompt": "[calm, deadpan] Sul naso, sull'elmo e sul mantello."
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-15",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Allora è un maritozzo fatto bene.",
+  "prompt": "[laughs softly, strong Roman accent] Allora è un maritozzo fatto bene."
+ },
+ {
+  "reel": "g03",
+  "codice": "Rg03-16",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Il maritozzo con la panna è da Dantès. Ai tovaglioli pensiamo noi.",
+  "prompt": "[calm, deadpan] Il maritozzo con la panna è da Dantès. Ai tovaglioli pensiamo noi."
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-01",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Tra due notti arriva la Befana. E un cornetto sta indagando.",
+  "prompt": "[calm, deadpan] Tra due notti arriva la Befana. E un cornetto sta indagando."
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-02",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Ugo, ho le prove. La zia… è la Befana.",
+  "prompt": "[whispers] Ugo, ho le prove. La zia… è la Befana."
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-03",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Sentiamo.",
+  "prompt": "[calm, deadpan] Sentiamo."
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-04",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Esce di notte. Ha la scopa. E lascia dolci dappertutto!",
+  "prompt": "[whispers] Esce di notte. Ha la scopa. E lascia dolci dappertutto!"
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-05",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "È una fornaia, Cornelio.",
+  "prompt": "[calm, deadpan] È una fornaia, Cornelio."
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-06",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "È proprio quello che direbbe una Befana!",
+  "prompt": "[excited] È proprio quello che direbbe una Befana!"
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-07",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Cornelio! Perché c'è una calza appesa alla macchina del caffè?",
+  "prompt": "[stern, strong Roman accent] Cornelio! Perché c'è una calza appesa alla macchina del caffè?"
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-08",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "È una trappola! Cioè… una decorazione.",
+  "prompt": "[embarrassed] È una trappola! Cioè… una decorazione."
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-09",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "È un calzino. E ha pure un buco.",
+  "prompt": "[teasing, strong Roman accent] È un calzino. E ha pure un buco."
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-10",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Quest'anno sei stato buono?",
+  "prompt": "[calm, deadpan] Quest'anno sei stato buono?"
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-11",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Buonissimo! Ho mangiato solo la schiuma, le lenticchie e dodici bomboloni.",
+  "prompt": "[excited] Buonissimo! Ho mangiato solo la schiuma, le lenticchie e dodici bomboloni."
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-12",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Allora, carbone.",
+  "prompt": "[teasing, strong Roman accent] Allora, carbone."
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-13",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "No! Il carbone no! Aspetta… è dolce!",
+  "prompt": "[crying] No! Il carbone no! Aspetta… è dolce!"
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-14",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "È zucchero. Quello della Befana si mangia.",
+  "prompt": "[calm, deadpan] È zucchero. Quello della Befana si mangia."
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-15",
+  "chi": "CORNELIO",
+  "voice_id": "uScy1bXtKz8vPzfdFsFw",
+  "testo": "Zia… sei tu, vero?",
+  "prompt": "[whispers] Zia… sei tu, vero?"
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-16",
+  "chi": "ZIA",
+  "voice_id": "G0q9AYE8QsarSbMtaIEu",
+  "testo": "Dormi, tesoro. La Befana passa solo se dormi.",
+  "prompt": "[softly, strong Roman accent] Dormi, tesoro. La Befana passa solo se dormi."
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-17",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "La scopa è sparita. Io non ho visto niente.",
+  "prompt": "[calm, deadpan] La scopa è sparita. Io non ho visto niente."
+ },
+ {
+  "reel": "g04",
+  "codice": "Rg04-18",
+  "chi": "UGO",
+  "voice_id": "g1X9mrbeBlMAWtcs2Dfp",
+  "testo": "Se passa da Dantès, trova la luce accesa. E un caffè caldo.",
+  "prompt": "[calm, deadpan] Se passa da Dantès, trova la luce accesa. E un caffè caldo."
+ }
+]

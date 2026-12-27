@@ -236,7 +236,7 @@ function drawCornelio(c, x, y, s, st) {
   const sq = st.squash || 0; // >0 schiacciato
   const fat = st.belly || 0;
   withT(c, x, y, 0, s, () => {
-    c.scale(1 + sq * 0.12 + fat * 0.12, 1 - sq * 0.12);
+    c.scale((1 + sq * 0.12 + fat * 0.12) * (st.spin ? Math.max(0.12, Math.abs(Math.cos(st.spin))) : 1), 1 - sq * 0.12);
     // ombra
     ell(c, 0, 4, 120 + fat * 30, 14); c.fillStyle = "rgba(60,20,40,.22)"; c.fill();
     c.rotate(st.tilt || 0);
@@ -263,7 +263,7 @@ function drawCornelio(c, x, y, s, st) {
     // guance
     for (const sd of [-1, 1]) { ell(c, sd * 62, -110, 18, 11); c.fillStyle = "rgba(240,110,120,.55)"; c.fill(); }
     corEyes(c, st); corMouth(c, st);
-    corHelmet(c, st);
+    withT(c, st.helmX || 0, st.helmY || 0, st.helmRot || 0, 1, () => corHelmet(c, st));
     // braccia
     corArm(c, -92, -122, st.armL ?? 0.5, -1, st.holdL);
     corArm(c, 92, -122, st.armR ?? -0.5, 1, st.holdR);

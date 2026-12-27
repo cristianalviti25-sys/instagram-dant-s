@@ -4,14 +4,14 @@ con una pausa tra l'una e l'altra, scrive voce.wav e timeline.json con inizio, f
 apertura della bocca (inviluppo RMS) a 30 fps per ogni battuta.
 Uso: python3 timeline.py <reel> <cartella_out>
 """
-import json, subprocess, sys, tempfile
+import json, os, subprocess, sys, tempfile
 from pathlib import Path
 import numpy as np, soundfile as sf
 
 SR, FPS = 48000, 30
 reel, out = sys.argv[1], Path(sys.argv[2])
 out.mkdir(parents=True, exist_ok=True)
-base = Path(__file__).resolve().parents[2] / "settimana-22-28"
+base = Path(__file__).resolve().parents[2] / os.environ.get("SETTIMANA", "settimana-22-28")
 voci = json.load(open(base / "voci.json", encoding="utf-8"))
 righe = [v for v in voci if v["reel"] == reel]
 files = sorted((base / "voci" / reel).glob("R*.mp3"))
