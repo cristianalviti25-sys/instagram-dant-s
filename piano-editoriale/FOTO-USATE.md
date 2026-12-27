@@ -35,7 +35,7 @@ Dolci e colazione, mandate il 25 dicembre, in `foto-dal-telefono/2026-12-25/`:
 - **9955512a:** sfoglie con crema e frutti rossi, trecce con le noci. Tagliare in basso a destra (pavimento).
 - **2108d517:** ventagli di sfoglia con zucchero a velo, babà, cheesecake e biscotti. **Tagliare la parte alta:** la decorazione è autunnale, con zucche e foglie.
 
-Mandate il 27 dicembre, in `foto-dal-telefono/2026-12-27/`. **Solo da parte: nessuna data, aspettare indicazioni del titolare.**
+Mandate il 27 dicembre, in `foto-dal-telefono/2026-12-27/`. Confermate dal titolare per la prossima settimana, dal 29 dicembre.
 
 - **40b025a8:** vassoio con maritozzo, due caffè decorati al cioccolato e biscotti.
 - **190720a9:** gli stessi due caffè decorati, da vicino. Stesso vassoio di 40b025a8: non usarle in due post diversi.
