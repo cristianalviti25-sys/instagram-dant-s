@@ -87,7 +87,7 @@ Tutte 1080 × 1920. Gli adesivi (sondaggio, domande) si aggiungono nell'app di I
 |---|---|---|---|
 | 8:00 | `storia-1-ci-siamo.jpg` | grafica | Musica allegra e adesivo «Posizione»: Marino |
 | 9:30 | `storia-2-cappuccino-albero.jpg` | IMG_4149 (Via Appia) | Adesivo **Sondaggio** in basso: «Lo bevo subito ☕» / «Prima la foto 📸» |
-| 12:15 | `storia-3-tavola-calda.jpg` | pappardelle, trofie, verza gratinata, ciambella rustica (Via Nettunense) | Adesivo **Sondaggio** sopra la scritta in basso: «Pappardelle» / «Trofie» |
+| 12:15 | `storia-3-tavola-calda.jpg` | pappardelle, trofie, verza gratinata, focaccia pugliese (Via Nettunense) | Adesivo **Sondaggio** sopra la scritta in basso: «Pappardelle» / «Trofie» |
 | 16:00 | `storia-4-dietro-al-bancone.jpg` | IMG_4153 (Via Appia) | Adesivo **Domande** al centro: «Cosa ordini sempre al bancone?» |
 | 18:35 | Il post appena pubblicato | — | Sotto il post tocca l'aeroplanino → «Aggiungi alla storia», e scrivi sopra «NUOVO POST 👀» |
 | 21:30 | `storia-6-qual-e-il-tuo-dantes.jpg` | grafica | Adesivo **Sondaggio**: «Via Appia» / «Via Nettunense» |

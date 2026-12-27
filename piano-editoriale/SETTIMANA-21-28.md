@@ -21,7 +21,7 @@ Anche gli auguri escono una volta sola: Vigilia e Natale nel post, Santo Stefano
 
 ## Da confermare
 
-- **Nomi dei piatti:** pappardelle al ragù bianco e trofie con crema di noci (21), stinco al forno con patate (28), ciambella rustica (27).
+- **Nomi dei piatti:** pappardelle al ragù bianco e trofie con crema di noci (21), stinco al forno con patate (28), focaccia pugliese con patate, pomodori, olive taggiasche e origano (27, confermata).
 - **Ballo dello staff:** si pubblica solo se, avvicinando il video, gratta e vinci e Lotto escono dall'inquadratura.
 
 ## Per rifare le grafiche

@@ -31,23 +31,23 @@ Video creato con l'IA.
 
 Carosello di 4 foto 1080 × 1350: `post-1.jpg` … `post-4.jpg`.
 
-1. La ciambella rustica nello stampo, «Salato o dolce?»
+1. La focaccia pugliese nello stampo, «Salato o dolce?»
 2. I finocchi gratinati
 3. La sfoglia e la ciambella zuccherata (1c65b7ca)
 4. I maritozzi con la panna (a3c3000f)
 
-**Didascalia** (dimmi come la chiamate voi, «ciambella rustica» è il mio nome provvisorio):
+**Didascalia** (ingredienti della focaccia confermati dal titolare il 27 dicembre):
 
 ```
 Domenica: salato o dolce? 🍅🥐
 
-Da una parte la ciambella rustica con pomodoro e olive e i finocchi gratinati della tavola calda.
+Da una parte la focaccia pugliese: le patate dentro, pomodori, olive taggiasche e origano sopra. E accanto i finocchi gratinati della tavola calda.
 Dall'altra la sfoglia, la ciambella zuccherata e il maritozzo con la panna.
 
 Scegli la tua squadra: 1, 2, 3 o 4? 👇
 (Vale anche rispondere «tutti».)
 
-#dantescafe #marino #castelliromani #tavolacalda #maritozzo #rustici #domenica #nettunense #barh24
+#dantescafe #marino #castelliromani #tavolacalda #focacciapugliese #maritozzo #domenica #nettunense #barh24
 ```
 
 ## Le storie (6)
@@ -71,11 +71,11 @@ Scegli la tua squadra: 1, 2, 3 o 4? 👇
 
 ## Foto usate oggi
 
-9a202dc3 (ciambella nello stampo), 6f3d75dc (finocchi gratinati), 1c65b7ca (sfoglia e ciambella), a3c3000f (maritozzi), 06c5ed23 (tramezzini grigliati, tagliata: le bottiglie di vino restano fuori), IMG_4155 (il cancello del Dehor).
+9a202dc3 (focaccia pugliese nello stampo), 6f3d75dc (finocchi gratinati), 1c65b7ca (sfoglia e ciambella), a3c3000f (maritozzi), 06c5ed23 (tramezzini grigliati, tagliata: le bottiglie di vino restano fuori), IMG_4155 (il cancello del Dehor).
 
 ## Video che mi servirebbero
 
-**La ciambella rustica che esce dallo stampo**: lo stampo capovolto sul piatto e la ciambella che si stacca. 6-10 secondi, verticale, telefono fermo dall'alto, 1080p a 30 fps, audio originale. Va benissimo per un reel «fatto da noi».
+**La focaccia pugliese che esce dallo stampo**: la focaccia che si stacca, con i pomodori e le olive in vista. 6-10 secondi, verticale, telefono fermo dall'alto, 1080p a 30 fps, audio originale. Va benissimo per un reel «fatto da noi».
 
 ## Proposte fatte da me
 
