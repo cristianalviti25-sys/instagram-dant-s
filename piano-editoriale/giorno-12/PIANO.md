@@ -50,7 +50,7 @@ Con chi lo prendi, il primo? Taggalo 👇
 | Ora | Cosa | Come |
 |---|---|---|
 | 0:05 | `storia-buon-2027.jpg` «Buon 2027, a mezzanotte» (grafica fatta da me) | Musica di festa |
-| 9:00 | `storia-aperti-capodanno.jpg` «Aperti a Capodanno» | **Pubblicala solo se siete aperti tutti e due.** Adesivo **Posizione** |
+| 9:00 | `storia-aperti-capodanno.jpg` «Aperti a Capodanno» | Adesivo **Posizione** |
 | 10:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «Buongiorno 2027 ☕» |
 | 13:05 | Il reel di Ugo e Cornelio appena pubblicato | «Aggiungi alla storia». Poi salvala nell'evidenza **Ugo e Cornelio** |
 | 16:00 | `storia-quiz-ore.jpg` «Quiz: quante ore ha il 2027?» (grafica fatta da me) | Adesivo **Quiz** in basso: «5.000» / «8.760» / «12.000». Giusta: **8.760** |

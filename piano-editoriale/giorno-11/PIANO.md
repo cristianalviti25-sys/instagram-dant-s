@@ -52,7 +52,7 @@ Tagga la persona con cui hai preso più caffè quest'anno 👇
 | 9:30 | `storia-grazie-2026.jpg` «Grazie per tutti i caffè (volti oscurati)» (50288cba, foto intera con tutti i volti oscurati) | Musica dolce, adesivo **Posizione** del bar |
 | 13:05 | Il reel di Ugo e Cornelio appena pubblicato | «Aggiungi alla storia». Poi salvala nell'evidenza **Ugo e Cornelio** |
 | 17:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «Auguri! ✨» |
-| 19:00 | `storia-aperti-san-silvestro.jpg` «Aperti anche stanotte» | **Pubblicala solo se stanotte siete aperti tutti e due.** Adesivo **Posizione** |
+| 19:00 | `storia-aperti-san-silvestro.jpg` «Aperti anche stanotte» | Adesivo **Posizione** |
 | 23:30 | Storia dal vivo: il bar pronto per la mezzanotte (la fai tu sul momento) | Facoltativa. 5-10 secondi, senza bicchieri in primo piano |
 
 ## Video che mi servirebbero

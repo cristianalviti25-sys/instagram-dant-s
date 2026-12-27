@@ -14,7 +14,7 @@ Ogni giorno: 1 post, 1 reel di Ugo e Cornelio (con la sua copertina) e 4-6 stori
 
 ## Da confermare
 
-- **Apertura** la notte del 31 dicembre e il 1° gennaio: le due storie «Aperti» vanno pubblicate solo se è così per tutti e due i bar.
+- **Apertura:** confermata dal titolare il 27 dicembre, tutti e due i bar sono aperti la notte del 31 e il 1° gennaio.
 - **Nomi dei piatti** nelle didascalie del 30 (tortellini con piselli, polpette, arrosto) e della pizza del 4.
 
 ## Avanza per la settimana dal 5 gennaio
