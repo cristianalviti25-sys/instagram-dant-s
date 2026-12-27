@@ -35,6 +35,16 @@ Dolci e colazione, mandate il 25 dicembre, in `foto-dal-telefono/2026-12-25/`:
 - **9955512a:** sfoglie con crema e frutti rossi, trecce con le noci. Tagliare in basso a destra (pavimento).
 - **2108d517:** ventagli di sfoglia con zucchero a velo, babà, cheesecake e biscotti. **Tagliare la parte alta:** la decorazione è autunnale, con zucche e foglie.
 
+Mandate il 27 dicembre, in `foto-dal-telefono/2026-12-27/`. **Solo da parte: nessuna data, aspettare indicazioni del titolare.**
+
+- **40b025a8:** vassoio con maritozzo, due caffè decorati al cioccolato e biscotti.
+- **190720a9:** gli stessi due caffè decorati, da vicino. Stesso vassoio di 40b025a8: non usarle in due post diversi.
+- **dff980dc:** quattro ragazze in sala. Serve il loro consenso.
+- **ad771d64:** due ragazze con il cocktail. Serve il consenso, anche di chi si vede dietro, e l'avviso alcol.
+- **50288cba:** il bancone pieno di clienti. Volti riconoscibili: serve il consenso, oppure ritagliare sulle lampadine.
+- **e9e73e24:** la fila alla cassa. Volti riconoscibili e scatole KIWI in primo piano: così com'è non va pubblicata.
+- **Video 9e96b420 e 7ac0392b:** vedi `foto-dal-telefono/VIDEO.md`.
+
 Tolte dal piano del 24, con le grafiche già pronte in `prossima-settimana/`:
 
 - **cbc9173f** (selfie dei due colleghi) e **b9204848** (i tre dello staff, scontornati): togliere il numero di pagina e le lucine se escono dopo le feste.
