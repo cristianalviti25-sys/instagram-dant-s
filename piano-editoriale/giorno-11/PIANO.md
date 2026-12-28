@@ -1,6 +1,6 @@
 # Giorno 11 · Giovedì 31 dicembre · San Silvestro
 
-L'ultimo giorno dell'anno: grazie ai clienti, auguri e la luce accesa. 1 post carosello e 5 storie.
+L'ultimo giorno dell'anno: grazie ai clienti, auguri e la luce accesa. 1 post carosello e 6 storie, 1 con un tuo video.
 
 ## Il reel di Ugo e Cornelio (verso le 13:00)
 
@@ -45,7 +45,7 @@ Tagga la persona con cui hai preso più caffè quest'anno 👇
 #dantescafe #marino #castelliromani #capodanno #sansilvestro #buon2027 #buonanno #barh24
 ```
 
-## Le storie (5)
+## Le storie (6)
 
 | Ora | Cosa | Come |
 |---|---|---|
@@ -53,7 +53,18 @@ Tagga la persona con cui hai preso più caffè quest'anno 👇
 | 13:05 | Il reel di Ugo e Cornelio appena pubblicato | «Aggiungi alla storia». Poi salvala nell'evidenza **Ugo e Cornelio** |
 | 17:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «Auguri! ✨» |
 | 19:00 | `storia-aperti-san-silvestro.jpg` «Aperti anche stanotte» | Adesivo **Posizione** |
+| 21:00 | **Video IMG_4136** (la bottigliera di Natale) | Vedi sotto |
 | 23:30 | Storia dal vivo: il bar pronto per la mezzanotte (la fai tu sul momento) | Facoltativa. 5-10 secondi, senza bicchieri in primo piano |
+
+### Come caricare il video
+
+**21:00 · IMG_4136, la bottigliera di Natale (9 secondi)**
+- Storia → video intero.
+- **Obbligatorio**, in basso e ben leggibile: `Bevi responsabilmente · Se guidi, non bere`.
+- **Testo** in alto: `Le feste si brindano ✨`.
+- **Musica:** jazz o swing (l'originale è quasi muto).
+- Niente prezzi né promozioni sugli alcolici nella storia.
+- Poi salvala nell'evidenza **Aperitivo**.
 
 ## Video che mi servirebbero
 

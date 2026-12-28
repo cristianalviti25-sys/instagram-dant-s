@@ -11,7 +11,7 @@ Fino a domenica 20 non si pubblica nulla: si raccolgono i follower col passaparo
 | Ven 25 · Natale | `giorno-05` | Buon Natale + i due alberi, 3 immagini (10:00) | 4 | IMG_4143 | 17:00 |
 | Sab 26 · Santo Stefano | `giorno-06` | Team pinguino o Babbo Natale, 3 immagini (18:30) | 6 | contorni gratinati | 13:00 |
 | Dom 27 | `giorno-07` | Salato o dolce?, 4 foto (18:30) | 5 | ballo dello staff (solo se si tolgono gratta e vinci e Lotto) | 13:00 |
-| Lun 28 | `giorno-08` | Lo stinco, 3 foto (18:30) | 6 | IMG_4136 (con avviso alcol) | 13:00 |
+| Lun 28 | `giorno-08` | Lo stinco, 3 foto (18:30) | 5 | — | 13:00 |
 
 ## Ogni foto e ogni video una volta sola
 

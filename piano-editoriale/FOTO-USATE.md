@@ -11,10 +11,10 @@ Ogni foto e ogni video si usa **una volta sola**. Unica eccezione voluta: gli al
 | Ven 25 | IMG_4142, IMG_4133 (i due alberi) | IMG_4143 |
 | Sab 26 | IMG_4132, IMG_4156 (ritagliate), 04bf618d (lime e menta, con avviso alcol) | contorni gratinati (ff4d7dbc) |
 | Dom 27 | 9a202dc3, 6f3d75dc, 1c65b7ca, a3c3000f, 06c5ed23, IMG_4155 | ballo dello staff (ea6595f0) |
-| Lun 28 | cb5274ab, 982cad12, 1ef1ae03 (stinco), IMG_4145, 9cd1baf5 (cioccolata in tazza) | IMG_4136 |
+| Lun 28 | cb5274ab, 982cad12, 1ef1ae03 (stinco), IMG_4145, 9cd1baf5 (cioccolata in tazza) | — |
 | Mar 29 | 1c08653a, 9955512a, 1d2fb975 (dolci), dff980dc e ad771d64 (le stesse ragazze, stesso giorno; consenso dato, avviso alcol sulla seconda) | vetrina dei cornetti (7ac0392b) |
 | Mer 30 | 5640f010, 2fd75894, e6ac7b9e (tavola calda), bd03622c (espresso) | — |
-| Gio 31 | e9e73e24 (fila alla cassa) e 50288cba (bancone), volti oscurati | — |
+| Gio 31 | e9e73e24 (fila alla cassa) e 50288cba (bancone), volti oscurati | IMG_4136 |
 | Ven 1 gen | 190720a9, 40b025a8 (caffè decorati) | — |
 | Sab 2 gen | f971575f, b9204848 (scontornate), cbc9173f (selfie) | IMG_4154 |
 | Dom 3 gen | c1dd7ace, 2108d517 (dolci), 804a18d2 (cioccolata) | — |

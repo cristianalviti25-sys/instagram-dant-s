@@ -25,7 +25,7 @@ Sono storie già nel calendario: si pubblicano una volta e poi si aggiungono all
 - **Colazione:** cappuccino con l'albero (21), vetrina (22), sfoglie (23), tazza di cioccolata (28).
 - **Tavola calda:** «A pranzo si mangia così» (21), video del banco (22), mercoledì romano e video lungo (23), video della Vigilia e couscous o risotto (24), contorni (26), panini (27), tramezzini (28).
 - **Natale:** buongiorno con l'albero (22), aperti alla Vigilia (24), aperti a Natale e video della sala (25), aperti a Santo Stefano (26).
-- **Aperitivo:** buffet (23), aperitivo di Santo Stefano (26), bottigliera (28).
+- **Aperitivo:** buffet (23), aperitivo di Santo Stefano (26).
 
 **Da aggiungere questa settimana (29 dicembre - 4 gennaio)**
 
@@ -34,7 +34,7 @@ Sono storie già nel calendario: si pubblicano una volta e poi si aggiungono all
 - **Colazione:** video della vetrina dei cornetti (29), `storia-espresso.jpg` (30), il post del primo caffè condiviso in storia (1), `storia-cioccolata.jpg` (3).
 - **Tavola calda:** il post del pranzo condiviso in storia (30) e quello della pizza (4). Se diventa lunga togli le più vecchie: ne bastano 10-12.
 - **Natale:** `storia-grazie-2026.jpg` e «Aperti stanotte» (31), «Buon 2027» e «Aperti a Capodanno» (1). **Toglila dopo il 6 gennaio.**
-- **Aperitivo:** `storia-cin-cin.jpg` (29, ore 21:05) e video IMG_4154 (2). Se si vede l'alcol, scrivi «Bevi responsabilmente · Se guidi, non bere».
+- **Aperitivo:** `storia-cin-cin.jpg` (29, ore 21:05), video della bottigliera (31, ore 21:00) e video IMG_4154 (2). Se si vede l'alcol, scrivi «Bevi responsabilmente · Se guidi, non bere».
 - **Ugo e Cornelio:** da creare il 29. Ogni giorno alle 13:05 condividi il reel in storia e aggiungilo qui: sette puntate in una settimana.
 
 Conti alla rovescia, sondaggi, quiz e box domande non vanno in evidenza: scadono.

@@ -2,7 +2,7 @@
 
 Nota: mi avevi scritto «domenica 28», ma il 28 dicembre è **lunedì**. Ho preparato fino al 28 compreso.
 
-Il piatto forte della tavola calda, e si comincia a guardare a Capodanno. 1 post carosello e 6 storie, 2 con i tuoi video.
+Il piatto forte della tavola calda, e si comincia a guardare a Capodanno. 1 post carosello e 5 storie.
 
 ## Il reel di Ugo e Cornelio (verso le 13:00)
 
@@ -51,7 +51,7 @@ Chi viene a pranzo? 👇
 #dantescafe #marino #castelliromani #tavolacalda #pranzo #stinco #cucinaromana #nettunense #barh24
 ```
 
-## Le storie (6)
+## Le storie (5)
 
 | Ora | Cosa | Come |
 |---|---|---|
@@ -59,19 +59,9 @@ Chi viene a pranzo? 👇
 | 12:15 | `giorno-01/proposte/sondaggio-colazione-o-notte.jpg` (grafica fatta da me; saltala se l'hai già pubblicata) | Adesivo **Sondaggio** «☀️ Colazione all'alba» / «🌙 Caffè alle 3 di notte» |
 | 16:00 | `storia-tazza-cioccolata.jpg` (9cd1baf5, la cioccolata in tazza) | Adesivo **Slider emoji** 🍫 nello spazio in basso |
 | 18:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «NUOVO POST 👀» |
-| 19:30 | **Video IMG_4136** (la bottigliera di Natale) | Vedi sotto |
 | 21:30 | `feste/capodanno-conto-alla-rovescia-storia.jpg` («Mancano 4 giorni al 2027») | Adesivo **Conto alla rovescia** «Capodanno 2027», data 1 gennaio |
 
-### Come caricare il video
-
-**19:30 · IMG_4136, la bottigliera di Natale (9 secondi)**
-- Storia → video intero.
-- **Obbligatorio**, in basso e ben leggibile: `Bevi responsabilmente · Se guidi, non bere`.
-- **Testo** in alto: `Le feste si brindano ✨`.
-- **Musica:** jazz o swing natalizio (l'originale è quasi muto).
-- Niente prezzi né promozioni sugli alcolici nella storia.
-
-IMG_4154 (bancone con bottiglia di vino) resta per un'altra sera, sempre con lo stesso avviso.
+Il video IMG_4136 (la bottigliera di Natale) è spostato a giovedì 31, ore 21:00 (`giorno-11`).
 
 ## Video che mi servirebbero
 
