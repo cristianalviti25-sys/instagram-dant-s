@@ -29,6 +29,10 @@ Reel, copertine e grafiche non si ripetono: i titoli già usciti sono nei `COPIO
   - f555a09f: i tre piatti in fila con l'albero sfocato.
   - 73d55cac: il gambero da vicino con la sala dietro. Tagliare lo sfondo in alto: si vedono due bottiglie di liquore e delle persone fuori dal vetro.
   - In due foto c'è l'albero di Natale: usarle a inizio settimana, meglio **martedì 5 gennaio**, prima che si tolgano gli addobbi. Non mercoledì 6 (cucina romana).
+- **Risotto lime e carpaccio di gamberi** (nome dato dal titolare), 2 foto del 29 dicembre quasi identiche: se ne pubblica **una sola**.
+  - eeda8ac1: la scelta, più luminosa. Tagliare a destra la persona in nero sullo sfondo.
+  - 766e7cfd: più scura, di riserva.
+  - È un altro piatto rispetto al risotto gamberoni e lime: tenerli lontani, meglio **venerdì 8 gennaio**.
 - **Video 9e96b420** (bancone affollato, 10 s): di pubblicabile restano 2-3 secondi, il resto mostra volti di clienti. Se il titolare ne rifà uno più lungo dal lato vuoto del bancone, è meglio.
 
 ## Ancora liberi
