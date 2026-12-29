@@ -24,6 +24,11 @@ Reel, copertine e grafiche non si ripetono: i titoli già usciti sono nei `COPIO
 
 ## Avanza per la settimana dal 5 gennaio
 
+- **Risotto gamberoni e lime** (nome dato dal titolare), 3 foto del 29 dicembre, un solo post carosello:
+  - 36145d69: il piatto in primo piano, copertina.
+  - f555a09f: i tre piatti in fila con l'albero sfocato.
+  - 73d55cac: il gambero da vicino con la sala dietro. Tagliare lo sfondo in alto: si vedono due bottiglie di liquore e delle persone fuori dal vetro.
+  - In due foto c'è l'albero di Natale: usarle a inizio settimana, meglio **martedì 5 gennaio**, prima che si tolgano gli addobbi. Non mercoledì 6 (cucina romana).
 - **Video 9e96b420** (bancone affollato, 10 s): di pubblicabile restano 2-3 secondi, il resto mostra volti di clienti. Se il titolare ne rifà uno più lungo dal lato vuoto del bancone, è meglio.
 
 ## Ancora liberi
