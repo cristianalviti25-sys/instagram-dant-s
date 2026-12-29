@@ -33,6 +33,12 @@ Reel, copertine e grafiche non si ripetono: i titoli già usciti sono nei `COPIO
   - eeda8ac1: la scelta, più luminosa. Tagliare a destra la persona in nero sullo sfondo.
   - 766e7cfd: più scura, di riserva.
   - È un altro piatto rispetto al risotto gamberoni e lime: tenerli lontani, meglio **venerdì 8 gennaio**.
+- **Il buffet dell'aperitivo**, 5 foto del 29 dicembre: post carosello da 4 + 1 storia, meglio **sabato 9 gennaio**. Nessun alcolico in primo piano.
+  - e24808a2: i rustici di sfoglia da vicino, copertina.
+  - 96ab4a32: rustici, olive e stuzzichini. Tagliare in alto le decorazioni autunnali (foglie e zucche), fuori stagione.
+  - 315a4eb1: le pizzette rosse. Hanno i bordi scuri: tagliare stretto sulle meno cotte.
+  - edb7ac7b: la tavola con pistacchi, olive e patatine. Tagliare in alto il frigo dei gelati (marchio) e la persona a destra.
+  - 1e04c777: ancora le pizzette, quasi come 315a4eb1: non nel post, storia a parte. Tagliare in alto i frighi con le bottiglie.
 - **Video 9e96b420** (bancone affollato, 10 s): di pubblicabile restano 2-3 secondi, il resto mostra volti di clienti. Se il titolare ne rifà uno più lungo dal lato vuoto del bancone, è meglio.
 
 ## Ancora liberi
