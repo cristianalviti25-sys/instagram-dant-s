@@ -39,6 +39,11 @@ Reel, copertine e grafiche non si ripetono: i titoli già usciti sono nei `COPIO
   - 315a4eb1: le pizzette rosse. Hanno i bordi scuri: tagliare stretto sulle meno cotte.
   - edb7ac7b: la tavola con pistacchi, olive e patatine. Tagliare in alto il frigo dei gelati (marchio) e la persona a destra.
   - 1e04c777: ancora le pizzette, quasi come 315a4eb1: non nel post, storia a parte. Tagliare in alto i frighi con le bottiglie.
+- **Clienti al bancone la sera**, 3 foto del 30 dicembre: 2 storie per **Famiglia Dantès**, una di seguito all'altra, meglio **martedì 5 gennaio** sera (c'è l'albero). Sempre con «Bevi responsabilmente · Se guidi, non bere».
+  - **Consenso e maggiore età da confermare dal titolare** prima di usarle a volto scoperto. Senza conferma: volti oscurati, foto non tagliata.
+  - 7ce4478c: i tre ragazzi con i cocktail, la scelta. Uno ha in mano un **gratta e vinci**: coprirlo (titolo o sfocatura).
+  - b429e370: gli stessi tre, quasi uguale e con il gratta e vinci più in vista: di riserva, non si pubblica insieme all'altra.
+  - 18fa43d4: il gruppo di otto. Due si coprono il viso: chiedere anche a loro.
 - **Video 9e96b420** (bancone affollato, 10 s): di pubblicabile restano 2-3 secondi, il resto mostra volti di clienti. Se il titolare ne rifà uno più lungo dal lato vuoto del bancone, è meglio.
 
 ## Ancora liberi
