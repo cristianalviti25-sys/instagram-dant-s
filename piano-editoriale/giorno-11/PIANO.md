@@ -27,7 +27,7 @@ Video creato con l'IA.
 
 ## Il post (verso le 17:30)
 
-Carosello di 2 immagini 1080 × 1350: `post-1.jpg` … `post-2.jpg`. Grafica «Ciao 2026, buon 2027» e la fila alla cassa (e9e73e24): foto a tutta larghezza, volti dei clienti oscurati, titolo in basso sopra il banco dei tabacchi. **Prima di pubblicare** il titolare controlla che non si veda nulla dei tabacchi.
+Carosello di 2 immagini 1080 × 1350: `post-1.jpg` … `post-2.jpg`. Grafica «Ciao 2026, buon 2027» e «Grazie per essere venuti da Dantès» (e9e73e24): foto a tutta larghezza, volti dei clienti oscurati, titolo in basso sopra il banco dei tabacchi. **Prima di pubblicare** il titolare controlla che non si veda nulla dei tabacchi.
 
 **Luogo:** Marino.
 
@@ -36,7 +36,7 @@ Carosello di 2 immagini 1080 × 1350: `post-1.jpg` … `post-2.jpg`. Grafica «C
 ```
 Ciao 2026. Buon 2027! ✨
 
-Grazie a chi è passato all'alba, a chi è passato alle tre di notte e a chi ormai entra e dice solo «il solito». E a chi ha fatto la fila sorridendo. ❤️
+Grazie a chi è passato all'alba, a chi è passato alle tre di notte e a chi ormai entra e dice solo «il solito». Grazie per essere venuti da Dantès. ❤️
 
 L'anno nuovo comincia come è finito questo: con la luce accesa.
 
