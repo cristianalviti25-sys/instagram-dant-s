@@ -44,10 +44,11 @@ I limiti di legge e di buon senso restano: alcol sempre con l'avviso, clienti so
   - didascalia e copertina, se è un post o un reel;
   - cosa non deve vedersi (tabacchi, gratta e vinci, slot, alcol senza avviso) e come evitarlo con lo zoom o il ritaglio dell'app.
 - **Contenuti digitali:** in ogni piano Claude propone anche storie fatte interamente da lui (grafiche, sondaggi, quiz, curiosità, citazioni, conti alla rovescia, auguri), nello stile Dantès. Sono **proposte**: il titolare valuta se usarle.
+- **Niente adesivo Quiz:** il titolare non ce l'ha su Instagram. Le domande con una risposta giusta si fanno con l'adesivo Sondaggio, e qualche ora dopo esce una storia con la risposta.
 
 ## Per ogni storia
 
-Immagine pronta 1080 × 1920, ora di pubblicazione e cosa aggiungere nell'app: testo, sondaggio, quiz, box domande, posizione o musica.
+Immagine pronta 1080 × 1920, ora di pubblicazione e cosa aggiungere nell'app: testo, sondaggio, box domande, posizione o musica.
 
 ## Per il post
 

@@ -1,6 +1,6 @@
 # Giorno 12 · Venerdì 1 gennaio · Capodanno
 
-Il primo caffè dell'anno. 1 post carosello e 5 storie.
+Il primo caffè dell'anno. 1 post carosello e 6 storie.
 
 ## Il reel di Ugo e Cornelio (verso le 13:00)
 
@@ -45,7 +45,7 @@ Con chi lo prendi, il primo? Taggalo 👇
 #dantescafe #marino #castelliromani #capodanno #2027 #caffè #maritozzo #colazione #barh24
 ```
 
-## Le storie (5)
+## Le storie (6)
 
 | Ora | Cosa | Come |
 |---|---|---|
@@ -53,7 +53,8 @@ Con chi lo prendi, il primo? Taggalo 👇
 | 9:00 | `storia-aperti-capodanno.jpg` «Aperti a Capodanno» | Adesivo **Posizione** |
 | 10:35 | Il post appena pubblicato | «Aggiungi alla storia», scritta «Buongiorno 2027 ☕» |
 | 13:05 | Il reel di Ugo e Cornelio appena pubblicato | «Aggiungi alla storia». Poi salvala nell'evidenza **Ugo e Cornelio** |
-| 16:00 | `storia-quiz-ore.jpg` «Quiz: quante ore ha il 2027?» (grafica fatta da me) | Adesivo **Quiz** in basso: «5.000» / «8.760» / «12.000». Giusta: **8.760** |
+| 16:00 | `storia-quiz-ore.jpg` «Sondaggio: quante ore ha il 2027?» (grafica fatta da me) | Adesivo **Sondaggio** in basso: «5.000» / «8.760» / «12.000» (tocca «Aggiungi opzione» per la terza) |
+| 20:00 | `storia-risposta-ore.jpg` «La risposta: 8.760 ore» (grafica fatta da me) | Nessun adesivo: è la risposta al sondaggio delle 16:00 |
 
 ## Video che mi servirebbero
 
